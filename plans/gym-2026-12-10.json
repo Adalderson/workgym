@@ -1,0 +1,535 @@
+{
+  "generated": "2026-12-08",
+  "profile": "Adam",
+  "mode": "gym",
+  "block": {
+    "start": "2026-12-10",
+    "end": "2026-12-23",
+    "note": "Gym block 2, built for the Alaska night hitch (nights Dec 9-23). Week 1 is a re-entry week after about 10 days off: 3 sessions (Thu 12/10, Sat 12/12, Mon 14), fewer sets, weights equal or a touch under your last tops, and every work set stops 2-3 reps short. Week 2 is 4 sessions (Thu 12/17, Fri 12/18, Sun 12/20, Tue 12/22): full sets, last tops matched or beaten, Trap Bar RDL steps up toward 125-135. Sessions are about 45-60 min; rest is 60-75s on the first lifts, 30-45s on the rest. Train after you wake, before the shift, and skip the finisher if you're short on time. Bad sleep (under 5h) or energy 1-2/5: do 2 sets of every move at 2-3 RIR - it still counts. Log dumbbells per hand; Goblet Squat and Hip Thrust are one DB total (Hip Thrust starts at 40). Gravitron: log the real assist number (lower is harder). Progression: beat last session's reps at the same weight, then add 5 lb (per hand on DBs). Protein floor 130 g on training days. No lunges."
+  },
+  "warmUp": "Use the app's Quick Warm-Up card (bodyweight squats, glute bridges, arm circles or light face pulls, bird dogs). Add 1-2 light ramp-up sets on your first lift.",
+  "finisher": "Optional 5 min easy StairMaster. Skip if you're short on time or it's a low-sleep day.",
+  "days": [
+    {
+      "key": "W1-A",
+      "name": "Week 1 – Gym A: Chest + Shoulders + Abs, re-entry (Thu 12/10)",
+      "type": "Chest/Shoulders",
+      "exercises": [
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps": "6-8 • stop 2-3 reps short",
+          "rest": 75,
+          "targetWeight": 40,
+          "targetReps": "6-8",
+          "goal": "Re-entry week: 40s, leave 2-3 reps in the tank. Last top set was 45x8 @1 on 11/23.",
+          "note": "Shoulder blades pinned back and down, feet planted, lower to mid-chest over 2s, press without flaring elbows past 45°."
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": "6-8 • stop 2-3 reps short; don't grind to 0 if form breaks",
+          "rest": 75,
+          "targetWeight": 30,
+          "targetReps": "6-8",
+          "goal": "Stay at 30s (11/23: 8/6/8/6 @0-1). Stop 2-3 short this week.",
+          "note": "Back against the pad, ribs down, press straight up, don't arch."
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": "8-10 • stop 2-3 reps short",
+          "rest": 60,
+          "targetWeight": 30,
+          "targetReps": "8-10",
+          "goal": "Drop to 30s to re-enter (11/23: 35x8, 35x6 @0).",
+          "note": "Bench at a low incline, elbows about 45° from the body, full stretch at the bottom."
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-15/side • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 11,
+          "targetReps": "12-15/side",
+          "goal": "Stay at 11 and push 12-15 clean reps (11/23: 11x12 @2-3).",
+          "note": "Lead with the elbow, stop at shoulder height, no shrug or swing."
+        },
+        {
+          "name": "Cable Chest Fly",
+          "sets": 2,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure is fine",
+          "rest": 30,
+          "targetWeight": "20 per handle",
+          "targetReps": "12-15",
+          "note": "Slight elbow bend held fixed, hug a barrel, squeeze 1s. Pec deck (French Pectoral Fly) is a good swap; last logged 92.3x15."
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": 30,
+          "targetWeight": 130,
+          "targetReps": "15",
+          "goal": "Re-entry: 130 for 12-15 (11/23: 143x15).",
+          "note": "Round the spine and bring ribs to hips, don't just hinge at the hips. If doing knee raises, no swinging."
+        },
+        {
+          "name": "Plank",
+          "sets": 2,
+          "reps": "40s",
+          "rest": 30,
+          "targetReps": "40s",
+          "goal": "Last logged 40s x3. Hold 40s clean this week.",
+          "note": "Glutes squeezed, ribs down, straight line head to heels."
+        }
+      ]
+    },
+    {
+      "key": "W1-B",
+      "name": "Week 1 – Gym B: Back + Hinge/Squat + Abs, re-entry (Sat 12/12)",
+      "type": "Back",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "8-10 • 2-3s down • stop 3 reps short",
+          "rest": 60,
+          "targetWeight": 105,
+          "targetReps": "8-10",
+          "goal": "Re-entry: 105 (11/24: 115x10 @1, 20 over target). Move the bar slow and own the hamstring stretch.",
+          "note": "Soft knees, hips back, bar close to the legs, flat back, stand by squeezing glutes. Don't go to failure."
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "8-10 • stop 2-3 reps short",
+          "rest": 60,
+          "targetWeight": 140,
+          "targetReps": "8-10",
+          "goal": "Assist 140 (11/24: 140 x8 @0). Log the real assist number, not 0.",
+          "note": "Start from a dead hang with shoulders down, drive elbows to ribs, chin over the bar, smooth lowering."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "10-12 • sit all the way down • stop 2-3 reps short",
+          "rest": 45,
+          "targetWeight": 55,
+          "targetReps": "10-12",
+          "goal": "55 on one DB (11/24: 60x10, PR). Single DB total.",
+          "note": "One DB at the chest, elbows in, sit between the heels, chest up, whole foot down."
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "10-12 • stop 2-3 reps short",
+          "rest": 45,
+          "targetWeight": 110,
+          "targetReps": "10-12",
+          "goal": "110 (11/24: 120x10 @0).",
+          "note": "Sit tall, pull to the lower ribs, squeeze shoulder blades together, no shrug or rocking."
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 2,
+          "reps": "12-15 • stop 1-2 reps short",
+          "rest": 45,
+          "targetWeight": 50,
+          "targetReps": "12-15",
+          "goal": "50 (11/24: 52.5x12 @1).",
+          "note": "Chest on the pad, slight elbow bend, sweep back to rear delts, no shrug."
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-12 • full stretch at the bottom • stop 2-3 reps short",
+          "rest": 30,
+          "targetWeight": 35,
+          "targetReps": "10-12",
+          "goal": "35 (11/24: 40x12).",
+          "note": "Lower all the way, no bounce, don't swing the shoulders."
+        },
+        {
+          "name": "Hanging Knee Raise",
+          "sets": 2,
+          "reps": "10-15 • stop 2-3 reps short",
+          "rest": 30,
+          "targetReps": "10-15",
+          "note": "Captain's chair, lean back slightly, curl the knees up, no swinging, slow down."
+        }
+      ]
+    },
+    {
+      "key": "W1-C",
+      "name": "Week 1 – Gym C: Glutes + Quads + Hams, re-entry (Mon 12/14)",
+      "type": "Glute/Ham",
+      "exercises": [
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "10-12 • 1s squeeze • stop 2-3 reps short",
+          "rest": 60,
+          "targetWeight": 40,
+          "targetReps": "10-12",
+          "goal": "ONE DB across the hips, starting at 40 (11/25: logged 20 - two 40s didn't work). Log the single DB weight.",
+          "note": "Shoulders on the bench, one DB on the hip crease, chin tucked, shins vertical at the top, don't overarch the lower back."
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "10-12 • deep ROM • stop 2-3 reps short",
+          "rest": 60,
+          "targetWeight": 260,
+          "targetReps": "10-12",
+          "goal": "260 (11/25: 280x12 @1, last set @0).",
+          "note": "Feet mid-platform, slightly wider than hips, lower to a deep stretch without the low back rounding, drive through the whole foot."
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 3,
+          "reps": "10-12/leg • 2-3s down • stop 3 reps short",
+          "rest": 45,
+          "targetWeight": 40,
+          "targetReps": "10-12/leg",
+          "goal": "40 per hand (11/25: 45x10 @1).",
+          "note": "Soft knee, hips back, back flat, reach until the hamstring is fully stretched."
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 2,
+          "reps": "12-15 • stop 2-3 reps short",
+          "rest": 45,
+          "targetWeight": 65,
+          "targetReps": "12-15",
+          "goal": "65 (11/25: 70x12 @1, PR).",
+          "note": "Seated Paramount, start each rep from a full stretch, hips stay down."
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 2,
+          "reps": "12-15 • stop 2-3 reps short",
+          "rest": 45,
+          "targetWeight": "bodyweight",
+          "targetReps": "12-15",
+          "note": "Pad at the hips, hinge from the hips, squeeze glutes to rise to a straight line, don't arch the low back. Add a light DB only if bodyweight is easy at 2 RIR."
+        },
+        {
+          "name": "Chest-Supported Dumbbell Row",
+          "sets": 2,
+          "reps": "10-12/arm • stop 2-3 reps short",
+          "rest": 45,
+          "targetWeight": 30,
+          "targetReps": "10-12/arm",
+          "note": "Chest on an incline bench, row the DBs to the ribs, squeeze shoulder blades, no shrug. Machine Row (60) is fine if the bench setup is the problem; log whichever you did."
+        },
+        {
+          "name": "Cable Standing Hip Abduction",
+          "sets": 2,
+          "reps": "12/side • stop 2-3 reps short",
+          "rest": 30,
+          "targetWeight": 25,
+          "targetReps": "12/side",
+          "note": "Low pulley with an ankle cuff, stand tall, lift the working leg out to the side without leaning."
+        }
+      ]
+    },
+    {
+      "key": "W2-A",
+      "name": "Week 2 – Gym A: Chest + Shoulders + Abs (Thu 12/17)",
+      "type": "Chest/Shoulders",
+      "exercises": [
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 4,
+          "reps": "6-8 • stop 1-2 reps short",
+          "rest": 75,
+          "targetWeight": 45,
+          "targetReps": "6-8",
+          "goal": "Back to 45s for all work sets (11/23: 45x8 @1). Hit 8/8/8/8 at 1-2 RIR, then 50s next block.",
+          "note": "Shoulder blades pinned back and down, feet planted, lower to mid-chest over 2s, press without flaring elbows past 45°."
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 4,
+          "reps": "6-8 • stop 1-2 reps short; don't grind to 0 if form breaks",
+          "rest": 75,
+          "targetWeight": 30,
+          "targetReps": "6-8",
+          "goal": "30s again; own all 4 sets at 8 before moving to 35s.",
+          "note": "Back against the pad, ribs down, press straight up, don't arch."
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": "8-10 • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 35,
+          "targetReps": "8-10",
+          "goal": "35s again, aim 8-8-8 at 1-2 RIR (11/23: 35x8, 35x6 @0).",
+          "note": "Bench at a low incline, elbows about 45° from the body, full stretch at the bottom."
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-15/side • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 11,
+          "targetReps": "12-15/side",
+          "goal": "Stay at 11 and push 12-15 clean reps (11/23: 11x12 @2-3).",
+          "note": "Lead with the elbow, stop at shoulder height, no shrug or swing."
+        },
+        {
+          "name": "Cable Chest Fly",
+          "sets": 3,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure is fine",
+          "rest": 30,
+          "targetWeight": "20 per handle",
+          "targetReps": "12-15",
+          "note": "Slight elbow bend held fixed, hug a barrel, squeeze 1s. Pec deck (French Pectoral Fly) is a good swap; last logged 92.3x15."
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "15",
+          "rest": 30,
+          "targetWeight": 143,
+          "targetReps": "15",
+          "goal": "Back to 143 for 15 clean reps.",
+          "note": "Round the spine and bring ribs to hips, don't just hinge at the hips. If doing knee raises, no swinging."
+        },
+        {
+          "name": "Plank",
+          "sets": 3,
+          "reps": "50s",
+          "rest": 30,
+          "targetReps": "50s",
+          "goal": "Last logged 40s x3. Try 50s.",
+          "note": "Glutes squeezed, ribs down, straight line head to heels."
+        }
+      ]
+    },
+    {
+      "key": "W2-B",
+      "name": "Week 2 – Gym B: Back + Hinge/Squat + Abs (Fri 12/18)",
+      "type": "Back",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "8-10 • 2-3s down • stop 2 reps short; last set 1 short (not to failure)",
+          "rest": 60,
+          "targetWeight": 125,
+          "targetReps": "8-10",
+          "goal": "Step back up: 115-125 first set; target 125-135 once 8-10 reps feel like 2 RIR.",
+          "note": "Soft knees, hips back, bar close to the legs, flat back, stand by squeezing glutes. Don't go to failure."
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "8-10 • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 135,
+          "targetReps": "8-10",
+          "goal": "Try 135 assist (lower = harder). Drop another 5-10 only once 3x8-10 at 1-2 RIR.",
+          "note": "Start from a dead hang with shoulders down, drive elbows to ribs, chin over the bar, smooth lowering."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "10-12 • sit all the way down • stop 1-2 reps short",
+          "rest": 45,
+          "targetWeight": 60,
+          "targetReps": "10-12",
+          "goal": "60 on one DB at 10-12, 1-2 RIR. Single DB total.",
+          "note": "One DB at the chest, elbows in, sit between the heels, chest up, whole foot down."
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "10-12 • stop 1-2 reps short",
+          "rest": 45,
+          "targetWeight": 120,
+          "targetReps": "10-12",
+          "goal": "120 for 10-12 at 1-2 RIR.",
+          "note": "Sit tall, pull to the lower ribs, squeeze shoulder blades together, no shrug or rocking."
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 3,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure",
+          "rest": 45,
+          "targetWeight": 52.5,
+          "targetReps": "12-15",
+          "goal": "52.5 for 12-15 (11/24: 52.5x12 @1).",
+          "note": "Chest on the pad, slight elbow bend, sweep back to rear delts, no shrug."
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-12 • full stretch at the bottom • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 40,
+          "targetReps": "10-12",
+          "goal": "40 for 10-12 (11/24: 40x12).",
+          "note": "Lower all the way, no bounce, don't swing the shoulders."
+        },
+        {
+          "name": "Hanging Knee Raise",
+          "sets": 2,
+          "reps": "10-15 • stop 1-2 reps short",
+          "rest": 30,
+          "targetReps": "10-15",
+          "note": "Captain's chair, lean back slightly, curl the knees up, no swinging, slow down."
+        }
+      ]
+    },
+    {
+      "key": "W2-C",
+      "name": "Week 2 – Gym C: Glutes + Quads + Hams (Sun 12/20)",
+      "type": "Glute/Ham",
+      "exercises": [
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "10-12 • 1s squeeze • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 45,
+          "targetReps": "10-12",
+          "goal": "ONE DB: 45 if 3x12 at 40 was clean with 1-2 RIR; otherwise stay at 40. Log the single DB weight.",
+          "note": "Shoulders on the bench, one DB on the hip crease, chin tucked, shins vertical at the top, don't overarch the lower back."
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "10-12 • deep ROM • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 280,
+          "targetReps": "10-12",
+          "goal": "280 until 3x12 at 1-2 RIR, then 290-300.",
+          "note": "Feet mid-platform, slightly wider than hips, lower to a deep stretch without the low back rounding, drive through the whole foot."
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 3,
+          "reps": "10-12/leg • 2-3s down • stop 2 reps short; last set 1 short (not to failure)",
+          "rest": 45,
+          "targetWeight": 45,
+          "targetReps": "10-12/leg",
+          "goal": "45 per hand for 10-12/leg.",
+          "note": "Soft knee, hips back, back flat, reach until the hamstring is fully stretched."
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 3,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure",
+          "rest": 45,
+          "targetWeight": 70,
+          "targetReps": "12-15",
+          "goal": "70 for 12-15 (11/25: 70x12 @1).",
+          "note": "Seated Paramount, start each rep from a full stretch, hips stay down."
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 3,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure",
+          "rest": 45,
+          "targetWeight": "bodyweight",
+          "targetReps": "12-15",
+          "note": "Pad at the hips, hinge from the hips, squeeze glutes to rise to a straight line, don't arch the low back. Add a light DB only if bodyweight is easy at 2 RIR."
+        },
+        {
+          "name": "Chest-Supported Dumbbell Row",
+          "sets": 3,
+          "reps": "10-12/arm • stop 1-2 reps short",
+          "rest": 45,
+          "targetWeight": 30,
+          "targetReps": "10-12/arm",
+          "note": "Chest on an incline bench, row the DBs to the ribs, squeeze shoulder blades, no shrug. Machine Row (60) is fine if the bench setup is the problem; log whichever you did."
+        },
+        {
+          "name": "Cable Standing Hip Abduction",
+          "sets": 2,
+          "reps": "12/side • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 25,
+          "targetReps": "12/side",
+          "note": "Low pulley with an ankle cuff, stand tall, lift the working leg out to the side without leaning."
+        }
+      ]
+    },
+    {
+      "key": "W2-D",
+      "name": "Week 2 – Gym D: Upper Back + Shoulders + Arms + Core (Tue 12/22)",
+      "type": "Back/Shoulders",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": "8-10 • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 35,
+          "targetReps": "8-10",
+          "goal": "35s, aim 8-8-8 at 1-2 RIR. Second chest hit of the week, so stop 1-2 short, not at 0.",
+          "note": "Low incline, elbows about 45°, full stretch at the bottom."
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "8-10 • stop 1-2 reps short",
+          "rest": 60,
+          "targetWeight": 135,
+          "targetReps": "8-10",
+          "goal": "Same assist as Fri 12/18. Lower it 5-10 only after 3x8-10 at 1-2 RIR.",
+          "note": "Dead hang start, elbows to ribs, smooth lowering."
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "10-12 • stop 1-2 reps short",
+          "rest": 45,
+          "targetWeight": 120,
+          "targetReps": "10-12",
+          "note": "Sit tall, pull to the lower ribs, no rocking."
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-15/side • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 11,
+          "targetReps": "12-15/side",
+          "goal": "Push 12-15 clean at 11; go to 12-13 once all 3 sets hit 15.",
+          "note": "Lead with the elbow, stop at shoulder height."
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 3,
+          "reps": "12-15 • stop 1-2 reps short; last set to failure",
+          "rest": 45,
+          "targetWeight": 52.5,
+          "targetReps": "12-15",
+          "note": "Chest on the pad, sweep back, no shrug."
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-12 • full stretch at the bottom • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 40,
+          "targetReps": "10-12",
+          "note": "Lower all the way, no bounce."
+        },
+        {
+          "name": "Cable Woodchop",
+          "sets": 3,
+          "reps": "12/side • stop 1-2 reps short",
+          "rest": 30,
+          "targetWeight": 25,
+          "targetReps": "12/side",
+          "goal": "25-30; rotate from the core, not the arms (11/23: 22x12, 44x15 @2)."
+        }
+      ]
+    }
+  ]
+}
