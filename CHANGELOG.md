@@ -1,5 +1,17 @@
 # Work Gym changelog
 
+## v5.4.0 (2026-12-11): louder, more noticeable rest timer
+
+- End of rest is now a loud rising 4-note square-wave pattern (A5, C#6, E6, A6, last note held), clearly different from the old single 880 Hz beep. It repeats twice more, every 4 s, if the alert is not dismissed.
+- Warning ticks at 3, 2 and 1 seconds left (short high blips, the last one higher), each with a short vibration pulse on phones that support vibration.
+- Vibration at zero: [300, 100, 300, 100, 500]. Feature-detected; iPhone Safari has no vibration support and ignores it silently.
+- Visual: in the last 5 s the pinned rest bar turns amber. At zero it turns red, shows **GO! / REST OVER**, and flashes until you tap the bar, tap OK (the Skip button), or log the next set. Before, the bar simply disappeared at zero.
+- The rest countdown now uses timestamps instead of counting ticks, so it stays accurate if the phone locks or the app goes to the background; coming back after rest ended shows the alert right away.
+- Audio is unlocked on the first tap anywhere (iPhone needs a user gesture), not only on the timed-hold Start button.
+- New **Settings > Training > Rest alert** choice: Tone + vibrate (default), Tone only, Vibrate only, Silent. Saved in a new device-level key `workGymRestAlert`. Existing storage keys, plans, exercise names and session state are unchanged.
+- Footer v5.4.0, SW cache `workgym-v5.4.0`. v5.3.5 is kept as downloads/workout-app-v5.3.5.html.
+
+
 ## v5.3.5 (2026-11-28): 30 min session button
 
 - A small **30 min** button sits beside **Start Workout** on the day screen. One tap trims today's session from whatever plan is currently loaded (gym or home/bodyweight) — no extra screen, toggle, setting, or mode picker.
