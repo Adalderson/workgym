@@ -1,5 +1,17 @@
 # Work Gym changelog
 
+## v5.5.0 (2026-12-17): coach notes, 5-week blocks, supersets, weekly readiness check
+
+- Exercise tips: exact-name match first (plan `cue` > plan `exerciseNotes` > built-in exact list > old substring rules). Fixes Leg Press Calf Raise showing the generic leg press tip; adds cues for Cable Triceps Pushdown, Overhead Cable Triceps Extension, Bayesian Cable Curl, Leg Extension Machine, Lat Pulldown, Russian Twist (DB) and others.
+- Coach notes: optional plan-level `exerciseNotes` keyed by exact exercise name (cue, stretch, wrist, progress, why, isNew) merged into every day. Chips for NEW, Superset, RIR target and rest on the day list (with a collapsible "Coach notes"), and a coach panel in the workout view.
+- 5-week blocks: optional `day.week` groups the day picker by week with done ticks and a "next" marker; `day.deload: true` shows a DELOAD WEEK banner, keeps weights (hint = last load, 3+ RIR) and does not cut sets a second time; the session is saved as a deload so the deload-offer streak resets.
+- Supersets: contiguous exercises with the same `superset` letter alternate A1 → A2 with a short rest (`block.supersetRest`, default 15 s), then the normal rest after the pair. Turned off in short-session mode.
+- Weekly readiness check (Helms 5 questions) on the day screen; 2+ yes flags a deload with a one-tap deload week. Stored per profile (`workGymWeeklyCheck`).
+- Brutal-shift swap card (`block.swapNote`) with a button to open the week's lightest session (`block.lightestDay` or fewest sets).
+- Progression hints honor an optional per-exercise `rir` target (go up when the top of the range is hit at the target's lowest RIR).
+- Russian Twist (DB) is logged as one dumbbell. Calves are their own muscle group in volume charts; overhead triceps count as arms.
+- All new fields are optional: older plans, Julie's and Bret's profiles, history, storage keys and `?plan=` links behave as before.
+
 ## v5.4.0 (2026-12-11): louder, more noticeable rest timer
 
 - End of rest is now a loud rising 4-note square-wave pattern (A5, C#6, E6, A6, last note held), clearly different from the old single 880 Hz beep. It repeats twice more, every 4 s, if the alert is not dismissed.

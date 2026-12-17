@@ -313,6 +313,24 @@
   .wl-file input { position:absolute; inset:0; opacity:0; cursor:pointer; }
   .wl-opt { width:100%; margin-top:10px; }
   body.no-profile .tab-bar, body.no-profile #moreMenu, body.no-profile footer { visibility:hidden; }
+  /* v5.5.0: coach notes, weeks, supersets, weekly check */
+  .cchips { display:flex; flex-wrap:wrap; gap:4px; margin-top:4px; }
+  .cchip { font-size:0.7rem; font-weight:700; padding:2px 7px; border-radius:999px; background:#22303c; color:#9fdcff; }
+  .cchip.rir { background:#2a2440; color:#d9ceff; } .cchip.ss { background:#3a2a14; color:#ffb35c; } .cchip.new { background:#14382c; color:#7cf5d6; }
+  .cline { font-size:0.78rem; color:#cfd8e3; margin-top:3px; line-height:1.35; } .cline b { color:#ffd166; font-weight:700; }
+  .cdetails summary { font-size:0.78rem; color:#7cf5d6; margin-top:4px; cursor:pointer; }
+  .coach-panel { margin:0 8px 8px; padding:8px 10px; background:#151d26; border-radius:10px; }
+  .ss-line { font-size:0.8rem; color:#ffb35c; margin-top:4px; }
+  .wk-row { width:100%; } .wk-label { font-size:0.75rem; color:#a0b0c0; margin:4px 2px 2px; font-weight:700; letter-spacing:0.03em; text-transform:uppercase; }
+  .wk-days { display:flex; gap:6px; flex-wrap:wrap; }
+  .day-btn.done { opacity:0.55; } .day-btn.next { outline:2px solid #7cf5d6; } .day-btn.dl { background:#2a2440; color:#d9ceff; } .day-btn.dl.active { background:#c9b8ff; color:#000; }
+  .day-banner.wk { background:#1e2f3a; color:#9fdcff; }
+  .wk-check.due { border-color:#ffd166; }
+  .swap-note-card summary { font-weight:700; font-size:0.9rem; cursor:pointer; }
+  .wk-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.7); z-index:9999; display:flex; align-items:flex-end; justify-content:center; }
+  .wk-sheet { background:var(--card, #1b2430); width:100%; max-width:520px; border-radius:16px 16px 0 0; padding:16px; max-height:90vh; overflow:auto; }
+  .wkq { display:block; width:100%; text-align:left; margin-top:8px; min-height:48px; }
+  .wkq.on { background:#3a331e; color:#ffd166; }
 </style>
 </head>
 <body class="no-profile">
@@ -446,7 +464,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.4.0 (louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.0 (coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -458,7 +476,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v5.4.0';
+const WG_VERSION = 'v5.5.0';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -2079,7 +2097,7 @@ function selectDay(key) {
         ${ex.note ? `<div class="note-line">${esc(ex.note)}</div>` : ''}
         ${listHintHtml(ex)}
         ${howToLink(ex)}
-        <div class="ex-meta" style="margin-top:4px;font-size:0.75rem;color:#a0b0c0">${getFormCue(ex.name)}</div>
+        <div class="ex-meta" style="margin-top:4px;font-size:0.75rem;color:#a0b0c0">${getFormCue(ex.name, ex)}</div>
       </div>`).join('') +
     `<button class="big btn-done" id="startWorkout" style="width:100%;margin-top:6px">Start Workout</button>`;
   document.querySelectorAll('.ex-card').forEach(c => {
@@ -2129,7 +2147,7 @@ function updateWorkoutUI() {
     cueEl.style.cssText = 'font-size:0.82rem;color:#a0b0c0;margin:6px 0 10px;line-height:1.35;padding:0 8px';
     $('targetReps').after(cueEl);
   }
-  cueEl.textContent = getFormCue(ex.name);
+  cueEl.textContent = getFormCue(ex.name, ex);
   // Coach goal / note (only if the plan provides them)
   let goalEl = document.getElementById('goalNote');
   if (!goalEl) {
@@ -2193,6 +2211,7 @@ function completeSet() {
   v4BeforePush(rec, ex);
   setWeights.push(rec);
   v4AfterPush(rec, ex);
+  if (supersetRoute()) { saveState(); return; }
   if (currentSet < ex.sets) {
     currentSet++;
     currentReps = parseMinReps(ex.reps);
@@ -3351,7 +3370,7 @@ function progressionHint(ex) {
   const step = weightStep(ex.name);
   const missed = /aim for|Hold at/.test(base.text);
   if (base.kind === 'up') {
-    if (minR >= 2) return Object.assign({}, base, { why: why + ' — easy enough to go up' });
+    if (minR >= 2 || (rirLow(ex.rir) != null && minR >= rirLow(ex.rir))) return Object.assign({}, base, { why: why + ' — easy enough to go up' });
     if (maxW > 0) return { kind: 'hold', text: minR === 1 ? `Hold ${maxW} lb — 1 rep left, own it first` : `Repeat ${maxW} lb — that went to failure`, weight: maxW, why };
     return { kind: 'hold', text: 'Same target — make those reps easier first', why };
   }
@@ -3424,7 +3443,7 @@ function openReadiness() {
     <div class="q-label">Energy right now</div><div class="pick-row">${btns('energy', ['Low', 'OK', 'Good'])}</div>
     <div class="q-label">Shift</div><div class="pick-row">${btns('night', ['Days / off', 'Nights'])}</div>
     <div id="readySuggest" class="ready-suggest"></div>
-    ${dl ? `<div class="ready-suggest on">Deload ${dl === 'plan' ? 'block (from your plan)' : 'week'} is on: fewer sets, ~10% lighter.</div>` : ''}
+    ${dl ? `<div class="ready-suggest on">Deload ${dl === 'day' ? 'week (from your plan) is on: sets already cut, keep your weights, stop 3+ reps short.' : (dl === 'plan' ? 'block (from your plan)' : 'week') + ' is on: fewer sets, ~10% lighter.'}</div>` : ''}
     <button class="big btn-done" id="readyGo" style="width:100%;margin-top:10px">Start workout</button>
     <button class="big" id="readyLight" style="width:100%;margin-top:8px;background:#3a331e;color:#ffd166;display:none">Go lighter today</button>
     <button class="btn-secondary" id="readySkip" style="width:100%">Skip check — just start</button>
@@ -4141,6 +4160,7 @@ function exAt(i) { return applyAdj(exAtBase(i), i); }
 function isSingleDumbbellEx(name) {
   const n = name || '';
   if (/goblet squat/i.test(n)) return true;
+  if (/russian twist/i.test(n)) return true;
   if (/hip thrust/i.test(n) && /dumbbell|\bdb\b/i.test(n)) return true;
   if (/glute bridge/i.test(n) && /dumbbell|\bdb\b/i.test(n)) return true;
   return false;
@@ -4443,6 +4463,275 @@ $('repDisplay').ontouchend = $('repDisplay').onmouseup = () => clearTimeout(pt);
 // PWA
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+
+
+// ======================= v5.5.0: coach notes, 5-week blocks, supersets, weekly readiness check =======================
+// Additive only. Storage keys, history format and exercise names are unchanged. Every new plan field is optional,
+// so older plans (and Julie's/Bret's) behave exactly as before.
+// Plan fields: top-level exerciseNotes { "<exact name>": { cue, stretch, rir, wrist, progress, why, isNew } },
+// block.supersetRest, block.swapNote, block.weeks; day.week, day.deload; exercise rir, superset, cue, stretch, wrist, progress, why, isNew.
+const EXACT_CUES = {
+  'Leg Press Calf Raise': 'Balls of the feet on the bottom edge of the platform, knees straight but not locked, safeties on. Sink the heels all the way down and pause 1-2 s in the stretch, then press up onto the big toe. Never bounce.',
+  'Cable Triceps Pushdown': 'Rope or bar at the high pulley, elbows pinned to your sides. Push down until the arms are straight, pause, then let the hands rise to just above 90 degrees without the elbows drifting forward.',
+  'Overhead Cable Triceps Extension': 'Rope at the low or mid pulley, face away, staggered stance, elbows by your ears. Let the hands sink behind the head for a deep triceps stretch, then extend to straight arms. Elbows stay pointed forward.',
+  'Bayesian Cable Curl': 'Low pulley single handle, face away and step forward so the arm trails behind your body. Curl without letting the elbow drift forward, then lower all the way to a full biceps stretch.',
+  'Leg Extension Machine': 'Pad on the lower shin, knee lined up with the machine pivot, grip the handles and stay seated. Kick up to straight legs, squeeze 1 s, lower slowly to a deep bend.',
+  'Lat Pulldown': 'Thighs locked under the pads, lean back slightly. Drive the elbows down to the ribs, then let the bar rise until the lats are fully stretched and the shoulders reach up.',
+  'Russian Twist (DB)': 'Hold one dumbbell at the chest, lean back about 45 degrees, rotate the ribs side to side with control. Weight is the one dumbbell.',
+  'French Pectoral Fly': 'Seat height so the handles sit at mid-chest. Soft elbows locked in place, open wide into a chest stretch, then hug the handles together. No shoulder roll forward.',
+  'Reverse Pec Deck': 'Chest on the pad, slight elbow bend, sweep the arms back with the rear delts. No shrug, no swinging.',
+  'Trap Bar Romanian Deadlift': 'Stand in the bar, soft knees, push the hips back with a flat back until you feel a deep hamstring stretch (about mid-shin), then squeeze the glutes to stand.',
+  'Goblet Squat (DB)': 'One dumbbell at the chest, elbows in, sit down between the heels, chest up, whole foot on the floor. Weight is the one dumbbell.',
+  'Hip Thrust (shoulders on bench + DB)': 'Upper back on the bench, one dumbbell on a pad in the hip crease, feet flat. Drive through the heels to a straight line, ribs down, squeeze 1 s. Weight is the one dumbbell.'
+};
+function coachNotesFor(name) {
+  const m = currentPlan && currentPlan.exerciseNotes;
+  return (m && typeof m === 'object' && m[name] && typeof m[name] === 'object') ? m[name] : null;
+}
+function coachEx(ex) {
+  if (!ex || !ex.name) return ex;
+  const n = coachNotesFor(ex.name);
+  return n ? Object.assign({}, n, ex) : ex;
+}
+const _wgFormCueFallback = getFormCue;
+getFormCue = function (name, ex) {
+  const n0 = String(name || '');
+  if (ex && typeof ex.cue === 'string' && ex.cue) return ex.cue;
+  const cn = coachNotesFor(n0);
+  if (cn && typeof cn.cue === 'string' && cn.cue) return cn.cue;
+  if (Object.prototype.hasOwnProperty.call(EXACT_CUES, n0)) return EXACT_CUES[n0];
+  const n = n0.toLowerCase();
+  if (/calf|calves/.test(n)) return 'Full stretch at the bottom, pause 1-2 s, rise high onto the big toe. No bouncing.';
+  if (/tricep|pushdown|skull/.test(n)) return 'Elbows fixed, move only at the elbow. Full stretch, full lockout, controlled lowering.';
+  return _wgFormCueFallback(name);
+};
+const _wgPlanEx = planEx;
+planEx = function (i) { return coachEx(_wgPlanEx(i)); };
+
+function rirLow(r) {
+  if (r == null || r === '') return null;
+  const nums = String(r).match(/\d+/g);
+  if (!nums) return null;
+  return Math.min.apply(null, nums.map(Number));
+}
+function fmtRest(s) { s = +s || 0; if (!s) return ''; return s >= 60 ? (Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0')) : (s + 's'); }
+function coachChipsHtml(ex) {
+  const c = [];
+  if (ex.isNew) c.push('<span class="cchip new">NEW</span>');
+  if (ex.superset) c.push('<span class="cchip ss">Superset ' + esc(ex.superset) + '</span>');
+  if (ex.rir != null && ex.rir !== '') c.push('<span class="cchip rir">RIR ' + esc(ex.rir) + '</span>');
+  if (+ex.rest > 0) c.push('<span class="cchip rest">Rest ' + esc(fmtRest(ex.rest)) + '</span>');
+  return c.length ? '<div class="cchips">' + c.join('') + '</div>' : '';
+}
+function coachLinesHtml(ex) {
+  const L = [];
+  const add = (cls, label, v) => { if (typeof v === 'string' && v) L.push('<div class="cline ' + cls + '"><b>' + label + '</b> ' + esc(v) + '</div>'); };
+  add('stretch', 'Stretch:', ex.stretch);
+  add('wrist', 'Wrist:', ex.wrist);
+  add('prog', 'Progress:', ex.progress);
+  add('why', 'Why it\'s here:', ex.why);
+  return L.join('');
+}
+const _wgSelectDay = selectDay;
+selectDay = function (key) {
+  const r = _wgSelectDay.apply(this, arguments);
+  try {
+    const day = currentPlan && currentPlan.days.find(d => d.key === key);
+    if (!day || typeof document === 'undefined' || !document.querySelectorAll) return r;
+    document.querySelectorAll('#exerciseList .ex-card[data-index]').forEach(card => {
+      const ex = coachEx(day.exercises[+card.dataset.index]); if (!ex) return;
+      const chips = coachChipsHtml(ex), lines = coachLinesHtml(ex);
+      if (!chips && !lines) return;
+      const box = document.createElement('div');
+      box.className = 'coach-box';
+      box.innerHTML = chips + (lines ? '<details class="cdetails" onclick="event.stopPropagation()"><summary>Coach notes</summary>' + lines + '</details>' : '');
+      const nm = card.querySelector('.ex-name');
+      if (nm && nm.after) nm.after(box); else card.appendChild(box);
+    });
+    const list = document.getElementById('exerciseList');
+    const extra = document.createElement('div');
+    extra.innerHTML = weeklyCheckCardHtml() + swapNoteHtml(day);
+    const startBtn = document.getElementById('startWorkout');
+    if (list && startBtn) { while (extra.firstChild) list.insertBefore(extra.firstChild, startBtn); }
+    bindWeeklyCheck();
+  } catch (e) {}
+  return r;
+};
+const _wgUpdateWorkoutUI = updateWorkoutUI;
+updateWorkoutUI = function () {
+  const r = _wgUpdateWorkoutUI.apply(this, arguments);
+  try {
+    const ex = exAt(currentExIndex); if (!ex) return r;
+    let el = document.getElementById('coachPanel');
+    const goal = document.getElementById('goalNote');
+    if (!el && goal && goal.after && document.createElement) { el = document.createElement('div'); el.id = 'coachPanel'; el.className = 'coach-panel'; goal.after(el); }
+    if (!el) return r;
+    let ss = '';
+    const g = supersetGroup(currentExIndex);
+    if (g) {
+      const day = getCurrentDay();
+      ss = '<div class="ss-line">Superset ' + esc(planEx(g[0]).superset) + ': ' + g.map((i, k) => (i === currentExIndex ? '<b>' : '') + esc(planEx(g[0]).superset) + (k + 1) + ' ' + esc(exAt(i).name) + (i === currentExIndex ? '</b>' : '')).join(' ↔ ') + '. Go straight to the next move, rest after the pair.</div>';
+    }
+    el.innerHTML = coachChipsHtml(ex) + ss + coachLinesHtml(ex);
+    el.style.display = el.innerHTML ? '' : 'none';
+  } catch (e) {}
+  return r;
+};
+
+// ---------- Supersets: contiguous exercises sharing the same "superset" letter ----------
+function supersetGroup(i) {
+  try {
+    if (sessionAdj && sessionAdj.short) return null;
+    const day = getCurrentDay(); if (!day) return null;
+    const tag = day.exercises[i] && day.exercises[i].superset;
+    if (!tag) return null;
+    let a = i, b = i;
+    while (a > 0 && day.exercises[a - 1].superset === tag) a--;
+    while (b < day.exercises.length - 1 && day.exercises[b + 1].superset === tag) b++;
+    if (a === b) return null;
+    const g = []; for (let k = a; k <= b; k++) g.push(k);
+    return g;
+  } catch (e) { return null; }
+}
+function loggedSetsAt(i) { const ex = exAt(i); return ex ? setWeights.filter(s => s.ex === ex.name).length : 0; }
+// Called by completeSet after a set is logged. Returns true when it handled the move to the next set.
+function supersetRoute() {
+  const g = supersetGroup(currentExIndex); if (!g) return false;
+  const day = getCurrentDay();
+  const pos = g.indexOf(currentExIndex);
+  const done = loggedSetsAt(currentExIndex);
+  const ssRest = (currentPlan && currentPlan.block && +currentPlan.block.supersetRest >= 0 && currentPlan.block.supersetRest !== '') ? +currentPlan.block.supersetRest : 15;
+  for (let k = pos + 1; k < g.length; k++) {
+    const i = g[k], n = loggedSetsAt(i);
+    if (n < done && n < (+exAt(i).sets || 1)) { goToSet(i, n + 1, ssRest); return true; }
+  }
+  for (let k = 0; k < g.length; k++) {
+    const i = g[k], n = loggedSetsAt(i);
+    if (n < (+exAt(i).sets || 1)) { goToSet(i, n + 1, Math.max.apply(null, g.map(j => restFor(exAt(j))))); return true; }
+  }
+  const next = g[g.length - 1] + 1;
+  if (next < day.exercises.length) { goToSet(next, 1, restFor(exAt(next))); return true; }
+  finishWorkout(); return true;
+}
+function goToSet(i, set, rest) {
+  currentExIndex = i; currentSet = set;
+  currentReps = parseMinReps(exAt(i).reps);
+  if (rest > 0) startRest(rest); else updateWorkoutUI();
+}
+
+// ---------- Plan deload days (week 5): sets are already cut in the plan, so no extra auto-cut ----------
+const _wgDeloadActive = deloadActive;
+deloadActive = function () {
+  const d = _wgDeloadActive.apply(this, arguments);
+  if (d) return d;
+  try { const day = currentDayKey && currentPlan && currentPlan.days.find(x => x.key === currentDayKey); if (day && day.deload === true) return 'day'; } catch (e) {}
+  return '';
+};
+autoAdj = function () { const dl = deloadActive(); return dl === 'day' ? { planDeload: true } : dl ? { deload: true } : {}; };
+const _wgSessionFields = v4SessionFields;
+v4SessionFields = function () { const o = _wgSessionFields.apply(this, arguments); if (sessionAdj && sessionAdj.planDeload) o.deload = true; return o; };
+const _wgDayBanner = v4DayBanner;
+v4DayBanner = function (day) {
+  if (deloadActive() === 'day') return '<div class="day-banner deload"><b>DELOAD WEEK</b> — sets are already cut about in half in this plan. Keep last week\'s weights, stop 3+ reps short, leave fresh. Next block starts after this week.</div>';
+  const wk = day && day.week ? '<div class="day-banner wk">Week ' + esc(day.week) + (currentPlan.block && currentPlan.block.weeks ? ' of ' + esc(currentPlan.block.weeks) : '') + (day.focus ? ' • ' + esc(day.focus) : '') + '</div>' : '';
+  return wk + _wgDayBanner.apply(this, arguments);
+};
+const _wgProgHint = progressionHint;
+progressionHint = function (ex) {
+  try {
+    const day = getCurrentDay();
+    if (day && day.deload === true && ex && !ex.adjDeload) {
+      const lw = getLastWeight(ex.name);
+      return lw ? { kind: 'hold', text: 'Deload: keep ' + lw + ' lb, stop 3+ reps short', weight: lw, why: 'Plan deload week: fewer sets, same loads' }
+        : { kind: 'hold', text: 'Deload: easy reps, stop 3+ short', why: 'Plan deload week: fewer sets, same loads' };
+    }
+  } catch (e) {}
+  return _wgProgHint.apply(this, arguments);
+};
+
+// ---------- Calves get their own muscle group; overhead triceps count as arms ----------
+const _wgMuscleOf = muscleOf;
+muscleOf = function (name) {
+  const n = String(name || '').toLowerCase();
+  if (/calf|calves/.test(n)) return 'calves';
+  if (/tricep|pushdown|skull/.test(n)) return 'arms';
+  return _wgMuscleOf(name);
+};
+if (MUSCLES.indexOf('calves') < 0) MUSCLES.push('calves');
+MUSCLE_LABEL.calves = 'Calves';
+VOLUME_BAND.calves = [6, 14];
+
+// ---------- Day picker grouped by week, with done ticks and "next" ----------
+renderDayButtons = function () {
+  const sel = $('daySelector');
+  if (!currentPlan || !currentPlan.days) { sel.innerHTML = ''; return; }
+  const doneNames = {};
+  try { readHistory().forEach(h => { if (h && h.day) doneNames[h.day] = true; }); } catch (e) {}
+  const grouped = currentPlan.days.some(d => d.week != null);
+  let nextKey = null;
+  if (grouped) { const nd = currentPlan.days.find(d => !doneNames[d.name]); nextKey = nd ? nd.key : null; }
+  const btn = d => '<button class="day-btn' + (doneNames[d.name] && grouped ? ' done' : '') + (d.key === nextKey ? ' next' : '') + (d.deload ? ' dl' : '') + '" data-key="' + esc(d.key) + '">' + esc(d.key) + (doneNames[d.name] && grouped ? ' ✓' : '') + '<br>' + esc(d.type || '') + (d.key === nextKey ? '<br><small>next</small>' : '') + '</button>';
+  if (!grouped) sel.innerHTML = currentPlan.days.map(btn).join('');
+  else {
+    const weeks = [];
+    currentPlan.days.forEach(d => { const w = d.week; let g = weeks.find(x => x.w === w); if (!g) { g = { w, days: [] }; weeks.push(g); } g.days.push(d); });
+    sel.innerHTML = weeks.map(g => '<div class="wk-row"><div class="wk-label">Week ' + esc(g.w) + (g.days.some(d => d.deload) ? ' • deload' : '') + '</div><div class="wk-days">' + g.days.map(btn).join('') + '</div></div>').join('');
+  }
+  document.querySelectorAll('.day-btn').forEach(b => { b.onclick = () => selectDay(b.dataset.key); });
+  if (currentDayKey) document.querySelectorAll('.day-btn').forEach(b => b.classList.toggle('active', b.dataset.key === currentDayKey));
+};
+
+// ---------- Weekly readiness / deload check (Helms) and flexible session swap ----------
+const READY_KEY = 'workGymWeeklyCheck';
+const READY_QS = ['Dreading the gym?', 'Sleep worse than normal?', 'Reps or loads slipping?', 'Stress higher than normal?', 'Aches or pain worse than normal?'];
+function readWeeklyChecks() { try { const a = JSON.parse(PLS.getItem(READY_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+function lastWeeklyCheck() { const a = readWeeklyChecks(); return a.length ? a[a.length - 1] : null; }
+function daysSince(day) { try { return Math.round((new Date(todayLocal() + 'T12:00:00') - new Date(day + 'T12:00:00')) / 86400000); } catch (e) { return 99; } }
+function lightestDayKey(day) {
+  const pool = currentPlan.days.filter(d => (day && day.week != null ? d.week === day.week : true) && !d.deload);
+  const lk = currentPlan.block && currentPlan.block.lightestDay;
+  if (lk) { const f = pool.find(d => d.key.endsWith(lk) || d.key === lk); if (f) return f.key; }
+  let best = null, bs = 1e9;
+  pool.forEach(d => { const s = d.exercises.reduce((a, e) => a + (+e.sets || 0), 0); if (s < bs) { bs = s; best = d.key; } });
+  return best;
+}
+function weeklyCheckCardHtml() {
+  const last = lastWeeklyCheck();
+  const ago = last ? daysSince(last.date) : null;
+  const due = !last || ago >= 7;
+  const res = last ? (last.yes >= 2 ? 'Last check: ' + last.yes + '/5 yes — deload flagged' : 'Last check: ' + last.yes + '/5 yes — carry on') + ' (' + (ago === 0 ? 'today' : ago + ' d ago') + ')' : 'Not done yet';
+  return '<div class="ex-card wk-check' + (due ? ' due' : '') + '"><div class="ex-name" style="font-size:0.95rem">Weekly readiness check' + (due ? ' • due' : '') + '</div><div class="ex-meta">' + esc(res) + '</div><button class="mini-btn" id="wkCheckBtn">' + (due ? 'Do the 5-question check' : 'Redo check') + '</button></div>';
+}
+function swapNoteHtml(day) {
+  const custom = currentPlan.block && currentPlan.block.swapNote;
+  const lk = lightestDayKey(day);
+  const txt = custom || 'Wrecked after a brutal shift? Do this week\'s lightest session instead and pick the order back up next time. Never cram two missed sessions together.';
+  return '<details class="ex-card swap-note-card"><summary>Brutal shift? Session swap rule</summary><div class="ex-meta" style="margin-top:6px">' + esc(txt) + '</div>' + (lk && lk !== day.key ? '<button class="mini-btn" id="swapLightBtn" data-key="' + esc(lk) + '">Open lightest session (' + esc(lk) + ')</button>' : '') + '</details>';
+}
+function bindWeeklyCheck() {
+  const b = document.getElementById('wkCheckBtn'); if (b) b.onclick = e => { e.stopPropagation(); openWeeklyCheck(); };
+  const s = document.getElementById('swapLightBtn'); if (s) s.onclick = e => { e.stopPropagation(); selectDay(s.dataset.key); };
+}
+function openWeeklyCheck() {
+  let ov = document.getElementById('wkCheckOverlay');
+  if (!ov) { ov = document.createElement('div'); ov.id = 'wkCheckOverlay'; ov.className = 'wk-overlay'; document.body.appendChild(ov); }
+  const ans = READY_QS.map(() => false);
+  const paint = () => {
+    const yes = ans.filter(Boolean).length;
+    ov.innerHTML = '<div class="wk-sheet"><h3 style="margin:0 0 4px">Weekly readiness check</h3><div class="prog-sub">Tap every one that is true this week.</div>' +
+      READY_QS.map((q, i) => '<button class="pick wkq' + (ans[i] ? ' on' : '') + '" data-i="' + i + '">' + (ans[i] ? '✓ ' : '') + esc(q) + '</button>').join('') +
+      '<div class="ready-suggest on" style="margin-top:8px">' + (yes >= 2 ? yes + ' yes: deload flagged. Take a deload week now (sets cut, same weights, 3+ reps short), or at least swap today to the lightest session.' : yes + ' yes: carry on with the plan.') + '</div>' +
+      '<button class="big btn-done" id="wkSave" style="width:100%;margin-top:8px">Save check</button>' +
+      (yes >= 2 ? '<button class="big" id="wkDeload" style="width:100%;margin-top:8px;background:#2a2440;color:#d9ceff">Save + start deload week</button>' : '') +
+      '<button class="btn-secondary" id="wkClose" style="width:100%">Cancel</button></div>';
+    ov.querySelectorAll('.wkq').forEach(x => { x.onclick = () => { ans[+x.dataset.i] = !ans[+x.dataset.i]; paint(); }; });
+    const save = () => { const a = readWeeklyChecks(); a.push({ date: todayLocal(), answers: ans.slice(), yes: ans.filter(Boolean).length }); PLS.setItem(READY_KEY, JSON.stringify(a.slice(-52))); };
+    document.getElementById('wkSave').onclick = () => { save(); ov.remove(); toast('Weekly check saved'); if (currentDayKey) selectDay(currentDayKey); };
+    const dl = document.getElementById('wkDeload'); if (dl) dl.onclick = () => { save(); ov.remove(); startDeload(7); if (currentDayKey) selectDay(currentDayKey); };
+    document.getElementById('wkClose').onclick = () => ov.remove();
+  };
+  paint();
 }
 
 wgBoot();

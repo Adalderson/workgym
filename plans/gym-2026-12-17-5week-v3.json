@@ -1,0 +1,2189 @@
+{
+ "generated": "2026-12-17",
+ "profile": "Adam",
+ "mode": "gym",
+ "name": "5-Week Block 3 (v3): 4-week build + deload, Dec 17 – Jan 19",
+ "block": {
+  "start": "2026-12-17",
+  "end": "2027-01-19",
+  "weeks": 5,
+  "supersetRest": 15,
+  "lightestDay": "5",
+  "note": "Block 3 replaces the old Week 2 (gym-2026-12-17-5day-v2 stays saved). 5 sessions a week, about 30-40 min, rest days Sun + Wed; run sessions in order and just hit Start — calendar dates are a guide. Weeks 1-4 build (RIR: compounds 3 → 1-2, isolations 2 → 0-1), Week 5 deloads (about half the sets, same weights, 3+ RIR). Lagging muscles lead one session each: side delts (Day 2), calves (Day 3), biceps + triceps (Day 4). Superset pairs (same letter): do A1 then go straight to A2, rest after the pair. Rest: 2 min on trap bar RDL, goblet squat and presses, 75-90 s on rows/pulldowns/leg press/hip thrust, 45-60 s on isolations. Double progression on everything: add load only when all sets hit the top of the range at the week's lowest RIR. Log DBs per hand, except Goblet Squat, Hip Thrust and Russian Twist (one DB). Gravitron: log the real assist. Straps on RDLs, rows, pulldowns and SL RDLs; neutral grips whenever the right wrist talks. Do the 5-question weekly check every Thursday before Day 1: 2+ yes = deload now or swap to the lightest session. Dec 30–Jan 6 off week: keep going if you have the gym, otherwise pause and resume Jan 7.",
+  "swapNote": "Wrecked after a brutal night (under 5 h sleep, energy 1-2/5)? Do this week's Day 5 (lightest session) instead, at 2-3 RIR, and pick the normal order back up next session. If only the right wrist/forearm is cranky, keep the session but swap grip-heavy moves to strapped or machine versions and run those at 12-20 reps (targeted deload). Never cram two missed sessions together."
+ },
+ "warmUp": "Quick warm-up card, then 1-2 ramp-up sets (50% and 75%) on the first compound. On Day 2 and Day 4 the first move is light isolation, so one feeler set is enough.",
+ "finisher": "Optional 5-10 min easy StairMaster or an incline walk after lifting. Skip on low-sleep days.",
+ "exerciseNotes": {
+  "Trap Bar Romanian Deadlift": {
+   "cue": "Stand in the bar, soft knees, push the hips straight back with a flat back and the bar brushing the legs. Squeeze the glutes to stand tall.",
+   "stretch": "Lower 3 s until the hamstrings are fully stretched (about mid-shin); depth is set by a flat back, not by touching the floor. No bounce.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. Jumps of 10 lb. Never grind to 0 RIR on this one."
+  },
+  "Assisted Pull-up (Gravitron)": {
+   "cue": "Dead hang, shoulders down, drive the elbows to the ribs, chin over the bar. Log the real assist number (lower = harder).",
+   "stretch": "2 s lowering into a full dead hang with the lats stretched. Last set: 3-5 lengthened partials in the bottom third after full reps run out.",
+   "wrist": "Neutral grip handles if the right wrist complains; straps are fine.",
+   "progress": "When every set hits 10 at the week's lowest RIR, drop the assist 5-10 lb."
+  },
+  "Goblet Squat (DB)": {
+   "cue": "One DB at the chest (weight = the one dumbbell), elbows in, sit down between the heels, chest up, whole foot down.",
+   "stretch": "3 s down to full depth, brief pause in the hole, then drive up.",
+   "wrist": "Hold the DB by the head, palms cupped under the top plate — no wrist bend.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. Jumps of 5 lb; the rack tops out at 80, so after 70 add a 2 s pause at the bottom instead of load."
+  },
+  "Seated Cable Row": {
+   "cue": "Sit tall, pull to the lower ribs, squeeze the shoulder blades, no rocking or shrugging.",
+   "stretch": "Let the shoulder blades reach fully forward on every rep without rounding the low back. Last set: lengthened partials in the stretched front half.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral V-handle.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep."
+  },
+  "Reverse Pec Deck": {
+   "cue": "Chest on the pad, slight elbow bend locked, sweep back with the rear delts. No shrug.",
+   "stretch": "Let the arms come all the way forward until the rear delts stretch, 2 s return.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "45-Degree Back Extension (glute focus)": {
+   "cue": "Pad below the hip crease, slight upper-back round, feet turned out. Rise by squeezing the glutes to a straight line; don't arch past neutral.",
+   "stretch": "Lower slowly to a full hip bend.",
+   "progress": "Reps to 20, then hold a DB or plate at the chest (start 10-25 lb)."
+  },
+  "Cable Lateral Raise": {
+   "cue": "Low pulley, cable behind the body, slight lean away. Lead with the elbow to shoulder height, 2 s down.",
+   "stretch": "Start each rep with the hand crossed in front of the hips so the side delt is loaded long. Last set: lengthened partials in the bottom half.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. Stay at 11 until all sets hit 20, then the next pin.",
+   "wrist": "Cuff/strap around the wrist instead of gripping the handle if the forearm is tired."
+  },
+  "Dumbbell Bench Press": {
+   "cue": "Shoulder blades pinned, feet planted, lower to the mid-chest, press up and slightly in.",
+   "stretch": "3 s lowering to a deep chest stretch, DBs just outside the chest.",
+   "wrist": "Wrists stacked over elbows, neutral or slightly turned grip if the right wrist talks.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Seated Dumbbell Shoulder Press": {
+   "cue": "Bench at 80-85°, brace, press to biceps-by-ears, no big low-back arch.",
+   "stretch": "Lower until the DBs reach ear-to-chin level under control.",
+   "wrist": "Neutral (palms in) grip is fine and kinder to the wrist.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. You're stuck at 30x8 — own 30 for 3x10 at 2 RIR before 35."
+  },
+  "French Pectoral Fly": {
+   "cue": "Seat so handles are at mid-chest. Elbows softly bent and fixed, hug the handles together, no shoulder roll.",
+   "stretch": "Open wide to a full chest stretch, 2-3 s on the way back, pause 1 s at the stretch.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Cable Triceps Pushdown": {
+   "cue": "Rope at the high pulley, elbows pinned at the sides, split the rope at the bottom.",
+   "stretch": "Let the hands rise to just past 90° without the elbows drifting forward.",
+   "wrist": "Rope keeps the wrist neutral — use it over a straight bar.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Cable Crunch or Hanging Knee Raise": {
+   "cue": "Kneel, rope by the ears, curl the ribs toward the hips — round the spine, don't hinge at the hips.",
+   "stretch": "Let the abs stretch tall at the top of each rep.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. Captain's chair knee raise is the swap if the stack is busy."
+  },
+  "Leg Press Calf Raise": {
+   "cue": "Balls of the feet on the bottom edge of the platform, knees straight (not locked), safeties set. Press onto the big toe.",
+   "stretch": "Sink the heels all the way down and pause 2 s in the stretch every rep. Last set: lengthened partials in the bottom half to failure.",
+   "progress": "Start around 180-200 lb and find 15 reps at 2 RIR. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. 10 lb jumps."
+  },
+  "Hip Thrust (shoulders on bench + DB)": {
+   "cue": "Upper back on the bench, one DB on a pad in the hip crease (weight = the one dumbbell), feet flat, shins vertical at the top.",
+   "stretch": "Control the drop to a deep hip bend; squeeze 1 s at lockout, ribs down.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. At 80 (rack max) switch to 2 s pauses at the top or a 3 s lowering."
+  },
+  "Leg Press": {
+   "cue": "Feet mid-platform shoulder width, lower until the knees are deep without the low back peeling off the pad, drive through mid-foot.",
+   "stretch": "3 s lowering to full depth.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 10 lb jumps. Last week's last set was 0 RIR — keep 1-2 RIR."
+  },
+  "Single-Leg Romanian Deadlift (DB)": {
+   "cue": "DB in each hand (logged per hand), soft standing knee, hips square, hinge until the hamstring stretches, stand with the glute.",
+   "stretch": "Slow 3 s lowering; reach the back heel to the wall.",
+   "wrist": "Straps on. Light fingertip touch on the rack for balance is fine.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Leg Curl Machine": {
+   "cue": "Knee lined up with the pivot, pad above the heels, hips pressed down. Curl, squeeze 1 s.",
+   "stretch": "Lower slowly to fully straight legs, lean the torso forward slightly for more hamstring stretch.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Leg Extension Machine": {
+   "isNew": true,
+   "cue": "Pad on the lower shin, knee lined up with the machine pivot, grip the handles. Kick to straight, squeeze 1 s.",
+   "stretch": "Lower slowly to a deep knee bend.",
+   "progress": "Find 12-15 reps at 2 RIR on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Helms 3e: quads need an isolation (rectus femoris isn't trained well by squats/leg press). Lets the quads get volume without more spinal or grip load. Same Paramount curl/extension machine — do the curls, flip the pad, do the extensions."
+  },
+  "Bayesian Cable Curl": {
+   "isNew": true,
+   "cue": "Low pulley single handle, face away, step forward so the arm trails behind you. Curl without the elbow drifting forward.",
+   "stretch": "Lower all the way until the biceps is stretched with the arm behind the body.",
+   "wrist": "Any grip — neutral (hammer) is fine and wrist-friendly. Stop if the right wrist pinches.",
+   "progress": "Find 12-15 at 2 RIR per arm on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Schoenfeld 2e + Helms 3e: biceps grow more when loaded at long lengths. Cable keeps tension where preacher curls go slack, and it's lagging-muscle priority work done first."
+  },
+  "Overhead Cable Triceps Extension": {
+   "isNew": true,
+   "cue": "Rope at mid/low pulley, face away, staggered stance, elbows by the ears and pointed forward. Extend to straight arms.",
+   "stretch": "Let the hands sink behind the head for a deep long-head stretch.",
+   "wrist": "Rope keeps the wrist neutral.",
+   "progress": "Find 12-15 at 2 RIR on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Overhead work trains the long head in the stretched position and beat pushdowns for triceps growth in a 2023 trial (Schoenfeld/Helms). Closes the triceps gap."
+  },
+  "Lat Pulldown": {
+   "isNew": true,
+   "cue": "Thighs under the pads, slight lean back, elbows drive down to the ribs, bar to the upper chest.",
+   "stretch": "Let the bar rise until the lats fully stretch and the shoulders reach up. Last set: lengthened partials in the top half.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral or shoulder-width grip.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep.",
+   "why": "Helms 3e wants two vertical pulls a week; this gives a loadable, stretch-focused second one beside the Gravitron without more grip-demanding hangs."
+  },
+  "Chest-Supported Dumbbell Row": {
+   "cue": "Chest on a 30-45° incline bench, DBs per hand, row elbows back toward the hips.",
+   "stretch": "Let the DBs hang to a full shoulder-blade stretch every rep. Last set: lengthened partials at the bottom.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Plank": {
+   "cue": "Forearms under the shoulders, glutes and abs tight, straight line head to heels.",
+   "progress": "At 75 s add a plate on the back instead of more time."
+  },
+  "Incline Dumbbell Press": {
+   "cue": "Bench at 30°, shoulder blades pinned, lower to the upper chest, press up.",
+   "stretch": "3 s lowering to a full upper-chest stretch.",
+   "wrist": "Neutral or slightly turned grip if the right wrist talks; back to 30s only if the forearm stays quiet.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep."
+  },
+  "Preacher Curl Machine": {
+   "cue": "Armpits snug on the pad, curl without lifting the elbows, squeeze at the top.",
+   "stretch": "Lower to almost straight under control — the bottom is the money zone.",
+   "wrist": "Keep the wrist straight, don't curl it.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  }
+ },
+ "days": [
+  {
+   "key": "W1-1",
+   "week": 1,
+   "name": "Week 1 – Day 1: Back + Hinge/Squat + Glutes (Thu 12/17)",
+   "type": "Back/Hinge",
+   "focus": "Hinge + vertical pull • Intro week: ~80% of peak volume, stop further from failure",
+   "note": "Intro week. Compounds stop 3 reps short, isolations 2 short. Beat your logs by reps, not ego.",
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 3,
+     "reps": "6-10 • 3 RIR",
+     "rest": 120,
+     "rir": "3",
+     "targetReps": "6-10",
+     "targetWeight": 135,
+     "goal": "Start 135 — last 135x8 @2 (12/10)."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 115,
+     "goal": "Start 115 — last 110 assist x8 @1 (12/10), 120x10 @2 (12/14). (assist — lower is harder)"
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 3,
+     "reps": "6-10 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "6-10",
+     "targetWeight": 65,
+     "goal": "Start 65 — last 60x10 @1 x3 (12/10). One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 3,
+     "reps": "8-12 • 3-2 RIR",
+     "rest": 75,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 125,
+     "goal": "Start 125 — last 120x10 @1 (12/10), 110x12 @2 (12/15)."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "targetWeight": 72,
+     "goal": "Start 72 — last 79.8x15 @0, 66x15 @2 (12/14).",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 2,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "goal": "last BW x15 @2 (12/12).",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-2",
+   "week": 1,
+   "name": "Week 1 – Day 2: Side Delts First + Chest + Triceps (Fri 12/18)",
+   "type": "Delts/Chest",
+   "focus": "Side delts lead • Intro week: ~80% of peak volume, stop further from failure",
+   "note": "Intro week. Compounds stop 3 reps short, isolations 2 short. Beat your logs by reps, not ego.",
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Start 11 — last 11x15 @2 at the low pulley (12/14)."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 120,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 45,
+     "goal": "Start 45 — last 45x8 @2 x3 (12/11)."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 30,
+     "goal": "Start 30 — last 30x8 @2/@1/@0 (12/11)."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 92.3,
+     "goal": "Start 92.3 — last 105.6x15 @0 (12/11); 79.2x12 @2 on the wrist-easy day (12/15).",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "First logged block: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 143,
+     "goal": "Start 143 — last 143x15 @1 (12/11)."
+    }
+   ]
+  },
+  {
+   "key": "W1-3",
+   "week": 1,
+   "name": "Week 1 – Day 3: Calves First + Glutes + Quads + Hams (Sat 12/19)",
+   "type": "Legs",
+   "focus": "Calves lead • Intro week: ~80% of peak volume, stop further from failure",
+   "note": "Intro week. Compounds stop 3 reps short, isolations 2 short. Beat your logs by reps, not ego.",
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 4,
+     "reps": "10-15 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "First logged block: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 3,
+     "reps": "8-12 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 65,
+     "goal": "Start 65 — last 60x12 one DB (12/12). One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 3,
+     "reps": "8-12 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 340,
+     "goal": "Start 340 — last 340x10 @2/@2/@0 (12/12)."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 2,
+     "reps": "8-12/leg • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "8-12",
+     "targetWeight": 45,
+     "goal": "Start 45 — last 45x12 @1 per hand (12/12)."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 80,
+     "goal": "Start 80 — last 80x12 @1 (12/12)."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "New exercise: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-4",
+   "week": 1,
+   "name": "Week 1 – Day 4: Arms First + Lats + Upper Back + Delts (Mon 12/21)",
+   "type": "Arms/Back",
+   "focus": "Arms lead • Intro week: ~80% of peak volume, stop further from failure",
+   "note": "Intro week. Compounds stop 3 reps short, isolations 2 short. Beat your logs by reps, not ego.",
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "New exercise: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "New exercise: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 3,
+     "reps": "8-12 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 120,
+     "goal": "Start 120 — last 120x10 (Nov).",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Chest-Supported Dumbbell Row",
+     "sets": 3,
+     "reps": "8-12 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 35,
+     "goal": "Start 35 — last 30x12 @3+ per hand (12/14)."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Start 11 — last 11x15 @2 at the low pulley (12/14).",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "targetWeight": 72,
+     "goal": "Start 72 — last 79.8x15 @0, 66x15 @2 (12/14).",
+     "superset": "B"
+    },
+    {
+     "name": "Plank",
+     "sets": 2,
+     "reps": "45-60s • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "45-60s",
+     "goal": "last 60s x2 (12/14).",
+     "alternatives": [
+      "Hanging Knee Raise",
+      "Russian Twist (DB)",
+      "Dead Bug"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-5",
+   "week": 1,
+   "name": "Week 1 – Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 12/22)",
+   "type": "Chest/Back",
+   "focus": "Lightest session — the swap day • Intro week: ~80% of peak volume, stop further from failure",
+   "note": "Intro week. Compounds stop 3 reps short, isolations 2 short. Beat your logs by reps, not ego.",
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 120,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 30,
+     "goal": "Start 30 — last 30x8 @1 (12/9); 25x10 wrist-easy (12/15)."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "10-15 • 3-2 RIR",
+     "rest": 75,
+     "rir": "3-2",
+     "targetReps": "10-15",
+     "targetWeight": 115,
+     "goal": "Start 115 — last 120x10 @1 (12/10), 110x12 @2 (12/15)."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "12-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-15",
+     "targetWeight": 92.3,
+     "goal": "Start 92.3 — last 105.6x15 @0 (12/11); 79.2x12 @2 on the wrist-easy day (12/15).",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 2,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Start 11 — last 11x15 @2 at the low pulley (12/14).",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 45,
+     "goal": "Start 45 — last 40x12 @2 (12/14).",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "First logged block: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "First logged block: find a weight that gives the top of the range at 2 RIR, then log it.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-1",
+   "week": 2,
+   "name": "Week 2 – Day 1: Back + Hinge/Squat + Glutes (Thu 12/24)",
+   "type": "Back/Hinge",
+   "focus": "Hinge + vertical pull • Build week: add sets on lagging muscles",
+   "note": "Build week. One more set on side delts, chest fly, quads and calves.",
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 120,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 145,
+     "goal": "Guide 145 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 110,
+     "goal": "Guide 110 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. (assist — lower is harder)"
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 3,
+     "reps": "6-10 • 3-2 RIR",
+     "rest": 90,
+     "rir": "3-2",
+     "targetReps": "6-10",
+     "targetWeight": 65,
+     "goal": "Guide 65 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 130,
+     "goal": "Guide 130 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "targetWeight": 79.8,
+     "goal": "Guide 79.8 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 2,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-2",
+   "week": 2,
+   "name": "Week 2 – Day 2: Side Delts First + Chest + Triceps (Fri 12/25)",
+   "type": "Delts/Chest",
+   "focus": "Side delts lead • Build week: add sets on lagging muscles",
+   "note": "Build week. One more set on side delts, chest fly, quads and calves.",
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Guide 11 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 45,
+     "goal": "Guide 45 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 30,
+     "goal": "Guide 30 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 3,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "targetWeight": 92.3,
+     "goal": "Guide 92.3 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 3,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 45,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "targetWeight": 154,
+     "goal": "Guide 154 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    }
+   ]
+  },
+  {
+   "key": "W2-3",
+   "week": 2,
+   "name": "Week 2 – Day 3: Calves First + Glutes + Quads + Hams (Sat 12/26)",
+   "type": "Legs",
+   "focus": "Calves lead • Build week: add sets on lagging muscles",
+   "note": "Build week. One more set on side delts, chest fly, quads and calves.",
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 4,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 45,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 70,
+     "goal": "Guide 70 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 4,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 350,
+     "goal": "Guide 350 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 2,
+     "reps": "8-12/leg • 3-2 RIR",
+     "rest": 60,
+     "rir": "3-2",
+     "targetReps": "8-12",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "targetWeight": 85,
+     "goal": "Guide 85 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 2,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-4",
+   "week": 2,
+   "name": "Week 2 – Day 4: Arms First + Lats + Upper Back + Delts (Mon 12/28)",
+   "type": "Arms/Back",
+   "focus": "Arms lead • Build week: add sets on lagging muscles",
+   "note": "Build week. One more set on side delts, chest fly, quads and calves.",
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 3,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 125,
+     "goal": "Guide 125 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Chest-Supported Dumbbell Row",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 35,
+     "goal": "Guide 35 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Guide 11 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "targetWeight": 79.8,
+     "goal": "Guide 79.8 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Plank",
+     "sets": 2,
+     "reps": "45-60s • 2-1 RIR",
+     "rest": 45,
+     "rir": "2-1",
+     "targetReps": "45-60s",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Hanging Knee Raise",
+      "Russian Twist (DB)",
+      "Dead Bug"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-5",
+   "week": 2,
+   "name": "Week 2 – Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 12/29)",
+   "type": "Chest/Back",
+   "focus": "Lightest session — the swap day • Build week: add sets on lagging muscles",
+   "note": "Build week. One more set on side delts, chest fly, quads and calves.",
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 30,
+     "goal": "Guide 30 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 120,
+     "goal": "Guide 120 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "12-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-15",
+     "targetWeight": 92.3,
+     "goal": "Guide 92.3 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "12-20",
+     "targetWeight": 11,
+     "goal": "Guide 11 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 2,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "targetWeight": 45,
+     "goal": "Guide 45 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 60,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 4,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 45,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-1",
+   "week": 3,
+   "name": "Week 3 – Day 1: Back + Hinge/Squat + Glutes (Thu 12/31)",
+   "type": "Back/Hinge",
+   "focus": "Hinge + vertical pull • Build week: isolations to 1-0 RIR",
+   "note": "Build week. Isolations go to 1-0 RIR on the last set; compounds stay 2 short. Dec 30–Jan 6 is your off week: if you have the gym, keep rolling; if not, pause here and resume on Jan 7 — don't cram.",
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 150,
+     "goal": "Guide 150 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 3,
+     "reps": "6-10 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "6-10",
+     "targetWeight": 105,
+     "goal": "Guide 105 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. (assist — lower is harder)"
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 70,
+     "goal": "Guide 70 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 3,
+     "reps": "8-12 • 2-1 RIR",
+     "rest": 75,
+     "rir": "2-1",
+     "targetReps": "8-12",
+     "targetWeight": 135,
+     "goal": "Guide 135 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 3,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "targetWeight": 79.8,
+     "goal": "Guide 79.8 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 2,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-2",
+   "week": 3,
+   "name": "Week 3 – Day 2: Side Delts First + Chest + Triceps (Fri 1/1)",
+   "type": "Delts/Chest",
+   "focus": "Side delts lead • Build week: isolations to 1-0 RIR",
+   "note": "Build week. Isolations go to 1-0 RIR on the last set; compounds stay 2 short. Dec 30–Jan 6 is your off week: if you have the gym, keep rolling; if not, pause here and resume on Jan 7 — don't cram.",
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 3,
+     "reps": "6-10 • 2-1 RIR",
+     "rest": 120,
+     "rir": "2-1",
+     "targetReps": "6-10",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 3,
+     "reps": "6-10 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Guide 35 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 105.6,
+     "goal": "Guide 105.6 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "10-15",
+     "targetWeight": 154,
+     "goal": "Guide 154 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    }
+   ]
+  },
+  {
+   "key": "W3-3",
+   "week": 3,
+   "name": "Week 3 – Day 3: Calves First + Glutes + Quads + Hams (Sat 1/2)",
+   "type": "Legs",
+   "focus": "Calves lead • Build week: isolations to 1-0 RIR",
+   "note": "Build week. Isolations go to 1-0 RIR on the last set; compounds stay 2 short. Dec 30–Jan 6 is your off week: if you have the gym, keep rolling; if not, pause here and resume on Jan 7 — don't cram.",
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 45,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 3,
+     "reps": "8-12 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "8-12",
+     "targetWeight": 75,
+     "goal": "Guide 75 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 4,
+     "reps": "8-12 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "8-12",
+     "targetWeight": 360,
+     "goal": "Guide 360 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 2,
+     "reps": "8-12/leg • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 85,
+     "goal": "Guide 85 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-4",
+   "week": 3,
+   "name": "Week 3 – Day 4: Arms First + Lats + Upper Back + Delts (Mon 1/4)",
+   "type": "Arms/Back",
+   "focus": "Arms lead • Build week: isolations to 1-0 RIR",
+   "note": "Build week. Isolations go to 1-0 RIR on the last set; compounds stay 2 short. Dec 30–Jan 6 is your off week: if you have the gym, keep rolling; if not, pause here and resume on Jan 7 — don't cram.",
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 3,
+     "reps": "8-12 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "8-12",
+     "targetWeight": 130,
+     "goal": "Guide 130 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Chest-Supported Dumbbell Row",
+     "sets": 3,
+     "reps": "8-12 • 2-1 RIR",
+     "rest": 90,
+     "rir": "2-1",
+     "targetReps": "8-12",
+     "targetWeight": 40,
+     "goal": "Guide 40 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11.",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "targetWeight": 79.8,
+     "goal": "Guide 79.8 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Plank",
+     "sets": 2,
+     "reps": "45-60s • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "45-60s",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Hanging Knee Raise",
+      "Russian Twist (DB)",
+      "Dead Bug"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-5",
+   "week": 3,
+   "name": "Week 3 – Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 1/5)",
+   "type": "Chest/Back",
+   "focus": "Lightest session — the swap day • Build week: isolations to 1-0 RIR",
+   "note": "Build week. Isolations go to 1-0 RIR on the last set; compounds stay 2 short. Dec 30–Jan 6 is your off week: if you have the gym, keep rolling; if not, pause here and resume on Jan 7 — don't cram.",
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 3,
+     "reps": "6-10 • 2-1 RIR",
+     "rest": 120,
+     "rir": "2-1",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Guide 35 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "10-15 • 2-1 RIR",
+     "rest": 75,
+     "rir": "2-1",
+     "targetReps": "10-15",
+     "targetWeight": 120,
+     "goal": "Guide 120 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "12-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-15",
+     "targetWeight": 105.6,
+     "goal": "Guide 105.6 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11.",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 45,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-1",
+   "week": 4,
+   "name": "Week 4 – Day 1: Back + Hinge/Squat + Glutes (Thu 1/7)",
+   "type": "Back/Hinge",
+   "focus": "Hinge + vertical pull • Peak week: hardest week of the block",
+   "note": "Peak week. Hardest week of the block — compounds 1-2 short, isolations 0-1. Run the weekly check before Thursday.",
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 155,
+     "goal": "Guide 155 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 3,
+     "reps": "6-10 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "6-10",
+     "targetWeight": 100,
+     "goal": "Guide 100 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. (assist — lower is harder)"
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 70,
+     "goal": "Guide 70 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 140,
+     "goal": "Guide 140 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 3,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "targetWeight": 86,
+     "goal": "Guide 86 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 2,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-2",
+   "week": 4,
+   "name": "Week 4 – Day 2: Side Delts First + Chest + Triceps (Fri 1/8)",
+   "type": "Delts/Chest",
+   "focus": "Side delts lead • Peak week: hardest week of the block",
+   "note": "Peak week. Hardest week of the block — compounds 1-2 short, isolations 0-1. Run the weekly check before Thursday.",
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 3,
+     "reps": "6-10 • 1-2 RIR",
+     "rest": 120,
+     "rir": "1-2",
+     "targetReps": "6-10",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 3,
+     "reps": "6-10 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Guide 35 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 105.6,
+     "goal": "Guide 105.6 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "10-15",
+     "targetWeight": 165,
+     "goal": "Guide 165 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    }
+   ]
+  },
+  {
+   "key": "W4-3",
+   "week": 4,
+   "name": "Week 4 – Day 3: Calves First + Glutes + Quads + Hams (Sat 1/9)",
+   "type": "Legs",
+   "focus": "Calves lead • Peak week: hardest week of the block",
+   "note": "Peak week. Hardest week of the block — compounds 1-2 short, isolations 0-1. Run the weekly check before Thursday.",
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 45,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 80,
+     "goal": "Guide 80 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps. One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 4,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 370,
+     "goal": "Guide 370 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 2,
+     "reps": "8-12/leg • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 55,
+     "goal": "Guide 55 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 90,
+     "goal": "Guide 90 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-4",
+   "week": 4,
+   "name": "Week 4 – Day 4: Arms First + Lats + Upper Back + Delts (Mon 1/11)",
+   "type": "Arms/Back",
+   "focus": "Arms lead • Peak week: hardest week of the block",
+   "note": "Peak week. Hardest week of the block — compounds 1-2 short, isolations 0-1. Run the weekly check before Thursday.",
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 135,
+     "goal": "Guide 135 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Chest-Supported Dumbbell Row",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 40,
+     "goal": "Guide 40 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11.",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "targetWeight": 86,
+     "goal": "Guide 86 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Plank",
+     "sets": 2,
+     "reps": "45-60s • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "45-60s",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Hanging Knee Raise",
+      "Russian Twist (DB)",
+      "Dead Bug"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-5",
+   "week": 4,
+   "name": "Week 4 – Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 1/12)",
+   "type": "Chest/Back",
+   "focus": "Lightest session — the swap day • Peak week: hardest week of the block",
+   "note": "Peak week. Hardest week of the block — compounds 1-2 short, isolations 0-1. Run the weekly check before Thursday.",
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 3,
+     "reps": "6-10 • 1-2 RIR",
+     "rest": 120,
+     "rir": "1-2",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Guide 35 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "targetWeight": 125,
+     "goal": "Guide 125 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "12-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-15",
+     "targetWeight": 105.6,
+     "goal": "Guide 105.6 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "12-20",
+     "goal": "Next pin only after every set hits 20 at 11.",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "targetWeight": 50,
+     "goal": "Guide 50 if last week hit the top of the range at target RIR; otherwise repeat last week's weight and add reps.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 3,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 60,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-0 RIR",
+     "rest": 45,
+     "rir": "1-0",
+     "targetReps": "10-15",
+     "goal": "Beat last week's reps at the same weight first.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W5-1",
+   "week": 5,
+   "name": "Week 5 – Day 1: Back + Hinge/Squat + Glutes (Thu 1/14)",
+   "type": "Deload Back/Hinge",
+   "focus": "Hinge + vertical pull • Deload: about half the sets, same weights, stop 3+ short",
+   "note": "Deload. About half the sets, keep Week 4's weights, stop 3+ reps short. Leave every session feeling fresh. You fly home Jan 20.",
+   "deload": true,
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 120,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 155,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 100,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short. (assist — lower is harder)"
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 70,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short. One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "8-12 • 3-4 RIR",
+     "rest": 75,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 140,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "targetWeight": 86,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 1,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W5-2",
+   "week": 5,
+   "name": "Week 5 – Day 2: Side Delts First + Chest + Triceps (Fri 1/15)",
+   "type": "Deload Delts/Chest",
+   "focus": "Side delts lead • Deload: about half the sets, same weights, stop 3+ short",
+   "note": "Deload. About half the sets, keep Week 4's weights, stop 3+ reps short. Leave every session feeling fresh. You fly home Jan 20.",
+   "deload": true,
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 2,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 120,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 50,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "targetWeight": 105.6,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 45,
+     "rir": "3",
+     "targetReps": "10-15",
+     "targetWeight": 165,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    }
+   ]
+  },
+  {
+   "key": "W5-3",
+   "week": 5,
+   "name": "Week 5 – Day 3: Calves First + Glutes + Quads + Hams (Sat 1/16)",
+   "type": "Deload Legs",
+   "focus": "Calves lead • Deload: about half the sets, same weights, stop 3+ short",
+   "note": "Deload. About half the sets, keep Week 4's weights, stop 3+ reps short. Leave every session feeling fresh. You fly home Jan 20.",
+   "deload": true,
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 45,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 3 sets, stop 3+ short.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 2,
+     "reps": "8-12 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 80,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short. One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 2,
+     "reps": "8-12 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 370,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 1,
+     "reps": "8-12/leg • 3-4 RIR",
+     "rest": 60,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 55,
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "targetWeight": 90,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W5-4",
+   "week": 5,
+   "name": "Week 5 – Day 4: Arms First + Lats + Upper Back + Delts (Mon 1/18)",
+   "type": "Deload Arms/Back",
+   "focus": "Arms lead • Deload: about half the sets, same weights, stop 3+ short",
+   "note": "Deload. About half the sets, keep Week 4's weights, stop 3+ reps short. Leave every session feeling fresh. You fly home Jan 20.",
+   "deload": true,
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 2,
+     "reps": "8-12 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 135,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Chest-Supported Dumbbell Row",
+     "sets": 2,
+     "reps": "8-12 • 3-4 RIR",
+     "rest": 90,
+     "rir": "3-4",
+     "targetReps": "8-12",
+     "targetWeight": 40,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 2,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 1,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "targetWeight": 86,
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short.",
+     "superset": "B"
+    },
+    {
+     "name": "Plank",
+     "sets": 1,
+     "reps": "45-60s • 3 RIR",
+     "rest": 45,
+     "rir": "3",
+     "targetReps": "45-60s",
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short.",
+     "alternatives": [
+      "Hanging Knee Raise",
+      "Russian Twist (DB)",
+      "Dead Bug"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W5-5",
+   "week": 5,
+   "name": "Week 5 – Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 1/19)",
+   "type": "Deload Chest/Back",
+   "focus": "Lightest session — the swap day • Deload: about half the sets, same weights, stop 3+ short",
+   "note": "Deload. About half the sets, keep Week 4's weights, stop 3+ reps short. Leave every session feeling fresh. You fly home Jan 20.",
+   "deload": true,
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 2,
+     "reps": "6-10 • 3-4 RIR",
+     "rest": 120,
+     "rir": "3-4",
+     "targetReps": "6-10",
+     "targetWeight": 35,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 1,
+     "reps": "10-15 • 3-4 RIR",
+     "rest": 75,
+     "rir": "3-4",
+     "targetReps": "10-15",
+     "targetWeight": 125,
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 1,
+     "reps": "12-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-15",
+     "targetWeight": 105.6,
+     "goal": "Deload: keep your Week 4 weight, 1 set, stop 3+ short.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 2,
+     "reps": "12-20 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "12-20",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "targetWeight": 50,
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 2,
+     "reps": "10-15 • 3 RIR",
+     "rest": 60,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 2 sets, stop 3+ short.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 45,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Deload: keep your Week 4 weight, 3 sets, stop 3+ short.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  }
+ ]
+}
