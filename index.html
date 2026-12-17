@@ -313,7 +313,7 @@
   .wl-file input { position:absolute; inset:0; opacity:0; cursor:pointer; }
   .wl-opt { width:100%; margin-top:10px; }
   body.no-profile .tab-bar, body.no-profile #moreMenu, body.no-profile footer { visibility:hidden; }
-  /* v5.5.0: coach notes, weeks, supersets, weekly check */
+  /* v5.5.1: coach notes, weeks, supersets, weekly check */
   .cchips { display:flex; flex-wrap:wrap; gap:4px; margin-top:4px; }
   .cchip { font-size:0.7rem; font-weight:700; padding:2px 7px; border-radius:999px; background:#22303c; color:#9fdcff; }
   .cchip.rir { background:#2a2440; color:#d9ceff; } .cchip.ss { background:#3a2a14; color:#ffb35c; } .cchip.new { background:#14382c; color:#7cf5d6; }
@@ -464,7 +464,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.0 (coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.1 (coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -476,7 +476,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v5.5.0';
+const WG_VERSION = 'v5.5.1';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -3178,7 +3178,8 @@ async function importPlanFromUrl(raw) {
   const s = planSummary(data);
   const same = currentPlan && JSON.stringify(currentPlan.days) === JSON.stringify(data.days);
   const busy = inWorkoutNow() && setWeights.length;
-  const msg = `Import this plan into ${activeProfileName()}'s profile?\n\n${s.name}\n${s.mode ? s.mode + ' • ' : ''}${s.days} days • ${s.exercises} exercises\n\n` + s.dayNames.map(n => '• ' + n).join('\n') +
+  const preview = s.dayNames.length > 6 ? s.dayNames.slice(0, 5).map(n => '• ' + n).concat([`• …and ${s.dayNames.length - 5} more days`]).join('\n') : s.dayNames.map(n => '• ' + n).join('\n');
+  const msg = `Import this plan into ${activeProfileName()}'s profile?\n\n${s.name}\n${s.mode ? s.mode + ' • ' : ''}${s.days} days • ${s.exercises} exercises\n\n` + preview +
     (same ? '\n\n(This plan is already loaded — importing again just refreshes it.)' : '') +
     (busy ? '\n\nYour workout in progress will be saved to history first.' : '') +
     '\n\nYour history and weights are kept.';
@@ -4466,7 +4467,7 @@ if ('serviceWorker' in navigator) {
 }
 
 
-// ======================= v5.5.0: coach notes, 5-week blocks, supersets, weekly readiness check =======================
+// ======================= v5.5.1: coach notes, 5-week blocks, supersets, weekly readiness check =======================
 // Additive only. Storage keys, history format and exercise names are unchanged. Every new plan field is optional,
 // so older plans (and Julie's/Bret's) behave exactly as before.
 // Plan fields: top-level exerciseNotes { "<exact name>": { cue, stretch, rir, wrist, progress, why, isNew } },
