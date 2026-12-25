@@ -1,0 +1,2496 @@
+{
+ "generated": "2026-12-25",
+ "profile": "Adam",
+ "mode": "gym",
+ "name": "SV Key Time Sailing Block v1: 4 weeks boat + optional Marathon gym week, Jan 20 - Feb 17",
+ "block": {
+  "start": "2027-01-20",
+  "end": "2027-02-17",
+  "weeks": 5,
+  "supersetRest": 15,
+  "lightestDay": "5",
+  "note": "Boat block right after the Block 3 deload. Goal: keep (or slowly build) muscle while cutting. 4 boat sessions a week, 30-45 min, plus an optional Day 5 for sailing or active recovery. Run sessions in order whenever the boat is still (anchor or dock); dates are a guide. Day 1 pull + hinge, Day 2 side delts + push, Day 3 legs, Day 4 arms + upper. Superset pairs (same letter, marked red) go back to back, rest after the pair. RIR by week: W1 compounds 3 / isolations 2-3, W2 2 / 2, W3 1-2 / 1, W4 1 / 0-1 (RP: average about 2-3 RIR, and keep volume well above maintenance while cutting). Progression on the boat: add reps to the top of the range first; then make it harder with body angle (suspension: more horizontal), anchor distance or band color (bands), slower 3-4 s lowering, and a 1 s pause in the stretch; last set of each move: 3-5 lengthened partials in the stretched range, because bands are lightest there. Log the setup (band color, feet position, bag fill) in the goal/notes so it's repeatable. No lunges, split squats or step-ups. Week 5 in the picker is the optional Marathon gym week: use it during whichever week you have gym access, in place of that week's boat days. Gear assumed: loop bands, a suspension trainer (TRX or rings), bodyweight; Aqua Bag unconfirmed.",
+  "swapNote": "Rough night, long passage, or low energy? Do Day 5 (sailing / active recovery) or cut Day 3/4 short, and pick the order back up next session. Never cram two missed sessions together. If the boat is moving, wait until you're anchored or tied up."
+ },
+ "warmUp": "5 min easy: arm circles, band pull-aparts, bodyweight squats, then 1-2 easy ramp-up sets of the first move.",
+ "finisher": "Optional 5-10 min easy walk, swim or dinghy row. Stretch the lats and pecs on the suspension straps.",
+ "exerciseNotes": {
+  "Suspension Row": {
+   "cue": "Face the anchor, straps shortened, body straight from head to heels, glutes tight. Pull the handles to the lower chest and squeeze the shoulder blades. Rings: same move (Overcoming Gravity Level 2 ring row), feet up if you can.",
+   "stretch": "Lower 3 s to straight arms and let the shoulder blades spread at the bottom. Last set: 3-5 lengthened partials in the bottom third after full reps run out.",
+   "wrist": "Neutral grip whenever the right wrist talks.",
+   "progress": "Progress in this order: add reps to the top of the range, then walk the feet forward so the body is more horizontal, then slow the lowering to 3-4 s (TRX book: 1:3 to 1:4 count), then wide elbows, then archer rows (Overcoming Gravity row ladder: row, wide row, archer row). Log the feet position so the angle is repeatable.",
+   "why": "Main horizontal pull on the boat.",
+   "isNew": true
+  },
+  "Ring Row (wide)": {
+   "cue": "Same as the Suspension Row but let the elbows flare 60-90 degrees and pull the elbows out in line with the body (Overcoming Gravity Level 3 wide ring row). Hits the upper back and rear delts harder.",
+   "stretch": "Lower 3 s to straight arms with the shoulder blades spread.",
+   "wrist": "Neutral grip if the right wrist talks.",
+   "progress": "Add reps, then make the body more horizontal, then archer ring rows (Overcoming Gravity Level 4).",
+   "isNew": true
+  },
+  "Band Lat Pulldown (kneeling)": {
+   "cue": "Band anchored high (boom, topping lift area, or dock beam). Kneel facing the anchor, arms straight overhead, pull the elbows down to the ribs and the hands to the upper chest.",
+   "stretch": "Let the arms go fully overhead at the top and feel the lats stretch for 1 s. Last set: 3-5 partials in the stretched top half.",
+   "wrist": "Neutral or palms-in grip if the right wrist talks.",
+   "progress": "Bands are lightest in the stretched position, so own the stretch first. Then add reps, then step or kneel farther from the anchor or use a thicker band (Strength Band Training: progress by reps, then next color).",
+   "isNew": true
+  },
+  "Band Romanian Deadlift": {
+   "cue": "Stand on the middle of the band, hold the ends at the thighs (or band behind you, between the legs, as in the Strength Band Training stiff-legged deadlift). Soft knees, push the hips straight back, flat back.",
+   "stretch": "Lower 3 s until the hamstrings are fully stretched. No bounce.",
+   "progress": "Add reps, then stand on more of the band (shorter working length = more tension), then a thicker band. Slow the lowering to 4 s before changing bands.",
+   "isNew": true
+  },
+  "Band Stiff-Legged Deadlift": {
+   "cue": "Strength Band Training stiff-legged deadlift: band anchored behind you and brought between the legs, held at the chest. Knees nearly straight, hips back, spine straight, go as deep as the hamstrings allow.",
+   "stretch": "3 s lowering into the full hamstring stretch.",
+   "progress": "Add reps, then move farther from the anchor, then a thicker band.",
+   "isNew": true
+  },
+  "Band Reverse Fly": {
+   "cue": "Hold the band in front at shoulder height, arms nearly straight, pull the hands apart and back, squeeze the rear delts and shoulder blades.",
+   "stretch": "Return slowly and let the arms cross slightly in front for a rear-delt stretch.",
+   "progress": "Add reps to 20, then widen the grip (more stretch on the band), then a thicker band."
+  },
+  "Suspension Biceps Curl": {
+   "cue": "Face the anchor, palms up, lean back with the body straight. Curl the hands toward the forehead, elbows still, only the forearms move (TRX Biceps Curl).",
+   "stretch": "Lower 3 s to fully straight arms and lean a touch farther back at the bottom so the biceps are stretched.",
+   "wrist": "Supinated grip is fine; if the right wrist talks, turn to a neutral grip (hammer curl).",
+   "progress": "Add reps, then lean farther back (more horizontal = harder), then a 3-4 s lowering, then single-arm (TRX variation).",
+   "isNew": true
+  },
+  "Suspension Hamstring Curl": {
+   "cue": "Lie on your back, heels in the foot cradles, hips lifted in a bridge. Pull the heels toward the butt, then push them back out. Keep the hips up (TRX Hamstring Curl).",
+   "stretch": "Take 3 s to straighten the legs fully; the hamstrings are loaded hardest when the legs are nearly straight.",
+   "progress": "Add reps, then 4 s lowering, then single-leg curls.",
+   "isNew": true
+  },
+  "Suspension Chest Press": {
+   "cue": "Face away from the anchor, straps fully lengthened, body straight like a plank. Lower the chest between the handles, press back up (TRX Chest Press).",
+   "stretch": "Lower 3 s until the hands are beside the chest and the pecs are stretched. Last set: 3-5 lengthened partials at the bottom.",
+   "progress": "Add reps, then walk the feet back so the body is more horizontal, then slow the lowering, then single-leg for stability, or feet elevated (TRX).",
+   "isNew": true
+  },
+  "Suspension Push-up": {
+   "cue": "Feet in the cradles, hands on the deck, body straight. Lower the chest to the deck, press up. Instability makes it harder than a floor push-up.",
+   "stretch": "Full depth, chest close to the deck, 2-3 s lowering.",
+   "progress": "Add reps, then 3 s lowering with a 1 s pause at the bottom, then diamond hand position.",
+   "isNew": true
+  },
+  "Band Overhead Press": {
+   "cue": "Stand on the band, feet hip width, hold the ends at shoulder height, press overhead without arching the low back.",
+   "stretch": "Lower 2-3 s to shoulder height.",
+   "progress": "Add reps, then stand on more band, then a thicker band."
+  },
+  "Suspension Chest Fly": {
+   "cue": "Face away from the anchor, arms nearly straight, open the arms out to the sides until the chest stretches, then hug them back together (TRX Chest Fly).",
+   "stretch": "Go to a deep but comfortable chest stretch and pause 1 s. This is the money part of the rep.",
+   "progress": "Add reps, then more horizontal body angle, then 3 s opening.",
+   "isNew": true
+  },
+  "Band Lateral Raise": {
+   "cue": "Stand on the band, raise the arms out to the sides to shoulder height, lead with the elbows.",
+   "stretch": "Lower 2-3 s all the way down.",
+   "progress": "Add reps to 25, then shorten the band in the hands, then a thicker band. Side delts respond to high reps close to failure."
+  },
+  "Suspension Triceps Extension": {
+   "cue": "Face away from the anchor, arms overhead by the ears, bend the elbows to lower the hands behind the head, extend (TRX Triceps Press). Overhead position loads the triceps in the stretch.",
+   "stretch": "Lower 3 s until the hands are behind the head and the triceps are stretched.",
+   "progress": "Add reps, then lean farther forward, then 3-4 s lowering.",
+   "isNew": true
+  },
+  "Band Overhead Triceps Extension": {
+   "cue": "Strength Band Training overhead elbow extension: anchor the band under the back foot, elbow overhead, straighten the arm upward, elbow still.",
+   "stretch": "Lower 3 s deep behind the head.",
+   "progress": "Add reps, then a thicker band."
+  },
+  "Band Biceps Curl": {
+   "cue": "Stand on the band, curl with elbows pinned at the sides.",
+   "stretch": "Lower 3 s to straight arms.",
+   "progress": "Add reps, then a thicker band."
+  },
+  "Band Pallof Press": {
+   "cue": "Stand side-on to the anchor, band at the chest, press the hands straight out and resist the rotation. Brace like you're about to be punched.",
+   "stretch": "Pause 2 s with arms extended.",
+   "progress": "Add reps, then stand farther from the anchor, then a thicker band."
+  },
+  "Band Front Squat": {
+   "cue": "Strength Band Training front squat: stand on the ends of the band, loop the middle over the shoulders/elbows bent at shoulder height. Sit down to full depth, knees track over the toes, chest up.",
+   "stretch": "3 s lowering to full depth; pause 1 s in the bottom stretch.",
+   "progress": "Add reps, then stand on more band or double it, then a thicker band. Then move to single-leg work.",
+   "isNew": true
+  },
+  "Aqua Bag Squat": {
+   "cue": "Hold the Aqua Bag across the front of the shoulders or bear-hug it. Full-depth squat, heels down, brace hard. Water shifts, so control the lowering.",
+   "stretch": "3 s lowering to full depth.",
+   "progress": "Add reps, then fill the bag more, then 3 s lowering with a 2 s pause at the bottom.",
+   "isNew": true
+  },
+  "Suspension-Assisted Single-Leg Squat": {
+   "cue": "Hold the straps lightly for balance, stand on one leg, sit down as deep as you can with control, free leg forward. Knee tracks over the toes (Overcoming Gravity pistol: use a support to remove the balance limit and train the strength).",
+   "stretch": "3 s lowering into the bottom.",
+   "progress": "Use less strap assistance, then go deeper, then add reps. Full pistol is the goal (Overcoming Gravity Level 4).",
+   "isNew": true
+  },
+  "Single-Leg Hip Thrust": {
+   "cue": "Upper back on the cockpit bench, one foot planted, drive the hips up to a straight line, ribs down, squeeze 1 s.",
+   "stretch": "Lower 2-3 s until the glute is stretched at the bottom.",
+   "progress": "Add reps per leg, then 2 s squeeze at the top, then hold the Aqua Bag or a band across the hips.",
+   "isNew": true
+  },
+  "Single-Leg Calf Raise": {
+   "cue": "Stand on one leg on a cockpit edge or step, heel drops below the step, rise as high as possible, pause 2 s at the top (TRX calf raise cue: pause at the top).",
+   "stretch": "Lower 3 s to a full stretch and pause 1-2 s at the bottom. No bouncing.",
+   "progress": "Add reps to 20, then hold the Aqua Bag or a band, then slow the lowering to 4 s."
+  },
+  "Band Pull-Through": {
+   "cue": "Band anchored low behind you, between the legs, hinge at the hips and drive them forward to stand tall, squeeze the glutes.",
+   "stretch": "Let the hips travel back into the stretch.",
+   "progress": "Add reps, then a thicker band."
+  },
+  "Decline Crunch": {
+   "cue": "Strict spinal flexion, ribs toward pelvis. Boat option: lie on the cockpit bench with hips higher than shoulders, or do suspension knee tucks.",
+   "stretch": "Lower 2-3 s to a full ab stretch.",
+   "progress": "Add reps to 15, then slow the lowering to 3 s."
+  },
+  "Easy Walk, Swim or Paddle": {
+   "cue": "Easy movement only. This day is for recovery, not training.",
+   "progress": "None. Keep it easy."
+  },
+  "Suspension Lat Stretch": {
+   "cue": "TRX overhead lat stretch: hold the handles, sit the hips back, arms straight, let the lats lengthen 30 s."
+  },
+  "Suspension Pec Stretch": {
+   "cue": "TRX pec stretch: face away, arms out to the sides, lean forward to a mild chest stretch 30 s."
+  },
+  "Band Pull-Apart": {
+   "cue": "Light band at shoulder height, pull apart until the band touches the chest."
+  },
+  "Deep Bodyweight Squat Hold": {
+   "cue": "Sit into a deep squat, heels down, hold on to a shroud or rail if balance is shaky."
+  },
+  "Dead Hang": {
+   "cue": "Hang from a solid anchor with the boat still, shoulders relaxed, 20-30 s."
+  },
+  "Trap Bar Romanian Deadlift": {
+   "cue": "Stand in the bar, soft knees, push the hips straight back with a flat back and the bar brushing the legs. Squeeze the glutes to stand tall.",
+   "stretch": "Lower 3 s until the hamstrings are fully stretched (about mid-shin); depth is set by a flat back, not by touching the floor. No bounce.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. Jumps of 10 lb. Never grind to 0 RIR on this one."
+  },
+  "Assisted Pull-up (Gravitron)": {
+   "cue": "Dead hang, shoulders down, drive the elbows to the ribs, chin over the bar. Log the real assist number (lower = harder).",
+   "stretch": "2 s lowering into a full dead hang with the lats stretched. Last set: 3-5 lengthened partials in the bottom third after full reps run out.",
+   "wrist": "Neutral grip handles if the right wrist complains; straps are fine.",
+   "progress": "When every set hits 10 at the week's lowest RIR, drop the assist 5-10 lb."
+  },
+  "Goblet Squat (DB)": {
+   "cue": "One DB at the chest (weight = the one dumbbell), elbows in, sit down between the heels, chest up, whole foot down.",
+   "stretch": "3 s down to full depth, brief pause in the hole, then drive up.",
+   "wrist": "Hold the DB by the head, palms cupped under the top plate — no wrist bend.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. Jumps of 5 lb; the rack tops out at 80, so after 70 add a 2 s pause at the bottom instead of load."
+  },
+  "Seated Cable Row": {
+   "cue": "Sit tall, pull to the lower ribs, squeeze the shoulder blades, no rocking or shrugging.",
+   "stretch": "Let the shoulder blades reach fully forward on every rep without rounding the low back. Last set: lengthened partials in the stretched front half.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral V-handle.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep."
+  },
+  "Reverse Pec Deck": {
+   "cue": "Chest on the pad, slight elbow bend locked, sweep back with the rear delts. No shrug.",
+   "stretch": "Let the arms come all the way forward until the rear delts stretch, 2 s return.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "45-Degree Back Extension (glute focus)": {
+   "cue": "Pad below the hip crease, slight upper-back round, feet turned out. Rise by squeezing the glutes to a straight line; don't arch past neutral.",
+   "stretch": "Lower slowly to a full hip bend.",
+   "progress": "Reps to 20, then hold a DB or plate at the chest (start 10-25 lb)."
+  },
+  "Cable Lateral Raise": {
+   "cue": "Low pulley, cable behind the body, slight lean away. Lead with the elbow to shoulder height, 2 s down.",
+   "stretch": "Start each rep with the hand crossed in front of the hips so the side delt is loaded long. Last set: lengthened partials in the bottom half.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. Stay at 11 until all sets hit 20, then the next pin.",
+   "wrist": "Cuff/strap around the wrist instead of gripping the handle if the forearm is tired."
+  },
+  "Dumbbell Bench Press": {
+   "cue": "Shoulder blades pinned, feet planted, lower to the mid-chest, press up and slightly in.",
+   "stretch": "3 s lowering to a deep chest stretch, DBs just outside the chest.",
+   "wrist": "Wrists stacked over elbows, neutral or slightly turned grip if the right wrist talks.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Seated Dumbbell Shoulder Press": {
+   "cue": "Bench at 80-85°, brace, press to biceps-by-ears, no big low-back arch.",
+   "stretch": "Lower until the DBs reach ear-to-chin level under control.",
+   "wrist": "Neutral (palms in) grip is fine and kinder to the wrist.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. You're stuck at 30x8 — own 30 for 3x10 at 2 RIR before 35."
+  },
+  "French Pectoral Fly": {
+   "cue": "Seat so handles are at mid-chest. Elbows softly bent and fixed, hug the handles together, no shoulder roll.",
+   "stretch": "Open wide to a full chest stretch, 2-3 s on the way back, pause 1 s at the stretch.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Cable Triceps Pushdown": {
+   "cue": "Rope at the high pulley, elbows pinned at the sides, split the rope at the bottom.",
+   "stretch": "Let the hands rise to just past 90° without the elbows drifting forward.",
+   "wrist": "Rope keeps the wrist neutral — use it over a straight bar.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Cable Crunch or Hanging Knee Raise": {
+   "cue": "Kneel, rope by the ears, curl the ribs toward the hips — round the spine, don't hinge at the hips.",
+   "stretch": "Let the abs stretch tall at the top of each rep.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. Captain's chair knee raise is the swap if the stack is busy."
+  },
+  "Leg Press Calf Raise": {
+   "cue": "Balls of the feet on the bottom edge of the platform, knees straight (not locked), safeties set. Press onto the big toe.",
+   "stretch": "Sink the heels all the way down and pause 2 s in the stretch every rep. Last set: lengthened partials in the bottom half to failure.",
+   "progress": "Start around 180-200 lb and find 15 reps at 2 RIR. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3. 10 lb jumps."
+  },
+  "Hip Thrust (shoulders on bench + DB)": {
+   "cue": "Upper back on the bench, one DB on a pad in the hip crease (weight = the one dumbbell), feet flat, shins vertical at the top.",
+   "stretch": "Control the drop to a deep hip bend; squeeze 1 s at lockout, ribs down.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. At 80 (rack max) switch to 2 s pauses at the top or a 3 s lowering."
+  },
+  "Leg Press": {
+   "cue": "Feet mid-platform shoulder width, lower until the knees are deep without the low back peeling off the pad, drive through mid-foot.",
+   "stretch": "3 s lowering to full depth.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 10 lb jumps. Last week's last set was 0 RIR — keep 1-2 RIR."
+  },
+  "Single-Leg Romanian Deadlift (DB)": {
+   "cue": "DB in each hand (logged per hand), soft standing knee, hips square, hinge until the hamstring stretches, stand with the glute.",
+   "stretch": "Slow 3 s lowering; reach the back heel to the wall.",
+   "wrist": "Straps on. Light fingertip touch on the rack for balance is fine.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Leg Curl Machine": {
+   "cue": "Knee lined up with the pivot, pad above the heels, hips pressed down. Curl, squeeze 1 s.",
+   "stretch": "Lower slowly to fully straight legs, lean the torso forward slightly for more hamstring stretch.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Leg Extension Machine": {
+   "isNew": true,
+   "cue": "Pad on the lower shin, knee lined up with the machine pivot, grip the handles. Kick to straight, squeeze 1 s.",
+   "stretch": "Lower slowly to a deep knee bend.",
+   "progress": "Find 12-15 reps at 2 RIR on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Helms 3e: quads need an isolation (rectus femoris isn't trained well by squats/leg press). Lets the quads get volume without more spinal or grip load. Same Paramount curl/extension machine — do the curls, flip the pad, do the extensions."
+  },
+  "Bayesian Cable Curl": {
+   "isNew": true,
+   "cue": "Low pulley single handle, face away, step forward so the arm trails behind you. Curl without the elbow drifting forward.",
+   "stretch": "Lower all the way until the biceps is stretched with the arm behind the body.",
+   "wrist": "Any grip — neutral (hammer) is fine and wrist-friendly. Stop if the right wrist pinches.",
+   "progress": "Find 12-15 at 2 RIR per arm on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Schoenfeld 2e + Helms 3e: biceps grow more when loaded at long lengths. Cable keeps tension where preacher curls go slack, and it's lagging-muscle priority work done first."
+  },
+  "Overhead Cable Triceps Extension": {
+   "isNew": true,
+   "cue": "Rope at mid/low pulley, face away, staggered stance, elbows by the ears and pointed forward. Extend to straight arms.",
+   "stretch": "Let the hands sink behind the head for a deep long-head stretch.",
+   "wrist": "Rope keeps the wrist neutral.",
+   "progress": "Find 12-15 at 2 RIR on day one. Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3.",
+   "why": "Overhead work trains the long head in the stretched position and beat pushdowns for triceps growth in a 2023 trial (Schoenfeld/Helms). Closes the triceps gap."
+  },
+  "Lat Pulldown": {
+   "isNew": true,
+   "cue": "Thighs under the pads, slight lean back, elbows drive down to the ribs, bar to the upper chest.",
+   "stretch": "Let the bar rise until the lats fully stretch and the shoulders reach up. Last set: lengthened partials in the top half.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral or shoulder-width grip.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep.",
+   "why": "Helms 3e wants two vertical pulls a week; this gives a loadable, stretch-focused second one beside the Gravitron without more grip-demanding hangs."
+  },
+  "Chest-Supported Dumbbell Row": {
+   "cue": "Chest on a 30-45° incline bench, DBs per hand, row elbows back toward the hips.",
+   "stretch": "Let the DBs hang to a full shoulder-blade stretch every rep. Last set: lengthened partials at the bottom.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep. 5 lb per hand jumps."
+  },
+  "Plank": {
+   "cue": "Forearms under the shoulders, glutes and abs tight, straight line head to heels.",
+   "progress": "At 75 s add a plate on the back instead of more time."
+  },
+  "Incline Dumbbell Press": {
+   "cue": "Bench at 30°, shoulder blades pinned, lower to the upper chest, press up.",
+   "stretch": "3 s lowering to a full upper-chest stretch.",
+   "wrist": "Neutral or slightly turned grip if the right wrist talks; back to 30s only if the forearm stays quiet.",
+   "progress": "Double progression: keep the load until every set hits the top of the rep range at this week's lowest RIR, then add the smallest jump next session. If set 1 lands outside the range, adjust about 4% per rep."
+  },
+  "Preacher Curl Machine": {
+   "cue": "Armpits snug on the pad, curl without lifting the elbows, squeeze at the top.",
+   "stretch": "Lower to almost straight under control — the bottom is the money zone.",
+   "wrist": "Keep the wrist straight, don't curl it.",
+   "progress": "Add reps first. When every set hits the top of the range at the target RIR, go up one pin/plate and rebuild. Last set may go to 0 RIR from Week 3."
+  },
+  "Machine Row": {
+   "cue": "Chest on the pad, neutral or pronated grip, straps on. Drive the elbows back and squeeze the shoulder blades together without shrugging.",
+   "stretch": "Let the handles come forward to a full shoulder-blade stretch every rep, then pull. Last set: lengthened partials at the stretch.",
+   "wrist": "Straps on every work set so the grip and right wrist never limit the lift; neutral handles if the wrist talks.",
+   "progress": "Double progression: keep the load until every set hits 12 at this week's lowest RIR, then take the next pin up. Last: 99x12 @2 x3 (12/21)."
+  }
+ },
+ "days": [
+  {
+   "key": "W1-1",
+   "week": 1,
+   "name": "Week 1 - Day 1: Pull + Hinge + Hamstrings + Biceps (boat)",
+   "type": "Pull/Hinge",
+   "focus": "Back, lats, hamstrings, biceps • Learn the setups and body angles",
+   "note": "Jan 20-26. Compounds stop 3 reps short, isolations 2-3. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Suspension Row",
+     "sets": 3,
+     "reps": "8-12 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "8-12",
+     "goal": "Log the body angle you used (feet position) plus reps. Week 1: find the angle that gives 8-12 at 3 RIR.",
+     "alternatives": [
+      "Ring Row",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Band Lat Pulldown (kneeling)",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 75,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Log band color + anchor (high) and reps.",
+     "alternatives": [
+      "Suspension Straight-Arm Pulldown",
+      "Band Straight-Arm Pulldown"
+     ]
+    },
+    {
+     "name": "Band Romanian Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Log band color + stance (how much band is under the feet) and reps.",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Suspension Single-Leg Romanian Deadlift"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Suspension Biceps Curl",
+     "sets": 3,
+     "reps": "10-15 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Band Biceps Curl",
+      "Ring Biceps Curl"
+     ]
+    },
+    {
+     "name": "Suspension Hamstring Curl",
+     "sets": 3,
+     "reps": "8-12 • 2-3 RIR",
+     "rest": 75,
+     "rir": "2-3",
+     "targetReps": "8-12",
+     "goal": "Log reps. If it's too easy at the top of the range, slow the lowering to 4 s.",
+     "alternatives": [
+      "Band Lying Hamstring Curl",
+      "Stability Ball Hamstring Curl"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-2",
+   "week": 1,
+   "name": "Week 1 - Day 2: Side Delts First + Push + Triceps (boat)",
+   "type": "Push/Delts",
+   "focus": "Side delts lead, chest, shoulders, triceps • Learn the setups and body angles",
+   "note": "Jan 20-26. Compounds stop 3 reps short, isolations 2-3. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Lateral Raise",
+     "sets": 3,
+     "reps": "15-25 • 2-3 RIR",
+     "rest": 45,
+     "rir": "2-3",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Suspension Chest Press",
+     "sets": 3,
+     "reps": "8-15 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "8-15",
+     "goal": "Log body angle (feet position) and reps. Week 1: find the angle that gives 8-15 at 3 RIR.",
+     "alternatives": [
+      "Ring Push-up",
+      "Band Chest Press",
+      "Push-up (feet elevated)"
+     ]
+    },
+    {
+     "name": "Band Overhead Press",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 75,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Shoulder Press",
+      "Pike Push-up"
+     ]
+    },
+    {
+     "name": "Suspension Chest Fly",
+     "sets": 3,
+     "reps": "10-15 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "10-15",
+     "goal": "Log body angle and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Ring Chest Fly",
+      "Band Chest Fly"
+     ]
+    },
+    {
+     "name": "Suspension Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Band Overhead Triceps Extension",
+      "Suspension Diamond Push-up"
+     ]
+    },
+    {
+     "name": "Band Pallof Press",
+     "sets": 2,
+     "reps": "10-12/side • 2-3 RIR",
+     "rest": 45,
+     "rir": "2-3",
+     "targetReps": "10-12/side",
+     "goal": "Log band color and reps per side.",
+     "alternatives": [
+      "Suspension Pallof Press",
+      "Side Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-3",
+   "week": 1,
+   "name": "Week 1 - Day 3: Legs: Quads + Single-Leg + Glutes + Calves (boat)",
+   "type": "Legs",
+   "focus": "Calves and quads, glutes • Learn the setups and body angles",
+   "note": "Jan 20-26. Compounds stop 3 reps short, isolations 2-3. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Single-Leg Calf Raise",
+     "sets": 4,
+     "reps": "12-20/leg • 2-3 RIR",
+     "rest": 45,
+     "rir": "2-3",
+     "targetReps": "12-20/leg",
+     "goal": "Log reps per leg. Stand on a cockpit edge or step for a full stretch.",
+     "alternatives": [
+      "Suspension Calf Raise",
+      "Band Calf Raise"
+     ]
+    },
+    {
+     "name": "Band Front Squat",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps. Heels stay down, full depth.",
+     "alternatives": [
+      "Aqua Bag Front Squat",
+      "Suspension-Assisted Squat"
+     ]
+    },
+    {
+     "name": "Suspension-Assisted Single-Leg Squat",
+     "sets": 3,
+     "reps": "6-10/leg • 3 RIR",
+     "rest": 75,
+     "rir": "3",
+     "targetReps": "6-10/leg",
+     "goal": "Log reps per leg and how much you pulled on the straps.",
+     "alternatives": [
+      "Band Single-Leg Squat",
+      "Tempo Squat (4 s lowering)"
+     ]
+    },
+    {
+     "name": "Aqua Bag Squat",
+     "sets": 3,
+     "reps": "8-12 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "8-12",
+     "goal": "Log bag fill (water level) and reps. No Aqua Bag? Use Band Front Squat with the heaviest band.",
+     "alternatives": [
+      "Band Front Squat",
+      "Suspension-Assisted Single-Leg Squat"
+     ]
+    },
+    {
+     "name": "Single-Leg Hip Thrust",
+     "sets": 3,
+     "reps": "10-15/leg • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "10-15/leg",
+     "goal": "Log reps per leg. Shoulders on the cockpit bench or cabin top edge.",
+     "superset": "A",
+     "alternatives": [
+      "Band Hip Thrust",
+      "Hip Thrust (shoulders on bench + Aqua Bag)"
+     ]
+    },
+    {
+     "name": "Band Stiff-Legged Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 3 RIR",
+     "rest": 75,
+     "rir": "3",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Band Romanian Deadlift"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-4",
+   "week": 1,
+   "name": "Week 1 - Day 4: Arms First + Upper Back + Chest + Glutes (boat)",
+   "type": "Arms/Upper",
+   "focus": "Biceps and triceps lead, upper back • Learn the setups and body angles",
+   "note": "Jan 20-26. Compounds stop 3 reps short, isolations 2-3. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Biceps Curl",
+     "sets": 3,
+     "reps": "12-15 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Biceps Curl"
+     ]
+    },
+    {
+     "name": "Band Overhead Triceps Extension",
+     "sets": 3,
+     "reps": "12-15 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Triceps Extension"
+     ]
+    },
+    {
+     "name": "Ring Row (wide)",
+     "sets": 3,
+     "reps": "8-12 • 3 RIR",
+     "rest": 90,
+     "rir": "3",
+     "targetReps": "8-12",
+     "goal": "Log body angle and reps. Elbows 60-90 degrees out.",
+     "alternatives": [
+      "Suspension Row (wide elbows)",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Suspension Push-up",
+     "sets": 3,
+     "reps": "8-15 • 3 RIR",
+     "rest": 75,
+     "rir": "3",
+     "targetReps": "8-15",
+     "goal": "Log reps. Feet in the cradles, hands on deck.",
+     "alternatives": [
+      "Ring Push-up",
+      "Push-up"
+     ]
+    },
+    {
+     "name": "Band Lateral Raise",
+     "sets": 3,
+     "reps": "15-25 • 2-3 RIR",
+     "rest": 45,
+     "rir": "2-3",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Band Pull-Through",
+     "sets": 2,
+     "reps": "12-20 • 2-3 RIR",
+     "rest": 60,
+     "rir": "2-3",
+     "targetReps": "12-20",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Single-Leg Hip Thrust",
+      "Band Hip Thrust"
+     ]
+    },
+    {
+     "name": "Decline Crunch",
+     "sets": 2,
+     "reps": "10-15 • 2-3 RIR",
+     "rest": 45,
+     "rir": "2-3",
+     "targetReps": "10-15",
+     "goal": "Bodyweight. Log reps.",
+     "alternatives": [
+      "Suspension Knee Tuck",
+      "Hanging Knee Raise"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W1-5",
+   "week": 1,
+   "name": "Week 1 - Day 5: Sailing / Active Recovery (optional)",
+   "type": "Recovery",
+   "focus": "Easy movement and mobility, no hard sets",
+   "note": "Optional. Use on sailing days, travel days, or when you're beat up. Keep everything easy, nothing near failure. Train only when the boat is still (anchor or dock).",
+   "exercises": [
+    {
+     "name": "Easy Walk, Swim or Paddle",
+     "sets": 2,
+     "reps": "20-30 min",
+     "rest": 30,
+     "goal": "Conversational pace. Dinghy rowing or a swim off the boat counts."
+    },
+    {
+     "name": "Suspension Lat Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Suspension Pec Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Band Pull-Apart",
+     "sets": 1,
+     "reps": "15-20",
+     "rest": 30,
+     "goal": "Light band, easy. Posture and rear delts."
+    },
+    {
+     "name": "Deep Bodyweight Squat Hold",
+     "sets": 2,
+     "reps": "30-45 s hold x2",
+     "rest": 30,
+     "goal": "Hold a deep squat, heels down, relax into it."
+    },
+    {
+     "name": "Dead Hang",
+     "sets": 1,
+     "reps": "20-30 s",
+     "rest": 30,
+     "goal": "Only from a solid overhead anchor (boom or dock bar) with the boat still. Skip if there's no safe anchor.",
+     "alternatives": [
+      "Suspension Lat Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-1",
+   "week": 2,
+   "name": "Week 2 - Day 1: Pull + Hinge + Hamstrings + Biceps (boat)",
+   "type": "Pull/Hinge",
+   "focus": "Back, lats, hamstrings, biceps • Add reps, then make the angle or band harder",
+   "note": "Jan 27-Feb 2. Compounds stop 2 reps short, isolations 2. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Suspension Row",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "goal": "Log the body angle you used (feet position) plus reps. Week 1: find the angle that gives 8-12 at 3 RIR.",
+     "alternatives": [
+      "Ring Row",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Band Lat Pulldown (kneeling)",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log band color + anchor (high) and reps.",
+     "alternatives": [
+      "Suspension Straight-Arm Pulldown",
+      "Band Straight-Arm Pulldown"
+     ]
+    },
+    {
+     "name": "Band Romanian Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log band color + stance (how much band is under the feet) and reps.",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Suspension Single-Leg Romanian Deadlift"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Suspension Biceps Curl",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Band Biceps Curl",
+      "Ring Biceps Curl"
+     ]
+    },
+    {
+     "name": "Suspension Hamstring Curl",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "8-12",
+     "goal": "Log reps. If it's too easy at the top of the range, slow the lowering to 4 s.",
+     "alternatives": [
+      "Band Lying Hamstring Curl",
+      "Stability Ball Hamstring Curl"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-2",
+   "week": 2,
+   "name": "Week 2 - Day 2: Side Delts First + Push + Triceps (boat)",
+   "type": "Push/Delts",
+   "focus": "Side delts lead, chest, shoulders, triceps • Add reps, then make the angle or band harder",
+   "note": "Jan 27-Feb 2. Compounds stop 2 reps short, isolations 2. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Suspension Chest Press",
+     "sets": 3,
+     "reps": "8-15 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-15",
+     "goal": "Log body angle (feet position) and reps. Week 1: find the angle that gives 8-15 at 3 RIR.",
+     "alternatives": [
+      "Ring Push-up",
+      "Band Chest Press",
+      "Push-up (feet elevated)"
+     ]
+    },
+    {
+     "name": "Band Overhead Press",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Shoulder Press",
+      "Pike Push-up"
+     ]
+    },
+    {
+     "name": "Suspension Chest Fly",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log body angle and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Ring Chest Fly",
+      "Band Chest Fly"
+     ]
+    },
+    {
+     "name": "Suspension Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Band Overhead Triceps Extension",
+      "Suspension Diamond Push-up"
+     ]
+    },
+    {
+     "name": "Band Pallof Press",
+     "sets": 2,
+     "reps": "10-12/side • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "10-12/side",
+     "goal": "Log band color and reps per side.",
+     "alternatives": [
+      "Suspension Pallof Press",
+      "Side Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-3",
+   "week": 2,
+   "name": "Week 2 - Day 3: Legs: Quads + Single-Leg + Glutes + Calves (boat)",
+   "type": "Legs",
+   "focus": "Calves and quads, glutes • Add reps, then make the angle or band harder",
+   "note": "Jan 27-Feb 2. Compounds stop 2 reps short, isolations 2. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Single-Leg Calf Raise",
+     "sets": 4,
+     "reps": "12-20/leg • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "12-20/leg",
+     "goal": "Log reps per leg. Stand on a cockpit edge or step for a full stretch.",
+     "alternatives": [
+      "Suspension Calf Raise",
+      "Band Calf Raise"
+     ]
+    },
+    {
+     "name": "Band Front Squat",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps. Heels stay down, full depth.",
+     "alternatives": [
+      "Aqua Bag Front Squat",
+      "Suspension-Assisted Squat"
+     ]
+    },
+    {
+     "name": "Suspension-Assisted Single-Leg Squat",
+     "sets": 3,
+     "reps": "6-10/leg • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "6-10/leg",
+     "goal": "Log reps per leg and how much you pulled on the straps.",
+     "alternatives": [
+      "Band Single-Leg Squat",
+      "Tempo Squat (4 s lowering)"
+     ]
+    },
+    {
+     "name": "Aqua Bag Squat",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "goal": "Log bag fill (water level) and reps. No Aqua Bag? Use Band Front Squat with the heaviest band.",
+     "alternatives": [
+      "Band Front Squat",
+      "Suspension-Assisted Single-Leg Squat"
+     ]
+    },
+    {
+     "name": "Single-Leg Hip Thrust",
+     "sets": 3,
+     "reps": "10-15/leg • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "10-15/leg",
+     "goal": "Log reps per leg. Shoulders on the cockpit bench or cabin top edge.",
+     "superset": "A",
+     "alternatives": [
+      "Band Hip Thrust",
+      "Hip Thrust (shoulders on bench + Aqua Bag)"
+     ]
+    },
+    {
+     "name": "Band Stiff-Legged Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Band Romanian Deadlift"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-4",
+   "week": 2,
+   "name": "Week 2 - Day 4: Arms First + Upper Back + Chest + Glutes (boat)",
+   "type": "Arms/Upper",
+   "focus": "Biceps and triceps lead, upper back • Add reps, then make the angle or band harder",
+   "note": "Jan 27-Feb 2. Compounds stop 2 reps short, isolations 2. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Biceps Curl",
+     "sets": 3,
+     "reps": "12-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Biceps Curl"
+     ]
+    },
+    {
+     "name": "Band Overhead Triceps Extension",
+     "sets": 3,
+     "reps": "12-15 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Triceps Extension"
+     ]
+    },
+    {
+     "name": "Ring Row (wide)",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "goal": "Log body angle and reps. Elbows 60-90 degrees out.",
+     "alternatives": [
+      "Suspension Row (wide elbows)",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Suspension Push-up",
+     "sets": 3,
+     "reps": "8-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "8-15",
+     "goal": "Log reps. Feet in the cradles, hands on deck.",
+     "alternatives": [
+      "Ring Push-up",
+      "Push-up"
+     ]
+    },
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Band Pull-Through",
+     "sets": 2,
+     "reps": "12-20 • 2 RIR",
+     "rest": 60,
+     "rir": "2",
+     "targetReps": "12-20",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Single-Leg Hip Thrust",
+      "Band Hip Thrust"
+     ]
+    },
+    {
+     "name": "Decline Crunch",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 45,
+     "rir": "2",
+     "targetReps": "10-15",
+     "goal": "Bodyweight. Log reps.",
+     "alternatives": [
+      "Suspension Knee Tuck",
+      "Hanging Knee Raise"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W2-5",
+   "week": 2,
+   "name": "Week 2 - Day 5: Sailing / Active Recovery (optional)",
+   "type": "Recovery",
+   "focus": "Easy movement and mobility, no hard sets",
+   "note": "Optional. Use on sailing days, travel days, or when you're beat up. Keep everything easy, nothing near failure. Train only when the boat is still (anchor or dock).",
+   "exercises": [
+    {
+     "name": "Easy Walk, Swim or Paddle",
+     "sets": 2,
+     "reps": "20-30 min",
+     "rest": 30,
+     "goal": "Conversational pace. Dinghy rowing or a swim off the boat counts."
+    },
+    {
+     "name": "Suspension Lat Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Suspension Pec Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Band Pull-Apart",
+     "sets": 1,
+     "reps": "15-20",
+     "rest": 30,
+     "goal": "Light band, easy. Posture and rear delts."
+    },
+    {
+     "name": "Deep Bodyweight Squat Hold",
+     "sets": 2,
+     "reps": "30-45 s hold x2",
+     "rest": 30,
+     "goal": "Hold a deep squat, heels down, relax into it."
+    },
+    {
+     "name": "Dead Hang",
+     "sets": 1,
+     "reps": "20-30 s",
+     "rest": 30,
+     "goal": "Only from a solid overhead anchor (boom or dock bar) with the boat still. Skip if there's no safe anchor.",
+     "alternatives": [
+      "Suspension Lat Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-1",
+   "week": 3,
+   "name": "Week 3 - Day 1: Pull + Hinge + Hamstrings + Biceps (boat)",
+   "type": "Pull/Hinge",
+   "focus": "Back, lats, hamstrings, biceps • Hard weeks: close to failure",
+   "note": "Feb 3-9. Compounds stop 1-2 reps short, isolations 1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Suspension Row",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "goal": "Log the body angle you used (feet position) plus reps. Week 1: find the angle that gives 8-12 at 3 RIR.",
+     "alternatives": [
+      "Ring Row",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Band Lat Pulldown (kneeling)",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Log band color + anchor (high) and reps.",
+     "alternatives": [
+      "Suspension Straight-Arm Pulldown",
+      "Band Straight-Arm Pulldown"
+     ]
+    },
+    {
+     "name": "Band Romanian Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Log band color + stance (how much band is under the feet) and reps.",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Suspension Single-Leg Romanian Deadlift"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Suspension Biceps Curl",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Band Biceps Curl",
+      "Ring Biceps Curl"
+     ]
+    },
+    {
+     "name": "Suspension Hamstring Curl",
+     "sets": 3,
+     "reps": "8-12 • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "8-12",
+     "goal": "Log reps. If it's too easy at the top of the range, slow the lowering to 4 s.",
+     "alternatives": [
+      "Band Lying Hamstring Curl",
+      "Stability Ball Hamstring Curl"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-2",
+   "week": 3,
+   "name": "Week 3 - Day 2: Side Delts First + Push + Triceps (boat)",
+   "type": "Push/Delts",
+   "focus": "Side delts lead, chest, shoulders, triceps • Hard weeks: close to failure",
+   "note": "Feb 3-9. Compounds stop 1-2 reps short, isolations 1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Suspension Chest Press",
+     "sets": 3,
+     "reps": "8-15 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-15",
+     "goal": "Log body angle (feet position) and reps. Week 1: find the angle that gives 8-15 at 3 RIR.",
+     "alternatives": [
+      "Ring Push-up",
+      "Band Chest Press",
+      "Push-up (feet elevated)"
+     ]
+    },
+    {
+     "name": "Band Overhead Press",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Shoulder Press",
+      "Pike Push-up"
+     ]
+    },
+    {
+     "name": "Suspension Chest Fly",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log body angle and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Ring Chest Fly",
+      "Band Chest Fly"
+     ]
+    },
+    {
+     "name": "Suspension Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Band Overhead Triceps Extension",
+      "Suspension Diamond Push-up"
+     ]
+    },
+    {
+     "name": "Band Pallof Press",
+     "sets": 2,
+     "reps": "10-12/side • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "10-12/side",
+     "goal": "Log band color and reps per side.",
+     "alternatives": [
+      "Suspension Pallof Press",
+      "Side Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-3",
+   "week": 3,
+   "name": "Week 3 - Day 3: Legs: Quads + Single-Leg + Glutes + Calves (boat)",
+   "type": "Legs",
+   "focus": "Calves and quads, glutes • Hard weeks: close to failure",
+   "note": "Feb 3-9. Compounds stop 1-2 reps short, isolations 1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Single-Leg Calf Raise",
+     "sets": 4,
+     "reps": "12-20/leg • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "12-20/leg",
+     "goal": "Log reps per leg. Stand on a cockpit edge or step for a full stretch.",
+     "alternatives": [
+      "Suspension Calf Raise",
+      "Band Calf Raise"
+     ]
+    },
+    {
+     "name": "Band Front Squat",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps. Heels stay down, full depth.",
+     "alternatives": [
+      "Aqua Bag Front Squat",
+      "Suspension-Assisted Squat"
+     ]
+    },
+    {
+     "name": "Suspension-Assisted Single-Leg Squat",
+     "sets": 3,
+     "reps": "6-10/leg • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "6-10/leg",
+     "goal": "Log reps per leg and how much you pulled on the straps.",
+     "alternatives": [
+      "Band Single-Leg Squat",
+      "Tempo Squat (4 s lowering)"
+     ]
+    },
+    {
+     "name": "Aqua Bag Squat",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "goal": "Log bag fill (water level) and reps. No Aqua Bag? Use Band Front Squat with the heaviest band.",
+     "alternatives": [
+      "Band Front Squat",
+      "Suspension-Assisted Single-Leg Squat"
+     ]
+    },
+    {
+     "name": "Single-Leg Hip Thrust",
+     "sets": 3,
+     "reps": "10-15/leg • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "10-15/leg",
+     "goal": "Log reps per leg. Shoulders on the cockpit bench or cabin top edge.",
+     "superset": "A",
+     "alternatives": [
+      "Band Hip Thrust",
+      "Hip Thrust (shoulders on bench + Aqua Bag)"
+     ]
+    },
+    {
+     "name": "Band Stiff-Legged Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Band Romanian Deadlift"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-4",
+   "week": 3,
+   "name": "Week 3 - Day 4: Arms First + Upper Back + Chest + Glutes (boat)",
+   "type": "Arms/Upper",
+   "focus": "Biceps and triceps lead, upper back • Hard weeks: close to failure",
+   "note": "Feb 3-9. Compounds stop 1-2 reps short, isolations 1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Biceps Curl",
+     "sets": 3,
+     "reps": "12-15 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Biceps Curl"
+     ]
+    },
+    {
+     "name": "Band Overhead Triceps Extension",
+     "sets": 3,
+     "reps": "12-15 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Triceps Extension"
+     ]
+    },
+    {
+     "name": "Ring Row (wide)",
+     "sets": 3,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 90,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "goal": "Log body angle and reps. Elbows 60-90 degrees out.",
+     "alternatives": [
+      "Suspension Row (wide elbows)",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Suspension Push-up",
+     "sets": 3,
+     "reps": "8-15 • 1-2 RIR",
+     "rest": 75,
+     "rir": "1-2",
+     "targetReps": "8-15",
+     "goal": "Log reps. Feet in the cradles, hands on deck.",
+     "alternatives": [
+      "Ring Push-up",
+      "Push-up"
+     ]
+    },
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Band Pull-Through",
+     "sets": 2,
+     "reps": "12-20 • 1 RIR",
+     "rest": 60,
+     "rir": "1",
+     "targetReps": "12-20",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Single-Leg Hip Thrust",
+      "Band Hip Thrust"
+     ]
+    },
+    {
+     "name": "Decline Crunch",
+     "sets": 2,
+     "reps": "10-15 • 1 RIR",
+     "rest": 45,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Bodyweight. Log reps.",
+     "alternatives": [
+      "Suspension Knee Tuck",
+      "Hanging Knee Raise"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W3-5",
+   "week": 3,
+   "name": "Week 3 - Day 5: Sailing / Active Recovery (optional)",
+   "type": "Recovery",
+   "focus": "Easy movement and mobility, no hard sets",
+   "note": "Optional. Use on sailing days, travel days, or when you're beat up. Keep everything easy, nothing near failure. Train only when the boat is still (anchor or dock).",
+   "exercises": [
+    {
+     "name": "Easy Walk, Swim or Paddle",
+     "sets": 2,
+     "reps": "20-30 min",
+     "rest": 30,
+     "goal": "Conversational pace. Dinghy rowing or a swim off the boat counts."
+    },
+    {
+     "name": "Suspension Lat Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Suspension Pec Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Band Pull-Apart",
+     "sets": 1,
+     "reps": "15-20",
+     "rest": 30,
+     "goal": "Light band, easy. Posture and rear delts."
+    },
+    {
+     "name": "Deep Bodyweight Squat Hold",
+     "sets": 2,
+     "reps": "30-45 s hold x2",
+     "rest": 30,
+     "goal": "Hold a deep squat, heels down, relax into it."
+    },
+    {
+     "name": "Dead Hang",
+     "sets": 1,
+     "reps": "20-30 s",
+     "rest": 30,
+     "goal": "Only from a solid overhead anchor (boom or dock bar) with the boat still. Skip if there's no safe anchor.",
+     "alternatives": [
+      "Suspension Lat Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-1",
+   "week": 4,
+   "name": "Week 4 - Day 1: Pull + Hinge + Hamstrings + Biceps (boat)",
+   "type": "Pull/Hinge",
+   "focus": "Back, lats, hamstrings, biceps • Hardest week: isolations to 0-1 RIR",
+   "note": "Feb 10-17. Compounds stop 1 reps short, isolations 0-1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Suspension Row",
+     "sets": 3,
+     "reps": "8-12 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "8-12",
+     "goal": "Log the body angle you used (feet position) plus reps. Week 1: find the angle that gives 8-12 at 3 RIR.",
+     "alternatives": [
+      "Ring Row",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Band Lat Pulldown (kneeling)",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log band color + anchor (high) and reps.",
+     "alternatives": [
+      "Suspension Straight-Arm Pulldown",
+      "Band Straight-Arm Pulldown"
+     ]
+    },
+    {
+     "name": "Band Romanian Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log band color + stance (how much band is under the feet) and reps.",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Suspension Single-Leg Romanian Deadlift"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Suspension Biceps Curl",
+     "sets": 3,
+     "reps": "10-15 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Band Biceps Curl",
+      "Ring Biceps Curl"
+     ]
+    },
+    {
+     "name": "Suspension Hamstring Curl",
+     "sets": 3,
+     "reps": "8-12 • 0-1 RIR",
+     "rest": 75,
+     "rir": "0-1",
+     "targetReps": "8-12",
+     "goal": "Log reps. If it's too easy at the top of the range, slow the lowering to 4 s.",
+     "alternatives": [
+      "Band Lying Hamstring Curl",
+      "Stability Ball Hamstring Curl"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-2",
+   "week": 4,
+   "name": "Week 4 - Day 2: Side Delts First + Push + Triceps (boat)",
+   "type": "Push/Delts",
+   "focus": "Side delts lead, chest, shoulders, triceps • Hardest week: isolations to 0-1 RIR",
+   "note": "Feb 10-17. Compounds stop 1 reps short, isolations 0-1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 0-1 RIR",
+     "rest": 45,
+     "rir": "0-1",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Suspension Chest Press",
+     "sets": 3,
+     "reps": "8-15 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "8-15",
+     "goal": "Log body angle (feet position) and reps. Week 1: find the angle that gives 8-15 at 3 RIR.",
+     "alternatives": [
+      "Ring Push-up",
+      "Band Chest Press",
+      "Push-up (feet elevated)"
+     ]
+    },
+    {
+     "name": "Band Overhead Press",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Suspension Shoulder Press",
+      "Pike Push-up"
+     ]
+    },
+    {
+     "name": "Suspension Chest Fly",
+     "sets": 3,
+     "reps": "10-15 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "10-15",
+     "goal": "Log body angle and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Ring Chest Fly",
+      "Band Chest Fly"
+     ]
+    },
+    {
+     "name": "Suspension Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "10-15",
+     "goal": "Log body angle (lean) and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Band Overhead Triceps Extension",
+      "Suspension Diamond Push-up"
+     ]
+    },
+    {
+     "name": "Band Pallof Press",
+     "sets": 2,
+     "reps": "10-12/side • 0-1 RIR",
+     "rest": 45,
+     "rir": "0-1",
+     "targetReps": "10-12/side",
+     "goal": "Log band color and reps per side.",
+     "alternatives": [
+      "Suspension Pallof Press",
+      "Side Plank"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-3",
+   "week": 4,
+   "name": "Week 4 - Day 3: Legs: Quads + Single-Leg + Glutes + Calves (boat)",
+   "type": "Legs",
+   "focus": "Calves and quads, glutes • Hardest week: isolations to 0-1 RIR",
+   "note": "Feb 10-17. Compounds stop 1 reps short, isolations 0-1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Single-Leg Calf Raise",
+     "sets": 4,
+     "reps": "12-20/leg • 0-1 RIR",
+     "rest": 45,
+     "rir": "0-1",
+     "targetReps": "12-20/leg",
+     "goal": "Log reps per leg. Stand on a cockpit edge or step for a full stretch.",
+     "alternatives": [
+      "Suspension Calf Raise",
+      "Band Calf Raise"
+     ]
+    },
+    {
+     "name": "Band Front Squat",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps. Heels stay down, full depth.",
+     "alternatives": [
+      "Aqua Bag Front Squat",
+      "Suspension-Assisted Squat"
+     ]
+    },
+    {
+     "name": "Suspension-Assisted Single-Leg Squat",
+     "sets": 3,
+     "reps": "6-10/leg • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "6-10/leg",
+     "goal": "Log reps per leg and how much you pulled on the straps.",
+     "alternatives": [
+      "Band Single-Leg Squat",
+      "Tempo Squat (4 s lowering)"
+     ]
+    },
+    {
+     "name": "Aqua Bag Squat",
+     "sets": 3,
+     "reps": "8-12 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "8-12",
+     "goal": "Log bag fill (water level) and reps. No Aqua Bag? Use Band Front Squat with the heaviest band.",
+     "alternatives": [
+      "Band Front Squat",
+      "Suspension-Assisted Single-Leg Squat"
+     ]
+    },
+    {
+     "name": "Single-Leg Hip Thrust",
+     "sets": 3,
+     "reps": "10-15/leg • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "10-15/leg",
+     "goal": "Log reps per leg. Shoulders on the cockpit bench or cabin top edge.",
+     "superset": "A",
+     "alternatives": [
+      "Band Hip Thrust",
+      "Hip Thrust (shoulders on bench + Aqua Bag)"
+     ]
+    },
+    {
+     "name": "Band Stiff-Legged Deadlift",
+     "sets": 3,
+     "reps": "10-15 • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "10-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Aqua Bag Romanian Deadlift",
+      "Band Romanian Deadlift"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-4",
+   "week": 4,
+   "name": "Week 4 - Day 4: Arms First + Upper Back + Chest + Glutes (boat)",
+   "type": "Arms/Upper",
+   "focus": "Biceps and triceps lead, upper back • Hardest week: isolations to 0-1 RIR",
+   "note": "Feb 10-17. Compounds stop 1 reps short, isolations 0-1. Train at anchor or the dock, never underway. Beat last time by reps, angle, or band.",
+   "exercises": [
+    {
+     "name": "Band Biceps Curl",
+     "sets": 3,
+     "reps": "12-15 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Biceps Curl"
+     ]
+    },
+    {
+     "name": "Band Overhead Triceps Extension",
+     "sets": 3,
+     "reps": "12-15 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "12-15",
+     "goal": "Log band color and reps.",
+     "superset": "A",
+     "alternatives": [
+      "Suspension Triceps Extension"
+     ]
+    },
+    {
+     "name": "Ring Row (wide)",
+     "sets": 3,
+     "reps": "8-12 • 1 RIR",
+     "rest": 90,
+     "rir": "1",
+     "targetReps": "8-12",
+     "goal": "Log body angle and reps. Elbows 60-90 degrees out.",
+     "alternatives": [
+      "Suspension Row (wide elbows)",
+      "Band Bent-Over Row"
+     ]
+    },
+    {
+     "name": "Suspension Push-up",
+     "sets": 3,
+     "reps": "8-15 • 1 RIR",
+     "rest": 75,
+     "rir": "1",
+     "targetReps": "8-15",
+     "goal": "Log reps. Feet in the cradles, hands on deck.",
+     "alternatives": [
+      "Ring Push-up",
+      "Push-up"
+     ]
+    },
+    {
+     "name": "Band Lateral Raise",
+     "sets": 4,
+     "reps": "15-25 • 0-1 RIR",
+     "rest": 45,
+     "rir": "0-1",
+     "targetReps": "15-25",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension Y Raise"
+     ]
+    },
+    {
+     "name": "Band Reverse Fly",
+     "sets": 3,
+     "reps": "15-20 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "15-20",
+     "goal": "Log band color and reps.",
+     "superset": "B",
+     "alternatives": [
+      "Suspension T Deltoid Fly",
+      "Suspension Reverse Fly"
+     ]
+    },
+    {
+     "name": "Band Pull-Through",
+     "sets": 2,
+     "reps": "12-20 • 0-1 RIR",
+     "rest": 60,
+     "rir": "0-1",
+     "targetReps": "12-20",
+     "goal": "Log band color and reps.",
+     "alternatives": [
+      "Single-Leg Hip Thrust",
+      "Band Hip Thrust"
+     ]
+    },
+    {
+     "name": "Decline Crunch",
+     "sets": 2,
+     "reps": "10-15 • 0-1 RIR",
+     "rest": 45,
+     "rir": "0-1",
+     "targetReps": "10-15",
+     "goal": "Bodyweight. Log reps.",
+     "alternatives": [
+      "Suspension Knee Tuck",
+      "Hanging Knee Raise"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "W4-5",
+   "week": 4,
+   "name": "Week 4 - Day 5: Sailing / Active Recovery (optional)",
+   "type": "Recovery",
+   "focus": "Easy movement and mobility, no hard sets",
+   "note": "Optional. Use on sailing days, travel days, or when you're beat up. Keep everything easy, nothing near failure. Train only when the boat is still (anchor or dock).",
+   "exercises": [
+    {
+     "name": "Easy Walk, Swim or Paddle",
+     "sets": 2,
+     "reps": "20-30 min",
+     "rest": 30,
+     "goal": "Conversational pace. Dinghy rowing or a swim off the boat counts."
+    },
+    {
+     "name": "Suspension Lat Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Suspension Pec Stretch",
+     "sets": 2,
+     "reps": "30 s hold x2",
+     "rest": 30,
+     "goal": "Easy stretch, no sets to failure."
+    },
+    {
+     "name": "Band Pull-Apart",
+     "sets": 1,
+     "reps": "15-20",
+     "rest": 30,
+     "goal": "Light band, easy. Posture and rear delts."
+    },
+    {
+     "name": "Deep Bodyweight Squat Hold",
+     "sets": 2,
+     "reps": "30-45 s hold x2",
+     "rest": 30,
+     "goal": "Hold a deep squat, heels down, relax into it."
+    },
+    {
+     "name": "Dead Hang",
+     "sets": 1,
+     "reps": "20-30 s",
+     "rest": 30,
+     "goal": "Only from a solid overhead anchor (boom or dock bar) with the boat still. Skip if there's no safe anchor.",
+     "alternatives": [
+      "Suspension Lat Stretch"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "G-1",
+   "week": 5,
+   "name": "Marathon Gym (optional) - Back + Hinge/Squat + Glutes",
+   "type": "Back/Hinge",
+   "focus": "Heavy gym week • use whichever week you have gym access",
+   "note": "Optional gym week in Marathon. Replaces that week's boat sessions (do the gym days in order, then go back to the boat plan). First session back: stop 2-3 reps short on everything. After that, compounds 2 RIR, isolations 1-2. Start about 10% under your Block 3 Week 4 loads and build back.",
+   "exercises": [
+    {
+     "name": "Trap Bar Romanian Deadlift",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 140,
+     "goal": "Start about 140 (about 10% under Block 3 Week 4 guide 155). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Assisted Pull-up (Gravitron)",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 110,
+     "goal": "Log the real assist (lower is harder). Start around 110-115 assist and keep the Block 3 rule: drop the assist only after set 3 hits 10 full reps before the lengthened partials.",
+     "progress": "Stay at 110 lb assist until set 3 hits 10 full reps before the lengthened partials; only then drop the assist 5-10 lb. Lower assist is harder."
+    },
+    {
+     "name": "Goblet Squat (DB)",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 62.5,
+     "goal": "Start about 62.5 (about 10% under Block 3 Week 4 guide 70). Add load only when all sets hit the top of the range at target RIR. One DB total."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 125,
+     "goal": "Start about 125 (about 10% under Block 3 Week 4 guide 140). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 3,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "targetWeight": 77.5,
+     "goal": "Start about 77.5 (about 10% under Block 3 Week 4 guide 86). Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A"
+    },
+    {
+     "name": "45-Degree Back Extension (glute focus)",
+     "sets": 2,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Pull-Through"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "G-2",
+   "week": 5,
+   "name": "Marathon Gym (optional) - Side Delts First + Chest + Triceps",
+   "type": "Delts/Chest",
+   "focus": "Heavy gym week • use whichever week you have gym access",
+   "note": "Optional gym week in Marathon. Replaces that week's boat sessions (do the gym days in order, then go back to the boat plan). First session back: stop 2-3 reps short on everything. After that, compounds 2 RIR, isolations 1-2. Start about 10% under your Block 3 Week 4 loads and build back.",
+   "exercises": [
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Dumbbell Bench Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 45,
+     "goal": "Start about 45 (about 10% under Block 3 Week 4 guide 50). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Seated Dumbbell Shoulder Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 32.5,
+     "goal": "Start about 32.5 (about 10% under Block 3 Week 4 guide 35). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "targetWeight": 95,
+     "goal": "Start about 95 (about 10% under Block 3 Week 4 guide 105.6). Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Crunch or Hanging Knee Raise",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 45,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "targetWeight": 147.5,
+     "goal": "Start about 147.5 (about 10% under Block 3 Week 4 guide 165). Add load only when all sets hit the top of the range at target RIR."
+    }
+   ]
+  },
+  {
+   "key": "G-3",
+   "week": 5,
+   "name": "Marathon Gym (optional) - Calves First + Glutes + Quads + Hams",
+   "type": "Legs",
+   "focus": "Heavy gym week • use whichever week you have gym access",
+   "note": "Optional gym week in Marathon. Replaces that week's boat sessions (do the gym days in order, then go back to the boat plan). First session back: stop 2-3 reps short on everything. After that, compounds 2 RIR, isolations 1-2. Start about 10% under your Block 3 Week 4 loads and build back.",
+   "exercises": [
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 45,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    },
+    {
+     "name": "Hip Thrust (shoulders on bench + DB)",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 72.5,
+     "goal": "Start about 72.5 (about 10% under Block 3 Week 4 guide 80). Add load only when all sets hit the top of the range at target RIR. One DB total."
+    },
+    {
+     "name": "Leg Press",
+     "sets": 4,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 332.5,
+     "goal": "Start about 332.5 (about 10% under Block 3 Week 4 guide 370). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Single-Leg Romanian Deadlift (DB)",
+     "sets": 2,
+     "reps": "8-12 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "8-12",
+     "targetWeight": 50,
+     "goal": "Start about 50 (about 10% under Block 3 Week 4 guide 55). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Leg Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "targetWeight": 80,
+     "goal": "Start about 80 (about 10% under Block 3 Week 4 guide 90). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Leg Extension Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "alternatives": [
+      "Goblet Squat (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "G-4",
+   "week": 5,
+   "name": "Marathon Gym (optional) - Arms First + Lats + Upper Back + Delts",
+   "type": "Arms/Back",
+   "focus": "Heavy gym week • use whichever week you have gym access",
+   "note": "Optional gym week in Marathon. Replaces that week's boat sessions (do the gym days in order, then go back to the boat plan). First session back: stop 2-3 reps short on everything. After that, compounds 2 RIR, isolations 1-2. Start about 10% under your Block 3 Week 4 loads and build back.",
+   "exercises": [
+    {
+     "name": "Bayesian Cable Curl",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A",
+     "alternatives": [
+      "Preacher Curl Machine"
+     ]
+    },
+    {
+     "name": "Overhead Cable Triceps Extension",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Triceps Pushdown"
+     ]
+    },
+    {
+     "name": "Lat Pulldown",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 122.5,
+     "goal": "Start about 122.5 (about 10% under Block 3 Week 4 guide 135). Add load only when all sets hit the top of the range at target RIR.",
+     "alternatives": [
+      "Assisted Pull-up (Gravitron)"
+     ]
+    },
+    {
+     "name": "Machine Row",
+     "sets": 3,
+     "reps": "8-12 • 2 RIR",
+     "rest": 90,
+     "rir": "2",
+     "targetReps": "8-12",
+     "targetWeight": 100,
+     "goal": "Start about 100 (about 10% under Block 3 Week 4 guide 110). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 4,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B"
+    },
+    {
+     "name": "Reverse Pec Deck",
+     "sets": 2,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "targetWeight": 77.5,
+     "goal": "Start about 77.5 (about 10% under Block 3 Week 4 guide 86). Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B"
+    },
+    {
+     "name": "Decline Crunch",
+     "sets": 2,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 45,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "alternatives": [
+      "Cable Crunch or Hanging Knee Raise",
+      "Hanging Knee Raise",
+      "Russian Twist (DB)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "G-5",
+   "week": 5,
+   "name": "Marathon Gym (optional) - Chest + Back + Arm & Delt Pump + Calves (lightest)",
+   "type": "Chest/Back",
+   "focus": "Heavy gym week • use whichever week you have gym access",
+   "note": "Optional gym week in Marathon. Replaces that week's boat sessions (do the gym days in order, then go back to the boat plan). First session back: stop 2-3 reps short on everything. After that, compounds 2 RIR, isolations 1-2. Start about 10% under your Block 3 Week 4 loads and build back.",
+   "exercises": [
+    {
+     "name": "Incline Dumbbell Press",
+     "sets": 3,
+     "reps": "6-10 • 2 RIR",
+     "rest": 120,
+     "rir": "2",
+     "targetReps": "6-10",
+     "targetWeight": 32.5,
+     "goal": "Start about 32.5 (about 10% under Block 3 Week 4 guide 35). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "Seated Cable Row",
+     "sets": 2,
+     "reps": "10-15 • 2 RIR",
+     "rest": 75,
+     "rir": "2",
+     "targetReps": "10-15",
+     "targetWeight": 112.5,
+     "goal": "Start about 112.5 (about 10% under Block 3 Week 4 guide 125). Add load only when all sets hit the top of the range at target RIR."
+    },
+    {
+     "name": "French Pectoral Fly",
+     "sets": 2,
+     "reps": "12-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-15",
+     "targetWeight": 95,
+     "goal": "Start about 95 (about 10% under Block 3 Week 4 guide 105.6). Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A",
+     "alternatives": [
+      "Cable Chest Fly"
+     ]
+    },
+    {
+     "name": "Cable Lateral Raise",
+     "sets": 3,
+     "reps": "12-20 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "12-20",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "A"
+    },
+    {
+     "name": "Preacher Curl Machine",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "targetWeight": 45,
+     "goal": "Start about 45 (about 10% under Block 3 Week 4 guide 50). Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B"
+    },
+    {
+     "name": "Cable Triceps Pushdown",
+     "sets": 3,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 60,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "superset": "B"
+    },
+    {
+     "name": "Leg Press Calf Raise",
+     "sets": 5,
+     "reps": "10-15 • 1-2 RIR",
+     "rest": 45,
+     "rir": "1-2",
+     "targetReps": "10-15",
+     "goal": "Start about 10% under your last Block 3 working weight. Add load only when all sets hit the top of the range at target RIR.",
+     "alternatives": [
+      "Standing Calf Raise (DB)"
+     ]
+    }
+   ]
+  }
+ ]
+}
