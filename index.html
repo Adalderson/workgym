@@ -331,6 +331,15 @@
   .wk-sheet { background:var(--card, #1b2430); width:100%; max-width:520px; border-radius:16px 16px 0 0; padding:16px; max-height:90vh; overflow:auto; }
   .wkq { display:block; width:100%; text-align:left; margin-top:8px; min-height:48px; }
   .wkq.on { background:#3a331e; color:#ffd166; }
+  /* v5.5.2: supersets in red */
+  .ex-card.ss-red { border-left:6px solid #ff3b4e; background:linear-gradient(90deg, rgba(255,59,78,0.10), var(--card) 45%); }
+  .cchip.ss { background:#5a1220; color:#ff8a96; border:1px solid #ff3b4e; }
+  .ss-line { color:#ff8a96; }
+  .ss-line b { color:#ffb3bb; }
+  .current-ex.ss-red { border-left:6px solid #ff3b4e; padding-left:8px; }
+  .ss-badge { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:999px; background:#5a1220; border:1px solid #ff3b4e; color:#ff8a96; font-size:0.72rem; font-weight:800; letter-spacing:0.03em; vertical-align:middle; white-space:nowrap; }
+  .rest-next.ss-red { color:#ff8a96; font-weight:800; white-space:normal; max-width:170px; line-height:1.25; }
+  .rest-overlay.rest-done .rest-next.ss-red { color:#fff; }
 </style>
 </head>
 <body class="no-profile">
@@ -464,7 +473,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.1 (coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.2 (red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -476,7 +485,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v5.5.1';
+const WG_VERSION = 'v5.5.2';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -2356,6 +2365,7 @@ function startRest(sec) {
   updateWorkoutUI();
   const nx = exAt(currentExIndex);
   $('restNext').textContent = nx ? 'Next: ' + nx.name + ' • set ' + currentSet + '/' + nx.sets : '';
+  try { markSupersetNext(nx); } catch (e) {}
   saveState();
 }
 function restAdjust(d) {
@@ -4520,7 +4530,7 @@ function fmtRest(s) { s = +s || 0; if (!s) return ''; return s >= 60 ? (Math.flo
 function coachChipsHtml(ex) {
   const c = [];
   if (ex.isNew) c.push('<span class="cchip new">NEW</span>');
-  if (ex.superset) c.push('<span class="cchip ss">Superset ' + esc(ex.superset) + '</span>');
+  if (ex.superset) c.push('<span class="cchip ss">SUPERSET ' + esc(ex.superset) + '</span>');
   if (ex.rir != null && ex.rir !== '') c.push('<span class="cchip rir">RIR ' + esc(ex.rir) + '</span>');
   if (+ex.rest > 0) c.push('<span class="cchip rest">Rest ' + esc(fmtRest(ex.rest)) + '</span>');
   return c.length ? '<div class="cchips">' + c.join('') + '</div>' : '';
@@ -4541,7 +4551,9 @@ selectDay = function (key) {
     const day = currentPlan && currentPlan.days.find(d => d.key === key);
     if (!day || typeof document === 'undefined' || !document.querySelectorAll) return r;
     document.querySelectorAll('#exerciseList .ex-card[data-index]').forEach(card => {
-      const ex = coachEx(day.exercises[+card.dataset.index]); if (!ex) return;
+      const raw = day.exercises[+card.dataset.index];
+      if (raw && raw.superset) card.classList.add('ss-red'); else card.classList.remove('ss-red');
+      const ex = coachEx(raw); if (!ex) return;
       const chips = coachChipsHtml(ex), lines = coachLinesHtml(ex);
       if (!chips && !lines) return;
       const box = document.createElement('div');
@@ -4576,6 +4588,7 @@ updateWorkoutUI = function () {
     }
     el.innerHTML = coachChipsHtml(ex) + ss + coachLinesHtml(ex);
     el.style.display = el.innerHTML ? '' : 'none';
+    markSupersetCurrent();
   } catch (e) {}
   return r;
 };
@@ -4619,6 +4632,35 @@ function goToSet(i, set, rest) {
   currentExIndex = i; currentSet = set;
   currentReps = parseMinReps(exAt(i).reps);
   if (rest > 0) startRest(rest); else updateWorkoutUI();
+}
+
+// ---------- v5.5.2: red superset markers (current exercise + rest-bar "Next" preview) ----------
+function slotSupersetTag(i) {
+  try {
+    if (sessionAdj && sessionAdj.short) return null; // supersets are off in short-session mode
+    const day = getCurrentDay(); const ex = day && day.exercises[i];
+    if (!ex || !ex.superset) return null;
+    // only a real pair/group (contiguous same letter)
+    const prev = day.exercises[i - 1], next = day.exercises[i + 1];
+    if (!((prev && prev.superset === ex.superset) || (next && next.superset === ex.superset))) return null;
+    return String(ex.superset);
+  } catch (e) { return null; }
+}
+function slotSupersetPos(i) {
+  try { const day = getCurrentDay(); const tag = day.exercises[i].superset; let a = i; while (a > 0 && day.exercises[a - 1].superset === tag) a--; return (i - a + 1); } catch (e) { return 1; }
+}
+function markSupersetCurrent() {
+  const el = document.getElementById('currentExName'); if (!el) return;
+  const old = el.querySelector && el.querySelector('.ss-badge'); if (old) old.remove();
+  const tag = slotSupersetTag(currentExIndex);
+  el.classList.toggle('ss-red', !!tag);
+  if (tag) { const b = document.createElement('span'); b.className = 'ss-badge'; b.textContent = 'SUPERSET ' + tag + slotSupersetPos(currentExIndex); el.appendChild(b); }
+}
+function markSupersetNext(nx) {
+  const el = document.getElementById('restNext'); if (!el) return;
+  const tag = nx ? slotSupersetTag(currentExIndex) : null;
+  el.classList.toggle('ss-red', !!tag);
+  if (tag) el.textContent = 'Next: SUPERSET ' + tag + slotSupersetPos(currentExIndex) + ' ' + nx.name + ' • set ' + currentSet + '/' + nx.sets;
 }
 
 // ---------- Plan deload days (week 5): sets are already cut in the plan, so no extra auto-cut ----------

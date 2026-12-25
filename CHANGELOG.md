@@ -1,5 +1,13 @@
 # Work Gym changelog
 
+## v5.5.2 (2026-12-25): supersets in red
+
+- Superset exercises now stand out in red so an upcoming superset is easy to spot on a phone: a red left border on each superset card in the day list, a red SUPERSET chip (was orange), and a red left border plus a red "SUPERSET A1 / A2" badge beside the exercise name in the workout view.
+- The rest bar's "Next:" preview turns red and reads "Next: SUPERSET B1 <exercise>" when the upcoming exercise is part of a superset, including when you finish a straight-set exercise and a superset is next.
+- Red marks turn off in 30 min short-session mode, where supersets are disabled. No plan format, storage key, history or exercise-name changes.
+- Footer v5.5.2, SW cache `workgym-v5.5.2`. v5.5.1 is kept as downloads/workout-app-v5.5.1.html.
+- Plan: plans/gym-2026-12-17-5week-v5.json (Block 3 v5: Machine Row replaces Chest-Supported Dumbbell Row from W2-4 on; Gravitron stays at 110 assist from W3 until set 3 hits 10 full reps; W3-1 targets from the W2-1 log). v4 stays saved.
+
 ## v5.5.0 (2026-12-17): coach notes, 5-week blocks, supersets, weekly readiness check
 
 - Exercise tips: exact-name match first (plan `cue` > plan `exerciseNotes` > built-in exact list > old substring rules). Fixes Leg Press Calf Raise showing the generic leg press tip; adds cues for Cable Triceps Pushdown, Overhead Cable Triceps Extension, Bayesian Cable Curl, Leg Extension Machine, Lat Pulldown, Russian Twist (DB) and others.
