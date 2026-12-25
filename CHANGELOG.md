@@ -1,5 +1,11 @@
 # Work Gym changelog
 
+## v5.5.3 (2026-12-25): "Home Bodyweight" mode renamed "Bands & Bodyweight"
+
+- Label only: the mode button, the replace-plan confirm ("built-in Bands & Bodyweight plan"), "Switched to Bands & Bodyweight plan." and "Fresh bands & bodyweight plan loaded." now use the new name.
+- Internal mode key stays `home`, so saved plans, history and backups load exactly as before. Built-in home day names are unchanged.
+- Footer v5.5.3, SW cache `workgym-v5.5.3`. v5.5.2 is kept as downloads/workout-app-v5.5.2.html.
+
 ## v5.5.2 (2026-12-25): supersets in red
 
 - Superset exercises now stand out in red so an upcoming superset is easy to spot on a phone: a red left border on each superset card in the day list, a red SUPERSET chip (was orange), and a red left border plus a red "SUPERSET A1 / A2" badge beside the exercise name in the workout view.

@@ -360,7 +360,7 @@
 
 <div class="top-actions more-menu" id="moreMenu">
   <button id="btnModeGym" class="primary">Gym Plan</button>
-  <button id="btnModeHome">Home Bodyweight</button>
+  <button id="btnModeHome">Bands &amp; Bodyweight</button>
   <button id="btnGenerate">New 2-Week Plan</button>
   <button id="btnImport">Import</button>
   <button id="btnPlan">View Plan</button>
@@ -473,7 +473,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.2 (red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.3 (Bands & Bodyweight label • red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -485,7 +485,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v5.5.2';
+const WG_VERSION = 'v5.5.3';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -1985,7 +1985,7 @@ function loadPlan() {
 
 function setMode(mode) {
   if (!profileHasBuiltins()) return;
-  if (!confirmOverwrite(mode === 'gym' ? 'built-in Gym plan' : 'built-in Home Bodyweight plan')) return;
+  if (!confirmOverwrite(mode === 'gym' ? 'built-in Gym plan' : 'built-in Bands & Bodyweight plan')) return;
   currentMode = mode;
   PLS.setItem('workGymMode', mode);
   currentPlan = builtinPlan(mode);
@@ -1994,7 +1994,7 @@ function setMode(mode) {
   updateModeButtons();
   renderDayButtons();
   clearState();
-  alert(mode === "gym" ? "Switched to Gym plan." : "Switched to Home Bodyweight plan.");
+  alert(mode === "gym" ? "Switched to Gym plan." : "Switched to Bands & Bodyweight plan.");
 }
 
 function updateModeButtons() {
@@ -2050,14 +2050,14 @@ function checkResume() {
 
 function generate2WeekPlan() {
   if (!profileHasBuiltins()) return;
-  if (!confirmOverwrite(currentMode === 'gym' ? 'built-in Gym plan' : 'built-in Home Bodyweight plan')) return;
+  if (!confirmOverwrite(currentMode === 'gym' ? 'built-in Gym plan' : 'built-in Bands & Bodyweight plan')) return;
   currentPlan = builtinPlan(currentMode);
   currentPlan.source = 'builtin';
   currentPlan.generated = new Date().toISOString().slice(0,10);
   savePlan();
   renderDayButtons();
   clearState();
-  alert(currentMode === "gym" ? "Fresh gym total-body plan loaded." : "Fresh home bodyweight plan loaded.");
+  alert(currentMode === "gym" ? "Fresh gym total-body plan loaded." : "Fresh bands & bodyweight plan loaded.");
 }
 
 function renderDayButtons() {
