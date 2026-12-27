@@ -1,5 +1,13 @@
 # Work Gym changelog
 
+## v6.0.0 (2026-12-27)
+- **Carry-over last set reps & weight:** Set 1 prefills from the last logged session's working set; Set N+1 carries over the exact weight and reps just completed on Set N instead of resetting to the minimum target.
+- **Toggleable in-ear audio cues:** Compact speaker toggle in the header (off by default, persisted in localStorage) using Web Speech API + subtle Web Audio chime — 15-second end-of-rest callout with exercise/weight/reps, immediate superset handoff callout ("Switch to …"), and concise 1-line exercise start form/tempo cue.
+- **Set-type tags (`W` warm-up, `P` lengthened partials):** Tap the set number badge to cycle normal → `W` → `P` → normal. Warm-up sets are excluded from hard-set counts, weekly volume bars, and PR/e1RM calculations; tags persist in logs and exports.
+- **Live inline `PR` and `Stall` pills:** Green `PR` pill appears when a working set beats previous weight, reps-at-weight, or e1RM; subtle amber `Stall` pill flags exercises with no top-set weight/rep increase across the last 3 non-deload sessions.
+- **One-tap plate calculator:** Hidden until tapped on plate-loaded lifts (Leg Press, Leg Press Calf Raise, Barbell/Trap Bar/Smith), showing exact plates per side with `plates only (+ sled)` and `45 lb bar` modes.
+- **Weekly hard-sets-per-muscle bars (Progress tab):** Clean horizontal volume bars for Chest, Back, Shoulders, Quads, Hamstrings, Glutes, Arms, Calves, and Core against MEV–MAV target zones (excluding `W` warm-ups), with accurate mapping for all Block 3 and sailing exercises.
+
 ## v5.5.3 (2026-12-25): "Home Bodyweight" mode renamed "Bands & Bodyweight"
 
 - Label only: the mode button, the replace-plan confirm ("built-in Bands & Bodyweight plan"), "Switched to Bands & Bodyweight plan." and "Fresh bands & bodyweight plan loaded." now use the new name.

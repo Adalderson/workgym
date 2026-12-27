@@ -340,6 +340,30 @@
   .ss-badge { display:inline-block; margin-left:8px; padding:2px 8px; border-radius:999px; background:#5a1220; border:1px solid #ff3b4e; color:#ff8a96; font-size:0.72rem; font-weight:800; letter-spacing:0.03em; vertical-align:middle; white-space:nowrap; }
   .rest-next.ss-red { color:#ff8a96; font-weight:800; white-space:normal; max-width:170px; line-height:1.25; }
   .rest-overlay.rest-done .rest-next.ss-red { color:#fff; }
+
+  /* v6.0.0: audio cues toggle, W/P set tag badge, PR/Stall pills, plate calculator popover, weekly muscle volume */
+  header { position:relative; }
+  .audio-cue-btn { position:absolute; top:8px; right:2px; min-width:36px; min-height:36px; padding:4px 8px; border:1px solid #2a3545; border-radius:10px; background:var(--card); color:var(--muted); font-size:1rem; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+  .audio-cue-btn.on { border-color:var(--accent); color:var(--accent); background:#11332c; }
+  .set-tag-btn { display:inline-flex; align-items:center; gap:5px; padding:5px 10px; border:1px solid #2e3c50; border-radius:10px; background:#202b3b; color:var(--text); font:inherit; font-weight:700; cursor:pointer; min-height:38px; }
+  .set-tag-btn.tag-w { background:#252d3a; border-color:#5a6b82; color:#9fb0c7; }
+  .set-tag-btn.tag-p { background:#11352d; border-color:var(--accent); color:var(--accent); }
+  .pill-pr { display:inline-block; margin-left:6px; padding:2px 7px; border-radius:999px; background:#0f3a2e; border:1px solid #00d4aa; color:#5ff5d2; font-size:0.7rem; font-weight:800; letter-spacing:0.04em; vertical-align:middle; }
+  .pill-stall { display:inline-block; margin-left:6px; padding:2px 7px; border-radius:999px; background:#3a2b10; border:1px solid #f5a623; color:#ffd166; font-size:0.7rem; font-weight:800; letter-spacing:0.04em; vertical-align:middle; }
+  .plate-hint { display:inline-flex; align-items:center; gap:4px; margin-left:6px; padding:1px 7px; border-radius:999px; background:#1f2c3d; border:1px solid #354961; color:#9ec5f0; font-size:0.72rem; font-weight:700; cursor:pointer; vertical-align:middle; }
+  .plate-pop { display:none; margin:6px auto 4px; max-width:340px; padding:10px 12px; border-radius:12px; background:#151f2d; border:1px solid #334863; text-align:left; font-size:0.82rem; box-shadow:0 8px 24px rgba(0,0,0,0.45); }
+  .plate-pop.open { display:block; }
+  .plate-pop-hd { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:6px; font-weight:700; color:var(--text); }
+  .plate-pop-close { border:none; background:transparent; color:var(--muted); font-size:1rem; cursor:pointer; padding:2px 6px; min-height:28px; min-width:28px; }
+  .plate-chips { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0; }
+  .plate-chip { padding:4px 9px; border-radius:8px; background:#223146; border:1px solid #3c5472; color:#e8eef4; font-weight:700; font-size:0.82rem; }
+  .plate-mode-row { display:flex; gap:6px; margin-top:6px; }
+  .plate-mode-row button { flex:1; padding:5px 8px; border:1px solid #2e3f55; border-radius:8px; background:#1b2636; color:var(--muted); font-size:0.74rem; font-weight:700; cursor:pointer; }
+  .plate-mode-row button.on { border-color:var(--accent); color:var(--accent); background:#11332c; }
+  .v6-vol-meta { display:flex; justify-content:space-between; align-items:center; font-size:0.72rem; color:var(--muted); margin-top:6px; }
+  .vol-fill.in-zone { background:var(--accent); }
+  .vol-fill.low-zone { background:#ffd166; }
+  .vol-fill.high-zone { background:#8ec5ff; }
 </style>
 </head>
 <body class="no-profile">
@@ -347,6 +371,7 @@
   <h1>Work Gym</h1>
   <div class="subtitle" id="appSubtitle">Definition Cut • 215 → 195-200</div>
   <div class="profile-tag" id="profileTag" aria-label="profile on this phone"></div>
+  <button type="button" id="audioCueBtn" class="audio-cue-btn" aria-label="Toggle audio cues" aria-pressed="false" title="Audio cues: OFF">🔇</button>
 </header>
 <div id="backupBanner" class="backup-banner"></div>
 <nav class="tab-bar" id="tabBar">
@@ -441,8 +466,9 @@
     </div>
   </div>
   <div class="weight-row">
-    <label for="weightInput">Weight (lbs, optional)</label>
+    <label for="weightInput" id="weightLabel">Weight (lbs, optional)</label>
     <div class="stepper"><button id="wMinus" aria-label="less weight">−</button><input type="number" inputmode="decimal" id="weightInput" placeholder="0" step="2.5" min="0"><button id="wPlus" aria-label="more weight">+</button></div>
+    <div id="platePopover" class="plate-pop" role="dialog" aria-label="Plate calculator"></div>
   </div>
   <div class="hint-wrap" id="progressHint" style="display:none"></div>
   <div id="lastWeightNote" style="font-size:0.78rem;color:var(--muted);margin-bottom:8px;"></div>
@@ -473,7 +499,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v5.5.3 (Bands & Bodyweight label • red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • assign after create • token paste fix • goal hints • github sync • private requests • one profile per phone • plan requests • intake • send to coach • edit sets • reps-left • check-ins • trend & TDEE • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v6.0.0 (audio cues • set carryover • W/P set tags • PR &amp; stall flags • plate calc • weekly muscle volume • Bands &amp; Bodyweight label • red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • github sync • one profile per phone • check-ins • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -485,7 +511,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v5.5.3';
+const WG_VERSION = 'v6.0.0';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -2010,6 +2036,7 @@ function saveState() {
     exIndex: currentExIndex,
     set: currentSet,
     reps: currentReps,
+    setTag: typeof currentSetTag !== 'undefined' ? currentSetTag : '',
     sessionStart,
     weights: setWeights,
     swaps,
@@ -2031,6 +2058,7 @@ function checkResume() {
       currentExIndex = s.exIndex || 0;
       currentSet = s.set || 1;
       currentReps = s.reps || 0;
+      currentSetTag = (s.setTag === 'W' || s.setTag === 'P') ? s.setTag : '';
       sessionStart = s.sessionStart || Date.now();
       setWeights = s.weights || [];
       swaps = (s.swaps && typeof s.swaps === 'object') ? s.swaps : {};
@@ -2072,14 +2100,16 @@ function renderDayButtons() {
 }
 
 function getLastWeight(exName) {
-  // Check current session first
-  const sessionLast = setWeights.filter(w => w.ex === exName).pop();
-  if (sessionLast) return sessionLast.weight;
-  // Then history
+  // Check current session first (carry over exact last completed set's weight)
+  const sessionLast = setWeights.filter(w => w && w.ex === exName).pop();
+  if (sessionLast && (+sessionLast.weight || 0) > 0) return sessionLast.weight;
+  // Then history (prefer non-warmup working sets)
   const history = readHistory();
   for (const h of history) {
-    const found = (Array.isArray(h && h.sets) ? h.sets : []).filter(s => s && s.ex === exName).pop();
-    if (found && found.weight) return found.weight;
+    const sets = (Array.isArray(h && h.sets) ? h.sets : []).filter(s => s && s.ex === exName);
+    const work = sets.filter(s => s.tag !== 'W');
+    const found = (work.length ? work : sets).pop();
+    if (found && (+found.weight || 0) > 0) return found.weight;
   }
   return null;
 }
@@ -2122,18 +2152,20 @@ function selectDay(key) {
 function startExercise(index) {
   currentExIndex = index;
   currentSet = 1;
+  currentSetTag = '';
   swaps = {}; lastPrefillKey = null;
   sessionAdj = Object.assign(autoAdj(), pendingAdj || {}); pendingAdj = null; rirPending = -1;
   const day = getCurrentDay();
   const ex = exAt(index);
-  currentReps = parseMinReps(ex.reps);
-  sessionStart = Date.now();
   setWeights = [];
+  currentReps = typeof getPrefillReps === 'function' ? getPrefillReps(ex) : parseMinReps(ex.reps);
+  sessionStart = Date.now();
   if (sessionInterval) clearInterval(sessionInterval);
   sessionInterval = setInterval(updateSessionTimer, 1000);
   $('exerciseList').classList.remove('active');
   $('workoutView').classList.add('active');
   updateWorkoutUI();
+  try { if (typeof speakExerciseStart === 'function') speakExerciseStart(ex); } catch (e) {}
   saveState();
 }
 
@@ -2213,6 +2245,8 @@ function completeSet() {
   if (tinfo && T.phase !== 'idle' && T.phase !== 'done') { const h = timerHeldSoFar(); if (h != null) currentReps = h; }
   const rec = { ex: ex.name, set: currentSet, reps: currentReps, weight,
     target: ex.reps, rest: ex.rest, at: new Date().toISOString() };
+  if (currentSetTag === 'W' || currentSetTag === 'P') rec.tag = currentSetTag;
+  currentSetTag = '';
   if (tinfo && T.phase !== 'idle') { rec.timed = true; rec.seconds = currentReps; if (T.held.length > 1) rec.sides = T.held.slice(); }
   timerReset(true); T.key = null;
   if (ex.targetWeight != null && ex.targetWeight !== '') rec.targetWeight = ex.targetWeight;
@@ -2223,13 +2257,15 @@ function completeSet() {
   if (supersetRoute()) { saveState(); return; }
   if (currentSet < ex.sets) {
     currentSet++;
-    currentReps = parseMinReps(ex.reps);
+    currentReps = rec.reps;
     startRest(restFor(ex));
   } else if (currentExIndex < day.exercises.length - 1) {
     currentExIndex++;
     currentSet = 1;
-    currentReps = parseMinReps(exAt(currentExIndex).reps);
-    startRest(restFor(exAt(currentExIndex)));
+    const nextEx = exAt(currentExIndex);
+    currentReps = typeof getPrefillReps === 'function' ? getPrefillReps(nextEx) : parseMinReps(nextEx.reps);
+    startRest(restFor(nextEx));
+    try { if (typeof speakExerciseStart === 'function') speakExerciseStart(nextEx); } catch (e) {}
   } else {
     finishWorkout();
   }
@@ -2640,7 +2676,7 @@ function buildExport() {
   history.forEach(h => {
     (Array.isArray(h && h.sets) ? h.sets : []).forEach(s => {
       if (!s) return;
-      setLog.push({ date: h.date, day: h.day, dayKey: h.dayKey || null, exercise: s.ex, set: s.set, weight: s.weight, reps: s.reps, target: s.target || null, timed: !!s.timed, swappedFrom: s.swappedFrom || null });
+      setLog.push({ date: h.date, day: h.day, dayKey: h.dayKey || null, exercise: s.ex, set: s.set, weight: s.weight, reps: s.reps, tag: s.tag || null, pr: !!s.pr, target: s.target || null, timed: !!s.timed, swappedFrom: s.swappedFrom || null });
     });
   });
   let state = null;
@@ -2787,7 +2823,9 @@ function numericWeight(v) {
 }
 function lastSessionSets(name, skipCurrent) {
   for (const h of readHistory()) {
-    const sets = (Array.isArray(h && h.sets) ? h.sets : []).filter(s => s && s.ex === name);
+    const all = (Array.isArray(h && h.sets) ? h.sets : []).filter(s => s && s.ex === name);
+    const work = all.filter(s => s.tag !== 'W');
+    const sets = work.length ? work : all;
     if (sets.length) return { date: h.date, sets };
   }
   return null;
@@ -3312,12 +3350,18 @@ function muscleOf(name) {
 // ---------- e1RM / PRs ----------
 function e1rm(w, r) { w = +w || 0; r = +r || 0; return w > 0 && r > 0 && r <= 15 ? w * (1 + r / 30) : 0; }
 function bestFor(name, extraSets, timedName) {
-  let best = { e1rm: 0, reps: 0, secs: 0, n: 0 };
+  let best = { e1rm: 0, maxWeight: 0, repsAt: {}, reps: 0, secs: 0, n: 0 };
   const take = s => {
-    if (!s || s.ex !== name) return; best.n++;
+    if (!s || s.ex !== name || s.tag === 'W') return;
     const w = +s.weight || 0, r = +s.reps || 0;
-    if (w > 0) best.e1rm = Math.max(best.e1rm, e1rm(w, r));
-    else if (s.timed || timedName) best.secs = Math.max(best.secs, r);
+    if (r <= 0) return;
+    best.n++;
+    if (w > 0) {
+      best.e1rm = Math.max(best.e1rm, e1rm(w, r) || (w * (1 + r / 30)));
+      if (w > best.maxWeight) best.maxWeight = w;
+      const wk = String(w);
+      best.repsAt[wk] = Math.max(best.repsAt[wk] || 0, r);
+    } else if (s.timed || timedName) best.secs = Math.max(best.secs, r);
     else best.reps = Math.max(best.reps, r);
   };
   readHistory().forEach(h => (Array.isArray(h && h.sets) ? h.sets : []).forEach(take));
@@ -3326,12 +3370,20 @@ function bestFor(name, extraSets, timedName) {
 }
 function v4BeforePush(rec, ex) {
   try {
+    if (rec.tag === 'W') return; // Warm-up sets never trigger PRs
     const isT = !!(rec.timed || (ex && isTimedEx(ex)));
     const prev = bestFor(rec.ex, setWeights, isT);
     if (!prev.n) return; // first time on this move: no PR fanfare yet
     const w = +rec.weight || 0, r = +rec.reps || 0;
+    if (r <= 0) return;
     let msg = '';
-    if (w > 0) { const e = e1rm(w, r); if (e > prev.e1rm + 0.01 && prev.e1rm > 0) msg = `${w}×${r} (est. 1RM ${Math.round(e)} lb)`; }
+    if (w > 0) {
+      const e = e1rm(w, r) || (w * (1 + r / 30));
+      const prevAtW = prev.repsAt[String(w)] || 0;
+      if (w > prev.maxWeight && prev.maxWeight > 0) msg = `${w}×${r} (new top weight!)`;
+      else if (prevAtW > 0 && r > prevAtW) msg = `${w}×${r} (rep PR at ${w} lb)`;
+      else if (e > prev.e1rm + 0.01 && prev.e1rm > 0) msg = `${w}×${r} (est. 1RM ${Math.round(e)} lb)`;
+    }
     else if (isT) { if (r > prev.secs && prev.secs > 0) msg = `${r}s hold`; }
     else if (r > prev.reps && prev.reps > 0) msg = `${r} reps`;
     if (msg) { rec.pr = true; toast(`🏆 PR! ${rec.ex}: ${msg}`); if (navigator.vibrate) navigator.vibrate([60, 40, 60, 40, 160]); }
@@ -3782,15 +3834,15 @@ function showBody() {
 // ---------- Review: volume, PRs, consistency, weekly summary ----------
 function weekVolume(wk) {
   const vol = {}; MUSCLES.forEach(m => vol[m] = 0);
-  readHistory().forEach(h => { const d = h && localDay(h.date); if (!d || weekKey(d) !== wk) return; (h.sets || []).forEach(s => { const m = s && muscleOf(s.ex); if (m && (+s.reps || 0) > 0) vol[m]++; }); });
+  readHistory().forEach(h => { const d = h && localDay(h.date); if (!d || weekKey(d) !== wk) return; (h.sets || []).forEach(s => { if (!s || s.tag === 'W') return; const m = muscleOf(s.ex); if (m && (+s.reps || 0) > 0) vol[m]++; }); });
   return vol;
 }
 function recentPRs(n) {
-  const out = []; readHistory().forEach(h => (h && h.sets || []).forEach(s => { if (s && s.pr) out.push({ date: h.date, ex: s.ex, w: s.weight, r: s.reps, timed: s.timed }); }));
+  const out = []; readHistory().forEach(h => (h && h.sets || []).forEach(s => { if (s && s.pr && s.tag !== 'W') out.push({ date: h.date, ex: s.ex, w: s.weight, r: s.reps, timed: s.timed }); }));
   return out.slice(0, n || 8);
 }
 function bestLifts(n) {
-  const best = {}; readHistory().forEach(h => (h && h.sets || []).forEach(s => { const e = s && e1rm(s.weight, s.reps); if (e && (!best[s.ex] || e > best[s.ex].e)) best[s.ex] = { e, w: s.weight, r: s.reps, date: h.date }; }));
+  const best = {}; readHistory().forEach(h => (h && h.sets || []).forEach(s => { if (!s || s.tag === 'W') return; const e = e1rm(s.weight, s.reps); if (e && (!best[s.ex] || e > best[s.ex].e)) best[s.ex] = { e, w: s.weight, r: s.reps, date: h.date }; }));
   return Object.keys(best).map(k => Object.assign({ ex: k }, best[k])).sort((a, b) => b.e - a.e).slice(0, n || 8);
 }
 function calendarHtml(weeks) {
@@ -4180,7 +4232,7 @@ function isDumbbellEx(name) {
   if (isSingleDumbbellEx(name)) return false;
   return /dumbbell|\bdb\b/i.test(name || '');
 }
-function hardSetCount(h) { return (h && Array.isArray(h.sets) ? h.sets : []).filter(s => s && (+s.reps || 0) > 0).length; }
+function hardSetCount(h) { return (h && Array.isArray(h.sets) ? h.sets : []).filter(s => s && (+s.reps || 0) > 0 && s.tag !== 'W').length; }
 function longDate(v) {
   const d = /^\d{4}-\d\d-\d\d$/.test(String(v)) ? new Date(v + 'T12:00:00') : new Date(v);
   if (isNaN(d)) return '?';
@@ -4199,11 +4251,12 @@ function sessionDurationMins(h) {
 function formatShareSet(s) {
   if (!s) return '';
   const rir = rirText(s);
-  const pr = s.pr ? ' 🏆' : '';
-  if (s.timed) return (s.reps || 0) + 's' + rir + pr;
+  const tag = s.tag === 'W' ? ' [W]' : (s.tag === 'P' ? ' [P]' : '');
+  const pr = (s.pr && s.tag !== 'W') ? ' 🏆' : '';
+  if (s.timed) return (s.reps || 0) + 's' + rir + tag + pr;
   const w = +s.weight || 0;
-  if (w > 0) return w + ' x ' + (s.reps || 0) + rir + pr;
-  return (s.reps || 0) + ' reps' + rir + pr;
+  if (w > 0) return w + ' x ' + (s.reps || 0) + rir + tag + pr;
+  return (s.reps || 0) + ' reps' + rir + tag + pr;
 }
 function groupSessionSets(h) {
   const groups = [];
@@ -4776,6 +4829,392 @@ function openWeeklyCheck() {
   };
   paint();
 }
+
+
+// ======================= v6.0.0: audio cues, set carryover, W/P tags, PR/stall flags, plate calc, weekly muscle volume =======================
+let currentSetTag = '';
+const AUDIO_CUE_KEY = 'workGymAudioCues';
+let restSpoke15 = false;
+let plateCalcOverrideBar = null; // null = auto, 0 = plates only, 45 = 45 lb bar
+
+// --- 1. Carry-over last set reps & weight ---
+function getPrefillReps(ex) {
+  if (!ex) return 0;
+  const sessionLast = setWeights.filter(w => w && w.ex === ex.name).pop();
+  if (sessionLast && (+sessionLast.reps || 0) > 0) return +sessionLast.reps;
+  const last = lastSessionSets(ex.name);
+  if (last && last.sets && last.sets.length) {
+    const firstWork = last.sets[0];
+    if (firstWork && (+firstWork.reps || 0) > 0) return +firstWork.reps;
+  }
+  return parseMinReps(ex.reps);
+}
+
+// --- 2. Toggleable audio cues (Web Speech API + subtle Web Audio chime) ---
+function audioCuesOn() {
+  try { return localStorage.getItem(AUDIO_CUE_KEY) === '1'; } catch (e) { return false; }
+}
+function setAudioCuesOn(on) {
+  try { localStorage.setItem(AUDIO_CUE_KEY, on ? '1' : '0'); } catch (e) {}
+  renderAudioCueBtn();
+}
+function renderAudioCueBtn() {
+  const b = $('audioCueBtn');
+  if (!b) return;
+  const on = audioCuesOn();
+  b.classList.toggle('on', on);
+  b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  b.textContent = on ? '🔊' : '🔇';
+  b.title = on ? 'Audio cues: ON' : 'Audio cues: OFF';
+}
+function speakCue(text) {
+  if (!audioCuesOn() || !text) return;
+  try {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(String(text));
+    u.rate = 1.04;
+    u.pitch = 1.0;
+    u.volume = 1.0;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function playAudioChime() {
+  if (!audioCuesOn()) return;
+  try {
+    const ctx = restAudioCtx();
+    if (!ctx) return;
+    const t = ctx.currentTime + 0.02;
+    restBeepAt(ctx, 660, t, 0.14, 0.28);
+    restBeepAt(ctx, 880, t + 0.16, 0.22, 0.30);
+  } catch (e) {}
+}
+function spokenRepTarget(repsStr) {
+  const s = String(repsStr || '').trim();
+  if (!s) return '';
+  if (/\d+\s*s\b/i.test(s)) return s.replace(/(\d+)\s*s\b/gi, '$1 seconds');
+  return s.replace(/[–—-]/g, ' to ') + ' reps';
+}
+function speakRest15Callout(nx) {
+  if (!audioCuesOn() || !nx) return;
+  const wVal = parseFloat($('weightInput') && $('weightInput').value) || getLastWeight(nx.name) || 0;
+  const wPart = wVal > 0 ? ', ' + wVal + ' pounds' : '';
+  const rPart = nx.reps ? ', ' + spokenRepTarget(nx.reps) : '';
+  speakCue('15 seconds. Next up: ' + nx.name + wPart + rPart);
+}
+function conciseSpokenCue(ex) {
+  if (!ex) return '';
+  const raw = String(ex.note || getFormCue(ex.name, ex) || '').trim();
+  if (!raw) return '';
+  const first = raw.split(/[.;•\n]/)[0].trim();
+  return first.length > 92 ? first.slice(0, 89).trim() + '...' : first;
+}
+function speakExerciseStart(ex) {
+  if (!audioCuesOn() || !ex) return;
+  const line = conciseSpokenCue(ex);
+  if (line) speakCue(ex.name + '. ' + line);
+}
+(() => {
+  const b = $('audioCueBtn');
+  if (b) b.onclick = () => {
+    unlockAudio();
+    const next = !audioCuesOn();
+    setAudioCuesOn(next);
+    toast(next ? 'Audio cues ON' : 'Audio cues OFF');
+    if (next) speakCue('Audio cues on');
+    else { try { if (typeof window !== 'undefined' && window.speechSynthesis) window.speechSynthesis.cancel(); } catch (e) {} }
+  };
+  renderAudioCueBtn();
+})();
+
+// Hook rest timer for 15-second callout & 0s subtle chime
+const _v6StartRest = startRest;
+startRest = function (sec) {
+  restSpoke15 = (+sec || 0) < 15;
+  return _v6StartRest.apply(this, arguments);
+};
+const _v6RestAdjust = restAdjust;
+restAdjust = function (d) {
+  const r = _v6RestAdjust.apply(this, arguments);
+  if (restRemainingNow() > 15) restSpoke15 = false;
+  return r;
+};
+const _v6RestTick = restTick;
+restTick = function () {
+  const left = restRemainingNow();
+  if (!restAlerting && !restSpoke15 && left <= 15 && left >= 13) {
+    const fresh = ((restEndAt - Date.now()) / 1000) > left - 0.8;
+    restSpoke15 = true;
+    if (fresh) {
+      try { speakRest15Callout(exAt(currentExIndex)); } catch (e) {}
+    }
+  }
+  return _v6RestTick.apply(this, arguments);
+};
+const _v6RestTimeUp = restTimeUp;
+restTimeUp = function () {
+  try { playAudioChime(); } catch (e) {}
+  return _v6RestTimeUp.apply(this, arguments);
+};
+
+// Hook superset goToSet for carry-over reps + superset handoff callout + new-exercise start cue
+const _v6GoToSet = goToSet;
+goToSet = function (i, set, rest) {
+  const prevIdx = currentExIndex;
+  const prevGroup = supersetGroup(prevIdx);
+  const nextGroup = supersetGroup(i);
+  const isSupersetHandoff = !!(prevGroup && nextGroup && prevIdx !== i && prevGroup[0] === nextGroup[0]);
+  currentExIndex = i;
+  currentSet = set;
+  currentSetTag = '';
+  const nx = exAt(i);
+  currentReps = getPrefillReps(nx);
+  if (rest > 0) startRest(rest); else updateWorkoutUI();
+  if (isSupersetHandoff && nx) speakCue('Switch to ' + nx.name);
+  else if (prevIdx !== i && set === 1 && nx) speakExerciseStart(nx);
+};
+
+// --- 3. Set-type tags (W warm-up, P lengthened partials) ---
+function cycleSetTag() {
+  currentSetTag = currentSetTag === '' ? 'W' : (currentSetTag === 'W' ? 'P' : '');
+  try { if (navigator.vibrate) navigator.vibrate(12); } catch (e) {}
+  renderSetTagBadge();
+  saveState();
+}
+function renderSetTagBadge() {
+  const info = $('setInfo');
+  if (!info) return;
+  const ex = (currentPlan && getCurrentDay()) ? exAt(currentExIndex) : null;
+  if (!ex) return;
+  const cls = currentSetTag === 'W' ? ' tag-w' : (currentSetTag === 'P' ? ' tag-p' : '');
+  const tagTxt = currentSetTag ? ' · ' + currentSetTag : '';
+  const tip = currentSetTag === 'W' ? 'Warm-up (excluded from hard sets & PRs)' : (currentSetTag === 'P' ? 'Lengthened partials' : 'Tap to tag: W (warm-up) or P (partials)');
+  info.innerHTML = '<button type="button" id="setTagBtn" class="set-tag-btn' + cls + '" title="' + esc(tip) + '">Set ' + esc(currentSet) + esc(tagTxt) + '</button> <span>of ' + esc(ex.sets) + '</span>';
+  const btn = $('setTagBtn');
+  if (btn) btn.onclick = cycleSetTag;
+}
+
+// --- 4. Stall/Plateau detection + live inline PR & Stall pills ---
+function isExerciseStalled(exName) {
+  if (!exName) return false;
+  const sessions = [];
+  for (const h of readHistory()) {
+    if (!h || h.deload) continue;
+    const sets = (Array.isArray(h.sets) ? h.sets : []).filter(s => s && s.ex === exName && s.tag !== 'W' && (+s.reps || 0) > 0);
+    if (!sets.length) continue;
+    const maxW = Math.max.apply(null, sets.map(s => +s.weight || 0));
+    const topReps = Math.max.apply(null, sets.filter(s => (+s.weight || 0) === maxW).map(s => +s.reps || 0));
+    sessions.push({ maxW, topReps });
+    if (sessions.length >= 3) break;
+  }
+  if (sessions.length < 3) return false;
+  const flatOrDown = (newer, older) => newer.maxW < older.maxW || (newer.maxW === older.maxW && newer.topReps <= older.topReps);
+  return flatOrDown(sessions[0], sessions[1]) && flatOrDown(sessions[1], sessions[2]);
+}
+
+// --- 5. One-tap plate calculator (plate-loaded lifts only, hidden until tapped) ---
+function plateCalcConfig(exName) {
+  const n = String(exName || '').toLowerCase();
+  if (!n) return null;
+  if (/dumbbell|\bdb\b|band|cable|suspension|ring\b|bodyweight|aqua bag/.test(n)) return null;
+  if (/leg press|hack squat|sled/.test(n)) return { kind: 'sled', barWeight: 0, label: 'plates only (+ sled)' };
+  if (/barbell|\bbb\b|trap bar|smith|(?<!dumbbell )bench press|(?<!(band|dumbbell) )deadlift/.test(n)) {
+    return { kind: 'barbell', barWeight: 45, label: '45 lb bar' };
+  }
+  return null;
+}
+function calcPlatesPerSide(totalWeight, barWeight) {
+  const w = Math.max(0, +totalWeight || 0);
+  const bw = Math.max(0, +barWeight || 0);
+  const load = Math.max(0, w - bw);
+  let perSide = Math.round((load / 2) * 100) / 100;
+  const plates = [45, 35, 25, 10, 5, 2.5];
+  const out = [];
+  for (const p of plates) {
+    const cnt = Math.floor((perSide + 1e-6) / p);
+    if (cnt > 0) {
+      out.push({ plate: p, count: cnt });
+      perSide = Math.round((perSide - cnt * p) * 100) / 100;
+    }
+  }
+  return { totalWeight: w, barWeight: bw, perSideTotal: Math.round((load / 2) * 100) / 100, plates: out, remainder: perSide };
+}
+function closePlatePopover() {
+  const pop = $('platePopover');
+  if (pop) pop.classList.remove('open');
+}
+function renderPlatePopover(openIfClosed) {
+  const pop = $('platePopover');
+  if (!pop) return;
+  const ex = (currentPlan && getCurrentDay()) ? exAt(currentExIndex) : null;
+  const cfg = ex ? plateCalcConfig(ex.name) : null;
+  if (!cfg) { pop.classList.remove('open'); return; }
+  if (openIfClosed) pop.classList.add('open');
+  if (!pop.classList.contains('open')) return;
+  const barW = plateCalcOverrideBar != null ? plateCalcOverrideBar : cfg.barWeight;
+  const w = parseFloat($('weightInput') && $('weightInput').value) || 0;
+  const res = calcPlatesPerSide(w, barW);
+  const modeNote = barW === 0 ? 'plates only (+ sled)' : barW + ' lb bar';
+  const chips = res.plates.length
+    ? res.plates.map(x => '<span class="plate-chip">' + x.count + ' × ' + x.plate + ' lb</span>').join('')
+    : '<span class="prog-sub">' + (w <= barW && w > 0 ? 'Empty bar / sled only' : 'Enter weight to see plates per side') + '</span>';
+  const rem = res.remainder > 0 ? '<div class="prog-sub" style="margin-top:4px">+' + res.remainder + ' lb/side remaining</div>' : '';
+  pop.innerHTML =
+    '<div class="plate-pop-hd"><span>Plates per side (' + esc(res.perSideTotal) + ' lb/side)</span><button type="button" class="plate-pop-close" id="platePopClose" aria-label="Close">✕</button></div>' +
+    '<div class="prog-sub">' + esc(w) + ' lb total • ' + esc(modeNote) + '</div>' +
+    '<div class="plate-chips">' + chips + '</div>' + rem +
+    '<div class="plate-mode-row">' +
+      '<button type="button" id="plateModeSled" class="' + (barW === 0 ? 'on' : '') + '">Plates only (+ sled)</button>' +
+      '<button type="button" id="plateModeBar" class="' + (barW === 45 ? 'on' : '') + '">45 lb bar</button>' +
+    '</div>';
+  const cl = $('platePopClose'); if (cl) cl.onclick = e => { e.stopPropagation(); closePlatePopover(); };
+  const ms = $('plateModeSled'); if (ms) ms.onclick = e => { e.stopPropagation(); plateCalcOverrideBar = 0; renderPlatePopover(true); };
+  const mb = $('plateModeBar'); if (mb) mb.onclick = e => { e.stopPropagation(); plateCalcOverrideBar = 45; renderPlatePopover(true); };
+}
+(() => {
+  const wi = $('weightInput');
+  if (wi) {
+    wi.addEventListener('input', () => renderPlatePopover(false));
+    wi.addEventListener('click', e => {
+      const ex = (currentPlan && getCurrentDay()) ? exAt(currentExIndex) : null;
+      if (ex && plateCalcConfig(ex.name)) { e.stopPropagation(); renderPlatePopover(true); }
+    });
+  }
+  const wm = $('wMinus'), wp = $('wPlus');
+  if (wm) wm.addEventListener('click', () => setTimeout(() => renderPlatePopover(false), 0));
+  if (wp) wp.addEventListener('click', () => setTimeout(() => renderPlatePopover(false), 0));
+  document.addEventListener('click', e => {
+    const pop = $('platePopover');
+    if (!pop || !pop.classList.contains('open')) return;
+    if (e.target && e.target.closest && (e.target.closest('#platePopover') || e.target.closest('#plateTrigger') || e.target.closest('#weightInput'))) return;
+    closePlatePopover();
+  });
+})();
+
+// --- 6. Accurate muscle mapping for all Block 3 & Sailing exercises + Progress tab weekly volume bars ---
+const _v6PrevMuscleOf = muscleOf;
+muscleOf = function (name) {
+  const n = String(name || '').toLowerCase();
+  if (!n) return null;
+  if (/walk, swim|paddle|stretch/.test(n)) return null;
+  if (/calf|calves/.test(n)) return 'calves';
+  if (/tricep|pushdown|skull|bicep|preacher|bayesian|curl/.test(n) && !/leg curl|hamstring/.test(n)) return 'arms';
+  if (/reverse fly|pull-?apart|rear delt|reverse pec|face pull|lateral raise|shoulder press|overhead press/.test(n)) return 'shoulders';
+  if (/hip thrust|glute|pull-?through|back extension/.test(n)) return 'glutes';
+  if (/pectoral|chest|bench|incline.*press|push-?up|fly|pec deck|dips?/.test(n)) return 'chest';
+  if (/dead hang|pull-?up|pulldown|row|lat/.test(n)) return 'back';
+  return _v6PrevMuscleOf(name);
+};
+const V6_MUSCLE_ORDER = ['chest', 'back', 'shoulders', 'quads', 'hams', 'glutes', 'arms', 'calves', 'abs'];
+const V6_MUSCLE_LABEL = { chest: 'Chest', back: 'Back', shoulders: 'Shoulders', quads: 'Quads', hams: 'Hamstrings', glutes: 'Glutes', arms: 'Arms', calves: 'Calves', abs: 'Core' };
+const V6_MEV_MAV = { chest: [10, 20], back: [10, 20], shoulders: [10, 20], quads: [10, 20], hams: [8, 16], glutes: [8, 16], arms: [8, 18], calves: [6, 14], abs: [6, 16] };
+
+function weeklyMuscleVolumeHtml() {
+  const wk = weekKey(todayLocal());
+  const lw = addDays(wk, -7);
+  const vNow = weekVolume(wk);
+  const vLast = weekVolume(lw);
+  const maxV = Math.max(20, ...V6_MUSCLE_ORDER.map(m => Math.max(vNow[m] || 0, vLast[m] || 0, V6_MEV_MAV[m][1])));
+  const rows = V6_MUSCLE_ORDER.map(m => {
+    const b = V6_MEV_MAV[m];
+    const cur = vNow[m] || 0;
+    const prev = vLast[m] || 0;
+    const zCls = cur >= b[0] && cur <= b[1] ? ' in-zone' : (cur > b[1] ? ' high-zone' : ' low-zone');
+    return '<div class="vol-row">' +
+      '<span class="vol-name">' + esc(V6_MUSCLE_LABEL[m]) + '</span>' +
+      '<div class="vol-bar">' +
+        '<div class="vol-band" style="left:' + (b[0] / maxV * 100) + '%;width:' + ((b[1] - b[0]) / maxV * 100) + '%"></div>' +
+        '<div class="vol-fill' + zCls + '" style="width:' + (cur / maxV * 100) + '%"></div>' +
+        (prev > 0 ? '<div class="vol-last" style="left:' + (prev / maxV * 100) + '%"></div>' : '') +
+      '</div>' +
+      '<span class="vol-num">' + cur + '</span>' +
+    '</div>';
+  }).join('');
+  return '<div class="prog-card" id="progWeeklyVolCard"><h4>Weekly hard sets per muscle <span class="prog-sub">this week (excludes W warm-ups)</span></h4>' +
+    rows +
+    '<div class="v6-vol-meta"><span>Shaded zone = MEV–MAV target (10–20 for major groups)</span><span>Tick = last wk</span></div></div>';
+}
+
+// Wrap updateWorkoutUI to render tappable W/P set badge, inline PR/Stall pills, clean target text, and plate-calc indicator
+let _v6LastExForPlate = '';
+const _v6UpdateWorkoutUI = updateWorkoutUI;
+updateWorkoutUI = function () {
+  _v6UpdateWorkoutUI.apply(this, arguments);
+  const day = getCurrentDay();
+  if (!day) return;
+  const ex = exAt(currentExIndex);
+  if (!ex) return;
+  renderSetTagBadge();
+  $('targetReps').textContent = 'Target: ' + ex.reps;
+  // Inline PR & Stall pills on exercise header
+  const nameEl = $('currentExName');
+  if (nameEl) {
+    const hasSessionPR = setWeights.some(s => s && s.ex === ex.name && s.pr && s.tag !== 'W');
+    if (hasSessionPR && !nameEl.querySelector('.pill-pr')) {
+      const p = document.createElement('span');
+      p.className = 'pill-pr';
+      p.textContent = 'PR';
+      nameEl.appendChild(p);
+    }
+    if (!hasSessionPR && isExerciseStalled(ex.name) && !nameEl.querySelector('.pill-stall')) {
+      const st = document.createElement('span');
+      st.className = 'pill-stall';
+      st.textContent = 'Stall';
+      st.title = 'No increase in top-set weight or reps over the last 3 sessions';
+      nameEl.appendChild(st);
+    }
+  }
+  // Plate calculator indicator only on plate-loaded lifts
+  const wLab = $('weightLabel');
+  const cfg = plateCalcConfig(ex.name);
+  if (_v6LastExForPlate !== ex.name) {
+    _v6LastExForPlate = ex.name;
+    plateCalcOverrideBar = null;
+    closePlatePopover();
+  }
+  if (wLab) {
+    if (cfg) {
+      wLab.innerHTML = 'Weight (lbs) <button type="button" id="plateTrigger" class="plate-hint" title="Show plates per side">⚖ plates</button>';
+      const tr = $('plateTrigger');
+      if (tr) tr.onclick = e => { e.stopPropagation(); const pop = $('platePopover'); if (pop && pop.classList.contains('open')) closePlatePopover(); else renderPlatePopover(true); };
+    } else {
+      wLab.textContent = 'Weight (lbs, optional)';
+      closePlatePopover();
+    }
+  }
+};
+
+// Wrap selectDay to also show subtle Stall pill on stalled exercise cards
+const _v6SelectDay = selectDay;
+selectDay = function (key) {
+  _v6SelectDay.apply(this, arguments);
+  try {
+    const day = currentPlan && currentPlan.days && currentPlan.days.find(d => d.key === key);
+    if (!day) return;
+    document.querySelectorAll('#exerciseList .ex-card[data-index]').forEach(card => {
+      const ex = day.exercises[+card.dataset.index];
+      if (ex && isExerciseStalled(ex.name)) {
+        const nm = card.querySelector('.ex-name');
+        if (nm && !nm.querySelector('.pill-stall')) {
+          const st = document.createElement('span');
+          st.className = 'pill-stall';
+          st.textContent = 'Stall';
+          nm.appendChild(st);
+        }
+      }
+    });
+  } catch (e) {}
+};
+
+// Wrap showProgress to inject Weekly hard-sets-per-muscle card on Progress tab ONLY
+const _v6ShowProgress = showProgress;
+showProgress = function (sel) {
+  _v6ShowProgress.apply(this, arguments);
+  const v = $('progressView');
+  if (!v || $('progWeeklyVolCard')) return;
+  const closeBtn = $('closeProgress');
+  if (closeBtn) closeBtn.insertAdjacentHTML('beforebegin', weeklyMuscleVolumeHtml());
+};
 
 wgBoot();
 </script>
