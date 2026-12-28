@@ -205,14 +205,12 @@ jobs:
           VER: ${{ steps.meta.outputs.version_name }}
           APK_NAME: ${{ steps.meta.outputs.apk_name }}
         run: |
-          NOTES=$(cat <<EOF
-Signed Android APK for **Work Gym v${VER}** (Capacitor offline wrapper).
-
-- Bundles \`index.html\`, \`profiles.json\`, and all \`plans/*.json\` (Block 3, Sailing Block v1, Block 4) for 100% offline use.
-- Signed with a persistent release key so future updates install in-place without losing local workout history.
-- Web PWA remains live at https://adalderson.github.io/workgym/.
-EOF
-          )
+          NOTES=$(printf '%s\n' \
+            "Signed Android APK for **Work Gym v${VER}** (Capacitor offline wrapper)." \
+            "" \
+            '- Bundles `index.html`, `profiles.json`, and all `plans/*.json` (Block 3, Sailing Block v1, Block 4) for 100% offline use.' \
+            '- Signed with a persistent release key so future updates install in-place without losing local workout history.' \
+            '- Web PWA remains live at https://adalderson.github.io/workgym/.')
 
           if gh release view "${TAG}" >/dev/null 2>&1; then
             gh release upload "${TAG}" "${APK_NAME}" --clobber
