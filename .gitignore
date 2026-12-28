@@ -1,0 +1,9 @@
+# Android signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+*.p12
+
+# Capacitor build artifacts (generated in CI)
+android-app/node_modules/
+android-app/www/
+android-app/android/

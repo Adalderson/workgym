@@ -1,0 +1,17 @@
+{
+  "name": "workgym-android",
+  "version": "6.0.0",
+  "private": true,
+  "description": "Capacitor Android wrapper for Work Gym",
+  "scripts": {
+    "prepare-www": "node prepare-www.js",
+    "configure-android": "node configure-android.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.11",
+    "@capacitor/core": "7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.11"
+  }
+}
