@@ -85,13 +85,11 @@ jobs:
       - name: Generate Work Gym launcher icons
         shell: bash
         run: |
-          python3 - << 'PY'
-          import os, subprocess, sys
-          try:
-              from PIL import Image
-          except ImportError:
-              subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "pillow"])
-              from PIL import Image
+          python3 -m venv /tmp/pil-venv
+          /tmp/pil-venv/bin/pip install -q pillow
+          /tmp/pil-venv/bin/python - << 'PY'
+          import os
+          from PIL import Image
 
           src = Image.open("icon-512.png").convert("RGBA")
           res_dir = "android-app/android/app/src/main/res"
