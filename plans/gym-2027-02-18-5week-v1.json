@@ -1,0 +1,2757 @@
+{
+  "generated": "2026-12-28 02:56",
+  "profile": "Adam",
+  "mode": "gym",
+  "name": "5-Week Block 4 (v1): Post-Sailing Hypertrophy / Recomp, Feb 18 \u2013 Mar 24",
+  "block": {
+    "start": "2027-02-18",
+    "end": "2027-03-24",
+    "weeks": 5,
+    "supersetRest": 15,
+    "lightestDay": "5",
+    "note": "Block 4 starts Thu Feb 18, 2027 after sailing and ends Wed Mar 24, 2027. Earlier plans stay saved. 5 sessions a week (Thu, Fri, Sat, Mon, Tue), about 35-42 min for Days 1-4, with a shorter Day 5 and a shorter deload week; rest days Sun + Wed. Run sessions in order; calendar dates are a guide. Week 1 (Feb 18-24): re-acclimation, about 5-10% lighter than your last pre-sailing gym loads, 2-3 RIR. Weeks 2-4 (Feb 25-Mar 17): double progression, final-set RIR 2 \u2192 1-2 \u2192 1. Week 5 (Mar 18-24): deload, 40-50% fewer sets, lighter loads, 3-4 RIR. Loads are guides based on the latest logs available Dec 28, 2026; before Feb 18, compare them with your final pre-sailing gym session and use that session's load as the reference (Week 1 = 5-10% less). Use warm-ups to judge the day: carried-over weights are a starting point, not a mandate. Double progression: build every working set to the top of the rep range with clean form at the target RIR, then add the smallest available weight and return to the bottom of the range. A Stall flag means check recovery, rest, range of motion and RIR first; it does not mean force more weight. Cleaner form or the same reps at a higher RIR also counts as progress. Red supersets: do the first exercise, switch within 15 s, do the second, then rest for the longer timer of the pair. Rest 2-2.5 min on main compounds, 90-120 s on priority isolations (Reverse Pec Deck, Cable Lateral Raise), 75-90 s on other arm work. For cable and machine stacks, use the nearest available pin. If the smallest dumbbell step is more than 10%, use the nearest lighter dumbbell. Tags: tap the set label to mark W (warm-up) or P (lengthened partials). Log dumbbells per hand, except Goblet Squat (DB), Hip Thrust (shoulders on bench + DB) and Russian Twist (DB), which use one dumbbell; log that single dumbbell's weight. Leg Press and Leg Press Calf Raise: log plates only (+ sled); do not add the sled weight. Gravitron: log the actual assist (lower = harder). Cable Triceps Pushdown: adjustable-trolley station, 77 lb baseline. Machine Row permanently replaces the old dumbbell chest-supported row. No lunges, Bulgarian split squats, step-ups, heavy EZ-bar curls, or cheated Kroc/hammer curls. Straps on RDLs, rows and pulldowns; neutral grips if the right forearm or wrist is irritated. Do the 5-question weekly check every Thursday before Day 1: 2+ yes = deload now or swap to the lightest session.",
+    "swapNote": "Wrecked after a brutal night (under 5 h sleep, energy 1-2/5)? Do this week's Day 5 (lightest session) instead, at 2-3 RIR, and pick the normal order back up next session. If only the right wrist/forearm is cranky, keep the session but swap grip-heavy moves to strapped or machine versions and run those at 12-20 reps (targeted deload). Never cram two missed sessions together. Choose listed swaps only; keep all swaps free of lunges, split squats, step-ups and heavy or cheated curls."
+  },
+  "warmUp": "Quick warm-up card, then 1-2 ramp-up sets (about 50% and 75%) on the lead compound. Tag those ramp-up sets W; they are extra and do not count toward working sets. On days that open with isolation work, do one light W feeler set first.",
+  "finisher": "Optional 5-10 min easy StairMaster or an incline walk after lifting. Skip on low-sleep days and during the Week 5 deload.",
+  "exerciseNotes": {
+    "Trap Bar Romanian Deadlift": {
+      "cue": "Stand in the bar, soft knees, push the hips straight back with a flat back and the bar brushing the legs. Squeeze the glutes to stand tall.",
+      "stretch": "Lower 3 s until the hamstrings are fully stretched (about mid-shin); depth is set by a flat back, not by touching the floor. No bounce.",
+      "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range. Add 10 lb. Never grind to 0 RIR."
+    },
+    "Assisted Pull-up (Gravitron)": {
+      "cue": "Dead hang, shoulders down, drive the elbows to the ribs, chin over the bar. Log the real assist number (lower = harder).",
+      "stretch": "2 s lowering into a full dead hang with the lats stretched. In Weeks 1-4, add 3-5 controlled lengthened partials after the full reps of the last set and tag that set P. In Week 1 these partials are optional. Skip partials in Week 5.",
+      "wrist": "Neutral grip handles if the right wrist complains; straps are fine.",
+      "progress": "Log the actual assist; lower assist is harder. When every working set hits 10 full reps at the target RIR, reduce the assist by 5-10 lb next session. Count only full reps toward progression."
+    },
+    "Goblet Squat (DB)": {
+      "cue": "One DB at the chest (weight = the one dumbbell), elbows in, sit down between the heels, chest up, whole foot down. Weight = one dumbbell total; log that single dumbbell.",
+      "stretch": "3 s down to full depth, brief pause in the hole, then drive up.",
+      "wrist": "Hold the DB by the head, palms cupped under the top plate \u2014 no wrist bend.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range. Add 5 lb to the single dumbbell. At the 80 lb rack maximum, add a 2 s pause instead of more weight."
+    },
+    "Seated Cable Row": {
+      "cue": "Sit tall, pull to the lower ribs, squeeze the shoulder blades, no rocking or shrugging.",
+      "stretch": "Let the shoulder blades reach fully forward on every rep without rounding the low back.",
+      "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral V-handle.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Reverse Pec Deck": {
+      "cue": "Chest on the pad, slight elbow bend locked, sweep back with the rear delts. No shrug.",
+      "stretch": "Let the arms come all the way forward until the rear delts stretch, 2 s return.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "why": "Priority delt work with 90-120 s rest after each superset round. If it stalls, rest up to 120 s before adding sets."
+    },
+    "45-Degree Back Extension (glute focus)": {
+      "cue": "Pad below the hip crease, slight upper-back round, feet turned out. Rise by squeezing the glutes to a straight line; don't arch past neutral.",
+      "stretch": "Lower slowly to a full hip bend.",
+      "progress": "Start with bodyweight and log 0; do not carry over the weight from the paired exercise. Once every set reaches the top of the range at the target RIR, hold a light plate or one dumbbell at the chest and rebuild."
+    },
+    "Cable Lateral Raise": {
+      "cue": "Low pulley, cable behind the body, slight lean away. Lead with the elbow to shoulder height, 2 s down.",
+      "stretch": "Start each rep with the hand crossed in front of the hips so the side delt is loaded long.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "wrist": "Cuff/strap around the wrist instead of gripping the handle if the forearm is tired.",
+      "why": "Priority delt work with 90-120 s rest after each superset round. If it stalls, rest up to 120 s before adding sets."
+    },
+    "Cable Crunch or Hanging Knee Raise": {
+      "cue": "Kneel, rope by the ears, curl the ribs toward the hips \u2014 round the spine, don't hinge at the hips.",
+      "stretch": "Let the abs stretch tall at the top of each rep.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Dumbbell Bench Press": {
+      "cue": "Shoulder blades pinned, feet planted, lower to the mid-chest, press up and slightly in. Weight is per hand.",
+      "stretch": "3 s lowering to a deep chest stretch, DBs just outside the chest.",
+      "wrist": "Wrists stacked over elbows, neutral or slightly turned grip if the right wrist talks.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Cable Pull-Through": {
+      "cue": "Face away from a low cable, hinge at the hips and stand by squeezing the glutes. Keep the arms long.",
+      "stretch": "Hinge back until the hamstrings stretch.",
+      "wrist": "Use a wrist cuff or straps if gripping bothers the right forearm.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "French Pectoral Fly": {
+      "cue": "Seat so handles are at mid-chest. Elbows softly bent and fixed, hug the handles together, no shoulder roll.",
+      "stretch": "Open wide to a full chest stretch, 2-3 s on the way back, pause 1 s at the stretch.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Cable Triceps Pushdown": {
+      "cue": "Use the adjustable-trolley station (77 lb baseline). Rope at the high position, elbows pinned at the sides, split the rope at the bottom. Do not compare loads with the fixed high-pulley station.",
+      "stretch": "Let the hands rise to just past 90\u00b0 without the elbows drifting forward.",
+      "wrist": "Rope keeps the wrist neutral \u2014 use it over a straight bar.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Leg Press Calf Raise": {
+      "cue": "Log plates only (+ sled); do not add the sled weight. Balls of the feet on the bottom edge of the platform, knees straight (not locked), safeties set. Press onto the big toe.",
+      "stretch": "Sink the heels all the way down and pause 2 s in the stretch every rep. In Weeks 2-4, add 3-5 controlled lengthened partials after the full reps of the last set and tag that set P. Skip partials in Weeks 1 and 5.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range. Increase by 10 lb of plates total."
+    },
+    "Leg Curl Machine": {
+      "cue": "Knee lined up with the pivot, pad above the heels, hips pressed down. Curl, squeeze 1 s.",
+      "stretch": "Lower slowly to fully straight legs, lean the torso forward slightly for more hamstring stretch. In Weeks 2-4, add 3-5 controlled lengthened partials after the full reps of the last set and tag that set P. Skip partials in Weeks 1 and 5.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Hip Thrust (shoulders on bench + DB)": {
+      "cue": "Upper back on the bench, one DB on a pad in the hip crease (weight = the one dumbbell), feet flat, shins vertical at the top. Weight = one dumbbell total; log that single dumbbell.",
+      "stretch": "Lower for 3 s, rise for 2 s; squeeze 1 s at lockout, ribs down.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range. Add 5 lb to the single dumbbell. At the 80 lb rack maximum, add a 2 s pause instead of more weight."
+    },
+    "Leg Extension Machine": {
+      "cue": "Pad on the lower shin, knee lined up with the machine pivot, grip the handles. Kick to straight, squeeze 1 s.",
+      "stretch": "Lower slowly to a deep knee bend.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "why": "Helms 3e: quads need an isolation (rectus femoris isn't trained well by squats/leg press). Lets the quads get volume without more spinal or grip load. Same Paramount curl/extension machine \u2014 do the curls, flip the pad, do the extensions."
+    },
+    "Leg Press": {
+      "cue": "Log plates only (+ sled); do not add the sled weight. Feet mid-platform shoulder width, lower until the knees are deep without the low back peeling off the pad, drive through mid-foot.",
+      "stretch": "3 s lowering to full depth.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range. Increase by 10 lb of plates total."
+    },
+    "Single-Leg Romanian Deadlift (DB)": {
+      "cue": "DB in each hand (logged per hand), soft standing knee, hips square, hinge until the hamstring stretches, stand with the glute. Weight is per hand.",
+      "stretch": "Slow 3 s lowering; reach the back heel to the wall.",
+      "wrist": "Straps on. Light fingertip touch on the rack for balance is fine.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Bayesian Cable Curl": {
+      "cue": "Low pulley single handle, face away, step forward so the arm trails behind you. Curl without the elbow drifting forward.",
+      "stretch": "Lower all the way until the biceps is stretched with the arm behind the body. In Weeks 2-4, add 3-5 controlled lengthened partials after the full reps of the last set and tag that set P. Skip partials in Weeks 1 and 5.",
+      "wrist": "Strict reps only, no swinging. Keep the wrist neutral; use a neutral grip on the Bayesian curl if the right forearm or wrist is irritated. Stop the set if the wrist pinches.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "why": "Schoenfeld 2e + Helms 3e: biceps grow more when loaded at long lengths. Cable keeps tension where preacher curls go slack, and it's lagging-muscle priority work done first."
+    },
+    "Overhead Cable Triceps Extension": {
+      "cue": "Rope at mid/low pulley, face away, staggered stance, elbows by the ears and pointed forward. Extend to straight arms.",
+      "stretch": "Let the hands sink behind the head for a deep long-head stretch.",
+      "wrist": "Rope keeps the wrist neutral.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "why": "Overhead work trains the long head in the stretched position and beat pushdowns for triceps growth in a 2023 trial (Schoenfeld/Helms). Closes the triceps gap."
+    },
+    "Lat Pulldown": {
+      "cue": "Thighs under the pads, slight lean back, elbows drive down to the ribs, bar to the upper chest.",
+      "stretch": "Let the bar rise until the lats fully stretch and the shoulders reach up.",
+      "wrist": "Straps on every work set so the grip and right wrist never limit the lift; KT tape as needed. Neutral or shoulder-width grip.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range.",
+      "why": "Helms 3e wants two vertical pulls a week; this gives a loadable, stretch-focused second one beside the Gravitron without more grip-demanding hangs."
+    },
+    "Seated Dumbbell Shoulder Press": {
+      "cue": "Bench at 80-85\u00b0, brace, press to biceps-by-ears, no big low-back arch. Weight is per hand.",
+      "stretch": "Lower until the DBs reach ear-to-chin level under control.",
+      "wrist": "Neutral (palms in) grip is fine and kinder to the wrist.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Machine Row": {
+      "cue": "Chest on the pad, neutral handles, straps on. Drive the elbows back without shrugging. Machine Row permanently replaces the old dumbbell chest-supported row.",
+      "stretch": "Let the handles come forward to a full shoulder-blade stretch every rep, then pull.",
+      "wrist": "Straps on every work set so the grip and right wrist never limit the lift; neutral handles if the wrist talks.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Decline Crunch": {
+      "cue": "Hook your feet, tuck the chin slightly, and curl the ribs down toward the pelvis \u2014 round your spine, don't swing up with your hip flexors.",
+      "stretch": "Lower slowly until your upper back arches slightly over the bench for a full loaded ab stretch before curling back up.",
+      "progress": "Start with bodyweight and log 0; do not carry over the weight from the paired exercise. Once every set reaches the top of the range at the target RIR, hold a light plate or one dumbbell at the chest and rebuild."
+    },
+    "Incline Dumbbell Press": {
+      "cue": "Bench at 30\u00b0, shoulder blades pinned, lower to the upper chest, press up. Weight is per hand.",
+      "stretch": "3 s lowering to a full upper-chest stretch.",
+      "wrist": "Neutral or slightly turned grip if the right wrist talks; back to 30s only if the forearm stays quiet.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Preacher Curl Machine": {
+      "cue": "Armpits snug on the pad, curl without lifting the elbows, squeeze at the top.",
+      "stretch": "Lower to almost straight under control \u2014 the bottom is the money zone.",
+      "wrist": "Strict reps only, no swinging. Keep the wrist neutral; use a neutral grip on the Bayesian curl if the right forearm or wrist is irritated. Stop the set if the wrist pinches.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Hanging Knee Raise": {
+      "cue": "Hang with shoulders set and curl the knees up by tilting the pelvis. No swinging.",
+      "wrist": "Use straps if hanging loads the right forearm.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Russian Twist (DB)": {
+      "cue": "Hold one dumbbell at the chest, lean back slightly and rotate the ribs side to side with control. Weight = one dumbbell total; log that single dumbbell.",
+      "wrist": "Keep both wrists straight.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Cable Chest Fly": {
+      "cue": "Stand between the cables, elbows softly bent, bring the hands together in front of the chest.",
+      "stretch": "Open under control to a comfortable chest stretch.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Standing Calf Raise (DB)": {
+      "cue": "Hold dumbbells at your sides, rise onto the balls of the feet and lower under control. Weight is per hand.",
+      "stretch": "Pause 2 s with the heels lowered.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    },
+    "Seated Leg Curl": {
+      "cue": "Lean slightly forward with hips secured, line the knees up with the pivot and curl under control.",
+      "stretch": "Lower slowly until the legs are nearly straight. In Weeks 2-4, add 3-5 controlled lengthened partials near straight legs after the full reps of the last set and tag that set P. Skip partials in Weeks 1 and 5.",
+      "progress": "Double progression: keep the load until every working set hits the top of the rep range at this week's target RIR, then add the smallest available jump and rebuild from the bottom of the range."
+    }
+  },
+  "days": [
+    {
+      "key": "W1-1",
+      "week": 1,
+      "name": "Week 1 \u2013 Day 1: Back + Hinge/Squat + Glutes (Thu 2/18)",
+      "type": "Back/Hinge",
+      "focus": "Hinge + vertical pull \u2022 Re-acclimation: 2-3 RIR",
+      "note": "Post-sailing re-acclimation. Use loads about 5-10% below your last pre-sailing gym weights and stop at 2-3 RIR. Skip myoreps and most lengthened partials this week while joints and tendons re-adapt; Gravitron partials are optional and controlled.",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 160,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Start 160 lb; target 5-10% below the pre-sailing reference (175x10 @2 (12/24)), using the nearest available weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 120,
+          "goal": "Start at 120 lb assist, more assistance than your last pre-sailing session (110 assist x10/10/8 (12/24)). Log the actual assist (lower = harder). Reduce assistance only after every set hits 10 full reps at the target RIR. Last set: optional 3-5 controlled lengthened partials in the bottom third after full reps; if done, tag that set P. Stop at 2-3 RIR.",
+          "superset": "A",
+          "alternatives": [
+            "Lat Pulldown"
+          ],
+          "progress": "Reduce assistance by 5-10 lb only when every working set hits 10 full reps at the target RIR, before any lengthened partials. Lower assist is harder."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 60,
+          "goal": "Start 60 lb; target 5-10% below the pre-sailing reference (one 65 lb DB x12/10/10 @2 (12/24)), using the nearest available weight. One DB total: log the single dumbbell's weight. If swapping to Leg Press, log plates only (+ sled).",
+          "superset": "B",
+          "alternatives": [
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "8-12 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 121,
+          "goal": "Start 121 lb; target 5-10% below the pre-sailing reference (132x12 @2, 132x10 @2, 132x8 @1 (12/24)), using the nearest available weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 3,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 72,
+          "goal": "Start 72 lb; target 5-10% below the pre-sailing reference (79.8x12/12 @2 (12/24); previously flat/down), using the nearest available weight. Rest 120 s after the pair.",
+          "superset": "C"
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 3,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Stay at 2-3 RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W1-2",
+      "week": 1,
+      "name": "Week 1 \u2013 Day 2: Side Delts First + Chest + Triceps (Fri 2/19)",
+      "type": "Delts/Chest",
+      "focus": "Side delts lead \u2022 Re-acclimation: 2-3 RIR",
+      "note": "Post-sailing re-acclimation. Use loads about 5-10% below your last pre-sailing gym weights and stop at 2-3 RIR. Skip myoreps and most lengthened partials this week while joints and tendons re-adapt; Gravitron partials are optional and controlled.",
+      "exercises": [
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 20,
+          "goal": "Start 20 lb; target 5-10% below the pre-sailing reference (22x12-15 @1-2 (12/25)), using the nearest available weight. Rest 120 s after the pair.",
+          "superset": "A"
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 150,
+          "goal": "Start 150 lb; target 5-10% below the pre-sailing reference (165x10 @2, 165x15 (12/25)), using the nearest available weight. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "A",
+          "alternatives": [
+            "Decline Crunch",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 40,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Start 40 lb; target 5-10% below the pre-sailing reference (45x10 per hand x3 (12/25)), using the nearest available weight. Dumbbell weight per hand.",
+          "superset": "B",
+          "alternatives": [
+            "Incline Dumbbell Press"
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "sets": 3,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 110,
+          "goal": "Start 110 lb; target 5-10% below the pre-sailing reference (121x12 @2 (12/19)), using the nearest available weight.",
+          "superset": "B",
+          "alternatives": [
+            "45-Degree Back Extension (glute focus)"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 85,
+          "goal": "Start 85 lb; target 5-10% below the pre-sailing reference (92.3x15/15/12 (12/25)), using the nearest available weight.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Start 70 lb; target 5-10% below the pre-sailing reference (77x15 @2 on the adjustable trolley (12/22)), using the nearest available weight. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W1-3",
+      "week": 1,
+      "name": "Week 1 \u2013 Day 3: Calves First + Glutes + Quads + Hams (Sat 2/20)",
+      "type": "Legs",
+      "focus": "Calves lead \u2022 Re-acclimation: 2-3 RIR",
+      "note": "Post-sailing re-acclimation. Use loads about 5-10% below your last pre-sailing gym weights and stop at 2-3 RIR. Skip myoreps and most lengthened partials this week while joints and tendons re-adapt; Gravitron partials are optional and controlled.",
+      "exercises": [
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 250,
+          "goal": "Start 250 lb; target 5-10% below the pre-sailing reference (270 plates + sled x15 @2, then 20 and 19 @0 (12/26)), using the nearest available weight. Log plates only (+ sled); do not add the sled weight. Full reps only this week; no P partials. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 75,
+          "goal": "Start 75 lb; target 5-10% below the pre-sailing reference (80x12 @2, 80x10 @2, 80x10 @1 (12/26)), using the nearest available weight. Full reps only this week; no P partials. Use the seated leg curl if available for a deeper stretch. Keep the Leg Curl Machine name to preserve history; the Seated Leg Curl swap starts a separate history.",
+          "superset": "A",
+          "alternatives": [
+            "Seated Leg Curl"
+          ]
+        },
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "8-12 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 65,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Start 65 lb; target 5-10% below the pre-sailing reference (one 70 lb DB x15/12/12 @2 (12/26)), using the nearest available weight. One DB total: log the single dumbbell's weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Leg Extension Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 65,
+          "goal": "Start 65 lb; target 5-10% below the pre-sailing reference (70x15 @2, 70x12 (12/26)), using the nearest available weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "B",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "8-12 \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 250,
+          "goal": "Start 250 lb; target 5-10% below the pre-sailing reference (270 plates + sled x8-9 (12/26)), using the nearest available weight. Log plates only (+ sled); do not add the sled weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "C",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 2,
+          "reps": "8-12/leg \u2022 2-3 RIR",
+          "rest": 150,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 40,
+          "goal": "Start 40 lb; target 5-10% below the pre-sailing reference (45x12/12 per hand (12/26)), using the nearest available weight. Dumbbell weight per hand. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W1-4",
+      "week": 1,
+      "name": "Week 1 \u2013 Day 4: Arms First + Lats + Upper Back + Delts (Mon 2/22)",
+      "type": "Arms/Back",
+      "focus": "Arms lead \u2022 Re-acclimation: 2-3 RIR",
+      "note": "Post-sailing re-acclimation. Use loads about 5-10% below your last pre-sailing gym weights and stop at 2-3 RIR. Skip myoreps and most lengthened partials this week while joints and tendons re-adapt; Gravitron partials are optional and controlled.",
+      "exercises": [
+        {
+          "name": "Bayesian Cable Curl",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 18,
+          "goal": "Start 18 lb; target 5-10% below the pre-sailing reference (20x15 @2 (12/21)), using the nearest available weight. Full reps only this week; no P partials.",
+          "superset": "A",
+          "alternatives": [
+            "Preacher Curl Machine"
+          ]
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 3,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Start 70 lb; target 5-10% below the pre-sailing reference (77x12/12 @2 (12/21)), using the nearest available weight. If swapping to Cable Triceps Pushdown, use the adjustable-trolley station (77 lb baseline).",
+          "superset": "A",
+          "alternatives": [
+            "Cable Triceps Pushdown"
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "8-12 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 90,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Start 90 lb; target 5-10% below the pre-sailing reference (99x10/10/8 (12/21)), using the nearest available weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Assisted Pull-up (Gravitron)"
+          ]
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 25,
+          "goal": "Start 25 lb; target 5-10% below the pre-sailing reference (30x8/6/6 per hand (12/25)), using the nearest available weight. Dumbbell weight per hand.",
+          "superset": "B"
+        },
+        {
+          "name": "Machine Row",
+          "sets": 2,
+          "reps": "8-12 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "8-12",
+          "targetWeight": 90,
+          "goal": "Start 90 lb; target 5-10% below the pre-sailing reference (99x12 x3 (12/21)), using the nearest available weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Seated Cable Row"
+          ]
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 2,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Stay at 2-3 RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 20,
+          "goal": "Start 20 lb; target 5-10% below the pre-sailing reference (22x12-15 @1-2 (12/25)), using the nearest available weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Decline Crunch",
+          "sets": 2,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x15/15 (12/21)). Stay at 2-3 RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "D",
+          "alternatives": [
+            "Cable Crunch or Hanging Knee Raise",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W1-5",
+      "week": 1,
+      "name": "Week 1 \u2013 Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 2/23)",
+      "type": "Chest/Back",
+      "focus": "Lightest session \u2014 the swap day \u2022 Re-acclimation: 2-3 RIR",
+      "note": "Post-sailing re-acclimation. Use loads about 5-10% below your last pre-sailing gym weights and stop at 2-3 RIR. Skip myoreps and most lengthened partials this week while joints and tendons re-adapt; Gravitron partials are optional and controlled.",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "6-10",
+          "targetWeight": 30,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Start 30 lb; target 5-10% below the pre-sailing reference (40x6 @2, then 30x10/10 per hand (12/22); 35 per hand was the working guide), using the nearest available weight. Dumbbell weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Dumbbell Bench Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 2,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 120,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 110,
+          "goal": "Start 110 lb; target 5-10% below the pre-sailing reference (121x15 @2, 121x12 @2 (12/22)), using the nearest available weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 2,
+          "reps": "12-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "12-15",
+          "targetWeight": 85,
+          "goal": "Start 85 lb; target 5-10% below the pre-sailing reference (92.3x15/15/12 (12/25)), using the nearest available weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 2,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 72,
+          "goal": "Start 72 lb; target 5-10% below the pre-sailing reference (79.8x12/12 @2 (12/24); previously flat/down), using the nearest available weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "B"
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 75,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 50,
+          "goal": "Start 50 lb; target 5-10% below the pre-sailing reference (55x15 @1 (12/22)), using the nearest available weight.",
+          "superset": "C",
+          "alternatives": [
+            "Bayesian Cable Curl"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 2,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 75,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Start 70 lb; target 5-10% below the pre-sailing reference (77x15 @2 on the adjustable trolley (12/22)), using the nearest available weight. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "12-20",
+          "targetWeight": 20,
+          "goal": "Start 20 lb; target 5-10% below the pre-sailing reference (22x12-15 @1-2 (12/25)), using the nearest available weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 2,
+          "reps": "10-15 \u2022 2-3 RIR",
+          "rest": 90,
+          "rir": "2-3",
+          "targetReps": "10-15",
+          "targetWeight": 250,
+          "goal": "Start 250 lb; target 5-10% below the pre-sailing reference (270 plates + sled x15 @2, then 20 and 19 @0 (12/26)), using the nearest available weight. Log plates only (+ sled); do not add the sled weight. Full reps only this week; no P partials. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "D",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W2-1",
+      "week": 2,
+      "name": "Week 2 \u2013 Day 1: Back + Hinge/Squat + Glutes (Thu 2/25)",
+      "type": "Back/Hinge",
+      "focus": "Hinge + vertical pull \u2022 Build: 2 RIR",
+      "note": "Double progression: add clean reps at the same weight first. Finish every set at 2 RIR. Only add weight when all working sets reach the top of the range at the target RIR.",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 175,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 175 lb (pre-sailing reference: 175x10 @2 (12/24)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 110,
+          "goal": "Guide 110 lb assist if Week 1 felt easy at 2-3 RIR; otherwise keep Week 1 assistance and add reps. Log the actual assist (lower = harder). Reduce assistance only after every set hits 10 full reps at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom third of the pull-up and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Lat Pulldown"
+          ],
+          "progress": "Reduce assistance by 5-10 lb only when every working set hits 10 full reps at the target RIR, before any lengthened partials. Lower assist is harder."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 65,
+          "goal": "Guide 65 lb (pre-sailing reference: one 65 lb DB x12/10/10 @2 (12/24)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. One DB total: log the single dumbbell's weight. If swapping to Leg Press, log plates only (+ sled).",
+          "superset": "B",
+          "alternatives": [
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "8-12 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 132,
+          "goal": "Guide 132 lb (pre-sailing reference: 132x12 @2, 132x10 @2, 132x8 @1 (12/24)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 3,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb (pre-sailing reference: 79.8x12/12 @2 (12/24); previously flat/down). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Rest 120 s after the pair.",
+          "superset": "C"
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 3,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W2-2",
+      "week": 2,
+      "name": "Week 2 \u2013 Day 2: Side Delts First + Chest + Triceps (Fri 2/26)",
+      "type": "Delts/Chest",
+      "focus": "Side delts lead \u2022 Build: 2 RIR",
+      "note": "Double progression: add clean reps at the same weight first. Finish every set at 2 RIR. Only add weight when all working sets reach the top of the range at the target RIR.",
+      "exercises": [
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb (pre-sailing reference: 22x12-15 @1-2 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Rest 120 s after the pair.",
+          "superset": "A"
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 165,
+          "goal": "Guide 165 lb (pre-sailing reference: 165x10 @2, 165x15 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "A",
+          "alternatives": [
+            "Decline Crunch",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 45,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 45 lb (pre-sailing reference: 45x10 per hand x3 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Dumbbell weight per hand.",
+          "superset": "B",
+          "alternatives": [
+            "Incline Dumbbell Press"
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "sets": 3,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb (pre-sailing reference: 121x12 @2 (12/19)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight.",
+          "superset": "B",
+          "alternatives": [
+            "45-Degree Back Extension (glute focus)"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb (pre-sailing reference: 92.3x15/15/12 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb (pre-sailing reference: 77x15 @2 on the adjustable trolley (12/22)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W2-3",
+      "week": 2,
+      "name": "Week 2 \u2013 Day 3: Calves First + Glutes + Quads + Hams (Sat 2/27)",
+      "type": "Legs",
+      "focus": "Calves lead \u2022 Build: 2 RIR",
+      "note": "Double progression: add clean reps at the same weight first. Finish every set at 2 RIR. Only add weight when all working sets reach the top of the range at the target RIR.",
+      "exercises": [
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb (pre-sailing reference: 270 plates + sled x15 @2, then 20 and 19 @0 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 80,
+          "goal": "Guide 80 lb (pre-sailing reference: 80x12 @2, 80x10 @2, 80x10 @1 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Last set: after full reps, add 3-5 controlled lengthened partials in the last part of the curl, near straight legs and tag that set P. Use the seated leg curl if available for a deeper stretch. Keep the Leg Curl Machine name to preserve history; the Seated Leg Curl swap starts a separate history.",
+          "superset": "A",
+          "alternatives": [
+            "Seated Leg Curl"
+          ]
+        },
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "8-12 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 70,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 70 lb (pre-sailing reference: one 70 lb DB x15/12/12 @2 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. One DB total: log the single dumbbell's weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Leg Extension Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Guide 70 lb (pre-sailing reference: 70x15 @2, 70x12 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "B",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "8-12 \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb (pre-sailing reference: 270 plates + sled x8-9 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Log plates only (+ sled); do not add the sled weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "C",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 2,
+          "reps": "8-12/leg \u2022 2 RIR",
+          "rest": 150,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 45,
+          "goal": "Guide 45 lb (pre-sailing reference: 45x12/12 per hand (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Dumbbell weight per hand. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W2-4",
+      "week": 2,
+      "name": "Week 2 \u2013 Day 4: Arms First + Lats + Upper Back + Delts (Mon 3/1)",
+      "type": "Arms/Back",
+      "focus": "Arms lead \u2022 Build: 2 RIR",
+      "note": "Double progression: add clean reps at the same weight first. Finish every set at 2 RIR. Only add weight when all working sets reach the top of the range at the target RIR.",
+      "exercises": [
+        {
+          "name": "Bayesian Cable Curl",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 20,
+          "goal": "Guide 20 lb (pre-sailing reference: 20x15 @2 (12/21)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half with the arm behind the body and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Preacher Curl Machine"
+          ]
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 3,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb (pre-sailing reference: 77x12/12 @2 (12/21)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. If swapping to Cable Triceps Pushdown, use the adjustable-trolley station (77 lb baseline).",
+          "superset": "A",
+          "alternatives": [
+            "Cable Triceps Pushdown"
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "8-12 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 99 lb (pre-sailing reference: 99x10/10/8 (12/21)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Assisted Pull-up (Gravitron)"
+          ]
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 30,
+          "goal": "Guide 30 lb (pre-sailing reference: 30x8/6/6 per hand (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Dumbbell weight per hand.",
+          "superset": "B"
+        },
+        {
+          "name": "Machine Row",
+          "sets": 2,
+          "reps": "8-12 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Guide 99 lb (pre-sailing reference: 99x12 x3 (12/21)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Seated Cable Row"
+          ]
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 2,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb (pre-sailing reference: 22x12-15 @1-2 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Decline Crunch",
+          "sets": 2,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x15/15 (12/21)). Add reps first; add a light plate only after every set tops out at the target RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "D",
+          "alternatives": [
+            "Cable Crunch or Hanging Knee Raise",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W2-5",
+      "week": 2,
+      "name": "Week 2 \u2013 Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 3/2)",
+      "type": "Chest/Back",
+      "focus": "Lightest session \u2014 the swap day \u2022 Build: 2 RIR",
+      "note": "Double progression: add clean reps at the same weight first. Finish every set at 2 RIR. Only add weight when all working sets reach the top of the range at the target RIR.",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "6-10",
+          "targetWeight": 35,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 35 lb (pre-sailing reference: 40x6 @2, then 30x10/10 per hand (12/22); 35 per hand was the working guide). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Dumbbell weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Dumbbell Bench Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 2,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 120,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb (pre-sailing reference: 121x15 @2, 121x12 @2 (12/22)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 2,
+          "reps": "12-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "12-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb (pre-sailing reference: 92.3x15/15/12 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 2,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb (pre-sailing reference: 79.8x12/12 @2 (12/24); previously flat/down). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "B"
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 75,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 55,
+          "goal": "Guide 55 lb (pre-sailing reference: 55x15 @1 (12/22)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight.",
+          "superset": "C",
+          "alternatives": [
+            "Bayesian Cable Curl"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 2,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 75,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb (pre-sailing reference: 77x15 @2 on the adjustable trolley (12/22)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb (pre-sailing reference: 22x12-15 @1-2 (12/25)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 2,
+          "reps": "10-15 \u2022 2 RIR",
+          "rest": 90,
+          "rir": "2",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb (pre-sailing reference: 270 plates + sled x15 @2, then 20 and 19 @0 (12/26)). Return to this load if Week 1 was clean at 2-3 RIR and the warm-ups feel right; otherwise hold your Week 1 load and add reps. Then build reps to the top of the range before adding weight. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "D",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W3-1",
+      "week": 3,
+      "name": "Week 3 \u2013 Day 1: Back + Hinge/Squat + Glutes (Thu 3/4)",
+      "type": "Back/Hinge",
+      "focus": "Hinge + vertical pull \u2022 Build: 1-2 RIR on final sets",
+      "note": "Double progression: reps first, then the smallest weight increase. Keep earlier sets at 2 RIR and take the final set to 1-2 RIR.",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 175,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 175 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 110,
+          "goal": "Guide 110 lb assist; use your actual current assistance and add full reps first. Log the actual assist (lower = harder). Reduce assistance only after every set hits 10 full reps at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom third of the pull-up and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Lat Pulldown"
+          ],
+          "progress": "Reduce assistance by 5-10 lb only when every working set hits 10 full reps at the target RIR, before any lengthened partials. Lower assist is harder."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 65,
+          "goal": "Guide 65 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. One DB total: log the single dumbbell's weight. If swapping to Leg Press, log plates only (+ sled).",
+          "superset": "B",
+          "alternatives": [
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "8-12 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 132,
+          "goal": "Guide 132 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 3,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 120 s after the pair.",
+          "superset": "C"
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 3,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W3-2",
+      "week": 3,
+      "name": "Week 3 \u2013 Day 2: Side Delts First + Chest + Triceps (Fri 3/5)",
+      "type": "Delts/Chest",
+      "focus": "Side delts lead \u2022 Build: 1-2 RIR on final sets",
+      "note": "Double progression: reps first, then the smallest weight increase. Keep earlier sets at 2 RIR and take the final set to 1-2 RIR.",
+      "exercises": [
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 3,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 120 s after the pair.",
+          "superset": "A"
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 165,
+          "goal": "Guide 165 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "A",
+          "alternatives": [
+            "Decline Crunch",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 45,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 45 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "B",
+          "alternatives": [
+            "Incline Dumbbell Press"
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "sets": 3,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR.",
+          "superset": "B",
+          "alternatives": [
+            "45-Degree Back Extension (glute focus)"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W3-3",
+      "week": 3,
+      "name": "Week 3 \u2013 Day 3: Calves First + Glutes + Quads + Hams (Sat 3/6)",
+      "type": "Legs",
+      "focus": "Calves lead \u2022 Build: 1-2 RIR on final sets",
+      "note": "Double progression: reps first, then the smallest weight increase. Keep earlier sets at 2 RIR and take the final set to 1-2 RIR.",
+      "exercises": [
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 80,
+          "goal": "Guide 80 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the last part of the curl, near straight legs and tag that set P. Use the seated leg curl if available for a deeper stretch. Keep the Leg Curl Machine name to preserve history; the Seated Leg Curl swap starts a separate history.",
+          "superset": "A",
+          "alternatives": [
+            "Seated Leg Curl"
+          ]
+        },
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "8-12 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 70,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 70 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. One DB total: log the single dumbbell's weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Leg Extension Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Guide 70 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "B",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "8-12 \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Log plates only (+ sled); do not add the sled weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "C",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 2,
+          "reps": "8-12/leg \u2022 1-2 RIR",
+          "rest": 150,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 45,
+          "goal": "Guide 45 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12/leg at the target RIR. Dumbbell weight per hand. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W3-4",
+      "week": 3,
+      "name": "Week 3 \u2013 Day 4: Arms First + Lats + Upper Back + Delts (Mon 3/8)",
+      "type": "Arms/Back",
+      "focus": "Arms lead \u2022 Build: 1-2 RIR on final sets",
+      "note": "Double progression: reps first, then the smallest weight increase. Keep earlier sets at 2 RIR and take the final set to 1-2 RIR.",
+      "exercises": [
+        {
+          "name": "Bayesian Cable Curl",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 20,
+          "goal": "Guide 20 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half with the arm behind the body and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Preacher Curl Machine"
+          ]
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 3,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Cable Triceps Pushdown, use the adjustable-trolley station (77 lb baseline).",
+          "superset": "A",
+          "alternatives": [
+            "Cable Triceps Pushdown"
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "8-12 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 99 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Assisted Pull-up (Gravitron)"
+          ]
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 30,
+          "goal": "Guide 30 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "B"
+        },
+        {
+          "name": "Machine Row",
+          "sets": 2,
+          "reps": "8-12 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Guide 99 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Seated Cable Row"
+          ]
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 2,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Decline Crunch",
+          "sets": 2,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x15/15 (12/21)). Add reps first; add a light plate only after every set tops out at the target RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "D",
+          "alternatives": [
+            "Cable Crunch or Hanging Knee Raise",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W3-5",
+      "week": 3,
+      "name": "Week 3 \u2013 Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 3/9)",
+      "type": "Chest/Back",
+      "focus": "Lightest session \u2014 the swap day \u2022 Build: 1-2 RIR on final sets",
+      "note": "Double progression: reps first, then the smallest weight increase. Keep earlier sets at 2 RIR and take the final set to 1-2 RIR.",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "6-10",
+          "targetWeight": 35,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 35 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Dumbbell Bench Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 2,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 120,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 2,
+          "reps": "12-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "12-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-15 at the target RIR.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 2,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "B"
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 75,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 55,
+          "goal": "Guide 55 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Bayesian Cable Curl"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 2,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 75,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 2,
+          "reps": "10-15 \u2022 1-2 RIR",
+          "rest": 90,
+          "rir": "1-2",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "D",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W4-1",
+      "week": 4,
+      "name": "Week 4 \u2013 Day 1: Back + Hinge/Squat + Glutes (Thu 3/11)",
+      "type": "Back/Hinge",
+      "focus": "Hinge + vertical pull \u2022 Build: 1 RIR on final sets",
+      "note": "Final build week. Add reps first; increase weight only after all working sets hit the top of the range. Keep earlier sets at 1-2 RIR and take the final set to 1 RIR. No grinding to failure.",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 3,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 175,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 175 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Use straps; neutral grip if the right wrist is irritated. Keep at least 1 RIR; never grind.",
+          "superset": "A",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 3,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 110,
+          "goal": "Guide 110 lb assist; use your actual current assistance and add full reps first. Log the actual assist (lower = harder). Reduce assistance only after every set hits 10 full reps at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom third of the pull-up and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Lat Pulldown"
+          ],
+          "progress": "Reduce assistance by 5-10 lb only when every working set hits 10 full reps at the target RIR, before any lengthened partials. Lower assist is harder."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 3,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 65,
+          "goal": "Guide 65 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. One DB total: log the single dumbbell's weight. Keep at least 1 RIR; never grind. If swapping to Leg Press, log plates only (+ sled).",
+          "superset": "B",
+          "alternatives": [
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "8-12 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 132,
+          "goal": "Guide 132 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 4,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 120 s after the pair.",
+          "superset": "C"
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 4,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W4-2",
+      "week": 4,
+      "name": "Week 4 \u2013 Day 2: Side Delts First + Chest + Triceps (Fri 3/12)",
+      "type": "Delts/Chest",
+      "focus": "Side delts lead \u2022 Build: 1 RIR on final sets",
+      "note": "Final build week. Add reps first; increase weight only after all working sets hit the top of the range. Keep earlier sets at 1-2 RIR and take the final set to 1 RIR. No grinding to failure.",
+      "exercises": [
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 4,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 120 s after the pair. Optional, only if recovery is strong: on the last set, after full reps at 1 RIR, rest 15 s and do 3-5 more clean reps; repeat for up to 2 mini-sets, stopping if form slips. Do this once this week only.",
+          "superset": "A"
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 165,
+          "goal": "Guide 165 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "A",
+          "alternatives": [
+            "Decline Crunch",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 45,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 45 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "B",
+          "alternatives": [
+            "Incline Dumbbell Press"
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "sets": 3,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR.",
+          "superset": "B",
+          "alternatives": [
+            "45-Degree Back Extension (glute focus)"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W4-3",
+      "week": 4,
+      "name": "Week 4 \u2013 Day 3: Calves First + Glutes + Quads + Hams (Sat 3/13)",
+      "type": "Legs",
+      "focus": "Calves lead \u2022 Build: 1 RIR on final sets",
+      "note": "Final build week. Add reps first; increase weight only after all working sets hit the top of the range. Keep earlier sets at 1-2 RIR and take the final set to 1 RIR. No grinding to failure.",
+      "exercises": [
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 4,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 4,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 80,
+          "goal": "Guide 80 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the last part of the curl, near straight legs and tag that set P. Use the seated leg curl if available for a deeper stretch. Keep the Leg Curl Machine name to preserve history; the Seated Leg Curl swap starts a separate history.",
+          "superset": "A",
+          "alternatives": [
+            "Seated Leg Curl"
+          ]
+        },
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 3,
+          "reps": "8-12 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 70,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 70 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. One DB total: log the single dumbbell's weight. Keep at least 1 RIR; never grind.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Leg Extension Machine",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Guide 70 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "B",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "8-12 \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Log plates only (+ sled); do not add the sled weight. Keep at least 1 RIR; never grind. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "C",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 2,
+          "reps": "8-12/leg \u2022 1 RIR",
+          "rest": 150,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 45,
+          "goal": "Guide 45 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12/leg at the target RIR. Dumbbell weight per hand. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W4-4",
+      "week": 4,
+      "name": "Week 4 \u2013 Day 4: Arms First + Lats + Upper Back + Delts (Mon 3/15)",
+      "type": "Arms/Back",
+      "focus": "Arms lead \u2022 Build: 1 RIR on final sets",
+      "note": "Final build week. Add reps first; increase weight only after all working sets hit the top of the range. Keep earlier sets at 1-2 RIR and take the final set to 1 RIR. No grinding to failure.",
+      "exercises": [
+        {
+          "name": "Bayesian Cable Curl",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 20,
+          "goal": "Guide 20 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half with the arm behind the body and tag that set P.",
+          "superset": "A",
+          "alternatives": [
+            "Preacher Curl Machine"
+          ]
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 3,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. If swapping to Cable Triceps Pushdown, use the adjustable-trolley station (77 lb baseline).",
+          "superset": "A",
+          "alternatives": [
+            "Cable Triceps Pushdown"
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": "8-12 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 99 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Assisted Pull-up (Gravitron)"
+          ]
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 30,
+          "goal": "Guide 30 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "B"
+        },
+        {
+          "name": "Machine Row",
+          "sets": 2,
+          "reps": "8-12 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "8-12",
+          "targetWeight": 99,
+          "goal": "Guide 99 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 8-12 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Seated Cable Row"
+          ]
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 2,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Add reps first; add a light plate only after every set tops out at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Decline Crunch",
+          "sets": 2,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x15/15 (12/21)). Add reps first; add a light plate only after every set tops out at the target RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "D",
+          "alternatives": [
+            "Cable Crunch or Hanging Knee Raise",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W4-5",
+      "week": 4,
+      "name": "Week 4 \u2013 Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 3/16)",
+      "type": "Chest/Back",
+      "focus": "Lightest session \u2014 the swap day \u2022 Build: 1 RIR on final sets",
+      "note": "Final build week. Add reps first; increase weight only after all working sets hit the top of the range. Keep earlier sets at 1-2 RIR and take the final set to 1 RIR. No grinding to failure.",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "6-10",
+          "targetWeight": 35,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Guide 35 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 6-10 at the target RIR. Dumbbell weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Dumbbell Bench Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 2,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 120,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 121,
+          "goal": "Guide 121 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 2,
+          "reps": "12-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "12-15",
+          "targetWeight": 92.3,
+          "goal": "Guide 92.3 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-15 at the target RIR.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 2,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 79.8,
+          "goal": "Guide 79.8 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "B"
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 2,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 75,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 55,
+          "goal": "Guide 55 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Bayesian Cable Curl"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 2,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 75,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 77,
+          "goal": "Guide 77 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "12-20",
+          "targetWeight": 22,
+          "goal": "Guide 22 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 12-20 at the target RIR. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 2,
+          "reps": "10-15 \u2022 1 RIR",
+          "rest": 90,
+          "rir": "1",
+          "targetReps": "10-15",
+          "targetWeight": 270,
+          "goal": "Guide 270 lb; continue from your actual last session. Add reps first; add the smallest weight jump only after all sets reach the top of 10-15 at the target RIR. Log plates only (+ sled); do not add the sled weight. Last set: after full reps, add 3-5 controlled lengthened partials in the bottom half, heels below the platform and tag that set P. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "D",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "W5-1",
+      "week": 5,
+      "name": "Week 5 \u2013 Day 1: Back + Hinge/Squat + Glutes (Thu 3/18)",
+      "type": "Back/Hinge",
+      "focus": "Hinge + vertical pull \u2022 Deload: 3-4 RIR",
+      "note": "Full deload. Sets are already cut by 40-50%; use lighter loads and stop at 3-4 RIR. No lengthened partials, no myoreps, no PR attempts. Leave fresh.",
+      "exercises": [
+        {
+          "name": "Trap Bar Romanian Deadlift",
+          "sets": 2,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 145,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Deload guide 145 lb; use about 10-20% less than your actual Week 4 load. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Assisted Pull-up (Gravitron)",
+          "sets": 2,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 130,
+          "goal": "Deload guide: 130 lb assist; use 10-20 lb more assistance than your actual Week 4 setting. Log the actual assist (lower = harder). Reduce assistance only after every set hits 10 full reps at the target RIR. Deload: full reps only; resume last-set lengthened partials (P tag) in the next build block.",
+          "superset": "A",
+          "alternatives": [
+            "Lat Pulldown"
+          ],
+          "progress": "Deload: use more assistance and do full reps only at 3-4 RIR."
+        },
+        {
+          "name": "Goblet Squat (DB)",
+          "sets": 2,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 55,
+          "goal": "Deload guide 55 lb; use about 10-20% less than your actual Week 4 load. One DB total: log the single dumbbell's weight. If swapping to Leg Press, log plates only (+ sled).",
+          "superset": "B",
+          "alternatives": [
+            "Leg Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 2,
+          "reps": "8-12 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 110,
+          "goal": "Deload guide 110 lb; use about 10-20% less than your actual Week 4 load. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 66,
+          "goal": "Deload guide 66 lb; use about 10-20% less than your actual Week 4 load. Rest 120 s after the pair.",
+          "superset": "C"
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Easy bodyweight reps at 3-4 RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ],
+      "deload": true
+    },
+    {
+      "key": "W5-2",
+      "week": 5,
+      "name": "Week 5 \u2013 Day 2: Side Delts First + Chest + Triceps (Fri 3/19)",
+      "type": "Delts/Chest",
+      "focus": "Side delts lead \u2022 Deload: 3-4 RIR",
+      "note": "Full deload. Sets are already cut by 40-50%; use lighter loads and stop at 3-4 RIR. No lengthened partials, no myoreps, no PR attempts. Leave fresh.",
+      "exercises": [
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 2,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 17.5,
+          "goal": "Deload guide 17.5 lb; use about 10-20% less than your actual Week 4 load. Rest 120 s after the pair.",
+          "superset": "A"
+        },
+        {
+          "name": "Cable Crunch or Hanging Knee Raise",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 143,
+          "goal": "Deload guide 143 lb; use about 10-20% less than your actual Week 4 load. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "A",
+          "alternatives": [
+            "Decline Crunch",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 35,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Deload guide 35 lb; use about 10-20% less than your actual Week 4 load. Dumbbell weight per hand.",
+          "superset": "B",
+          "alternatives": [
+            "Incline Dumbbell Press"
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "sets": 2,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 99,
+          "goal": "Deload guide 99 lb; use about 10-20% less than your actual Week 4 load.",
+          "superset": "B",
+          "alternatives": [
+            "45-Degree Back Extension (glute focus)"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 2,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 79.2,
+          "goal": "Deload guide 79.2 lb; use about 10-20% less than your actual Week 4 load.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 66,
+          "goal": "Deload guide 66 lb; use about 10-20% less than your actual Week 4 load. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        }
+      ],
+      "deload": true
+    },
+    {
+      "key": "W5-3",
+      "week": 5,
+      "name": "Week 5 \u2013 Day 3: Calves First + Glutes + Quads + Hams (Sat 3/20)",
+      "type": "Legs",
+      "focus": "Calves lead \u2022 Deload: 3-4 RIR",
+      "note": "Full deload. Sets are already cut by 40-50%; use lighter loads and stop at 3-4 RIR. No lengthened partials, no myoreps, no PR attempts. Leave fresh.",
+      "exercises": [
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 2,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 230,
+          "goal": "Deload guide 230 lb; use about 10-20% less than your actual Week 4 load. Log plates only (+ sled); do not add the sled weight. Full reps only this week; no P partials. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ],
+          "progress": "Deload: lighter load, full reps only, 3-4 RIR. No lengthened partials."
+        },
+        {
+          "name": "Leg Curl Machine",
+          "sets": 2,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 70,
+          "goal": "Deload guide 70 lb; use about 10-20% less than your actual Week 4 load. Full reps only this week; no P partials. Use the seated leg curl if available for a deeper stretch. Keep the Leg Curl Machine name to preserve history; the Seated Leg Curl swap starts a separate history.",
+          "superset": "A",
+          "alternatives": [
+            "Seated Leg Curl"
+          ],
+          "progress": "Deload: lighter load, full reps only, 3-4 RIR. No lengthened partials."
+        },
+        {
+          "name": "Hip Thrust (shoulders on bench + DB)",
+          "sets": 2,
+          "reps": "8-12 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 60,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Deload guide 60 lb; use about 10-20% less than your actual Week 4 load. One DB total: log the single dumbbell's weight.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Leg Extension Machine",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 60,
+          "goal": "Deload guide 60 lb; use about 10-20% less than your actual Week 4 load. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "B",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Leg Press",
+          "sets": 2,
+          "reps": "8-12 \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 230,
+          "goal": "Deload guide 230 lb; use about 10-20% less than your actual Week 4 load. Log plates only (+ sled); do not add the sled weight. If swapping to Goblet Squat (DB), log one dumbbell total.",
+          "superset": "C",
+          "alternatives": [
+            "Goblet Squat (DB)"
+          ]
+        },
+        {
+          "name": "Single-Leg Romanian Deadlift (DB)",
+          "sets": 1,
+          "reps": "8-12/leg \u2022 3-4 RIR",
+          "rest": 150,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 35,
+          "goal": "Deload guide 35 lb; use about 10-20% less than your actual Week 4 load. Dumbbell weight per hand. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        }
+      ],
+      "deload": true
+    },
+    {
+      "key": "W5-4",
+      "week": 5,
+      "name": "Week 5 \u2013 Day 4: Arms First + Lats + Upper Back + Delts (Mon 3/22)",
+      "type": "Arms/Back",
+      "focus": "Arms lead \u2022 Deload: 3-4 RIR",
+      "note": "Full deload. Sets are already cut by 40-50%; use lighter loads and stop at 3-4 RIR. No lengthened partials, no myoreps, no PR attempts. Leave fresh.",
+      "exercises": [
+        {
+          "name": "Bayesian Cable Curl",
+          "sets": 2,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 15,
+          "goal": "Deload guide 15 lb; use about 10-20% less than your actual Week 4 load. Full reps only this week; no P partials.",
+          "superset": "A",
+          "alternatives": [
+            "Preacher Curl Machine"
+          ],
+          "progress": "Deload: lighter load, full reps only, 3-4 RIR. No lengthened partials."
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 2,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 66,
+          "goal": "Deload guide 66 lb; use about 10-20% less than your actual Week 4 load. If swapping to Cable Triceps Pushdown, use the adjustable-trolley station (77 lb baseline).",
+          "superset": "A",
+          "alternatives": [
+            "Cable Triceps Pushdown"
+          ]
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 2,
+          "reps": "8-12 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 80,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Deload guide 80 lb; use about 10-20% less than your actual Week 4 load. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "B",
+          "alternatives": [
+            "Assisted Pull-up (Gravitron)"
+          ]
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "sets": 2,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 25,
+          "goal": "Deload guide 25 lb; use about 10-20% less than your actual Week 4 load. Dumbbell weight per hand.",
+          "superset": "B"
+        },
+        {
+          "name": "Machine Row",
+          "sets": 1,
+          "reps": "8-12 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "8-12",
+          "targetWeight": 80,
+          "goal": "Deload guide 80 lb; use about 10-20% less than your actual Week 4 load. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "C",
+          "alternatives": [
+            "Seated Cable Row"
+          ]
+        },
+        {
+          "name": "45-Degree Back Extension (glute focus)",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x12 @2 (12/24)). Easy bodyweight reps at 3-4 RIR.",
+          "superset": "C",
+          "alternatives": [
+            "Cable Pull-Through"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 17.5,
+          "goal": "Deload guide 17.5 lb; use about 10-20% less than your actual Week 4 load. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Decline Crunch",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "goal": "Start with bodyweight; log 0 (last: bodyweight x15/15 (12/21)). Easy bodyweight reps at 3-4 RIR. If swapping to Russian Twist (DB), log one dumbbell total.",
+          "superset": "D",
+          "alternatives": [
+            "Cable Crunch or Hanging Knee Raise",
+            "Hanging Knee Raise",
+            "Russian Twist (DB)"
+          ]
+        }
+      ],
+      "deload": true
+    },
+    {
+      "key": "W5-5",
+      "week": 5,
+      "name": "Week 5 \u2013 Day 5: Chest + Back + Arm & Delt Pump + Calves (lightest day) (Tue 3/23)",
+      "type": "Chest/Back",
+      "focus": "Lightest session \u2014 the swap day \u2022 Deload: 3-4 RIR",
+      "note": "Full deload. Sets are already cut by 40-50%; use lighter loads and stop at 3-4 RIR. No lengthened partials, no myoreps, no PR attempts. Leave fresh.",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 1,
+          "reps": "6-10 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "6-10",
+          "targetWeight": 25,
+          "goal": "Before working sets: 1-2 quick warm-up sets tagged W. Deload guide 25 lb; use about 10-20% less than your actual Week 4 load. Dumbbell weight per hand.",
+          "superset": "A",
+          "alternatives": [
+            "Dumbbell Bench Press"
+          ]
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 120,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 99,
+          "goal": "Deload guide 99 lb; use about 10-20% less than your actual Week 4 load. Use straps; neutral grip if the right wrist is irritated.",
+          "superset": "A",
+          "alternatives": [
+            "Machine Row"
+          ]
+        },
+        {
+          "name": "French Pectoral Fly",
+          "sets": 1,
+          "reps": "12-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "12-15",
+          "targetWeight": 79.2,
+          "goal": "Deload guide 79.2 lb; use about 10-20% less than your actual Week 4 load.",
+          "superset": "B",
+          "alternatives": [
+            "Cable Chest Fly"
+          ]
+        },
+        {
+          "name": "Reverse Pec Deck",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 66,
+          "goal": "Deload guide 66 lb; use about 10-20% less than your actual Week 4 load. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "B"
+        },
+        {
+          "name": "Preacher Curl Machine",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 75,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 45,
+          "goal": "Deload guide 45 lb; use about 10-20% less than your actual Week 4 load.",
+          "superset": "C",
+          "alternatives": [
+            "Bayesian Cable Curl"
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 75,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 66,
+          "goal": "Deload guide 66 lb; use about 10-20% less than your actual Week 4 load. Adjustable-trolley station only; 77 lb baseline there.",
+          "superset": "C",
+          "alternatives": [
+            "Overhead Cable Triceps Extension"
+          ]
+        },
+        {
+          "name": "Cable Lateral Raise",
+          "sets": 1,
+          "reps": "12-20 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "12-20",
+          "targetWeight": 17.5,
+          "goal": "Deload guide 17.5 lb; use about 10-20% less than your actual Week 4 load. Rest 90 s after the pair. Extend to 120 s if reps have stalled.",
+          "superset": "D"
+        },
+        {
+          "name": "Leg Press Calf Raise",
+          "sets": 1,
+          "reps": "10-15 \u2022 3-4 RIR",
+          "rest": 90,
+          "rir": "3-4",
+          "targetReps": "10-15",
+          "targetWeight": 230,
+          "goal": "Deload guide 230 lb; use about 10-20% less than your actual Week 4 load. Log plates only (+ sled); do not add the sled weight. Full reps only this week; no P partials. If swapping to Standing Calf Raise (DB), log weight per hand.",
+          "superset": "D",
+          "alternatives": [
+            "Standing Calf Raise (DB)"
+          ],
+          "progress": "Deload: lighter load, full reps only, 3-4 RIR. No lengthened partials."
+        }
+      ],
+      "deload": true
+    }
+  ]
+}

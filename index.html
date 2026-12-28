@@ -5216,6 +5216,40 @@ showProgress = function (sel) {
   if (closeBtn) closeBtn.insertAdjacentHTML('beforebegin', weeklyMuscleVolumeHtml());
 };
 
+// Block 4 only: honor conservative re-acclimation and lighter deload targets.
+function isBlock4Plan() {
+  return !!(currentPlan && currentPlan.block && currentPlan.block.start === '2027-02-18' && /^5-Week Block 4\b/.test(currentPlan.name || ''));
+}
+const _b4DayBanner = v4DayBanner;
+v4DayBanner = function (day) {
+  if (isBlock4Plan() && deloadActive() === 'day') return '<div class="day-banner deload"><b>DELOAD WEEK</b> — sets are already cut by 40-50% in this plan. Use lighter loads, stop at 3-4 RIR, and skip partials and myoreps. Next block starts after this week.</div>';
+  return _b4DayBanner.apply(this, arguments);
+};
+const _b4ProgHint = progressionHint;
+progressionHint = function (ex) {
+  try {
+    const day = getCurrentDay();
+    if (isBlock4Plan() && day && ex && !ex.adjDeload && (day.week === 1 || day.deload === true)) {
+      const deload = day.deload === true;
+      const label = deload ? 'Deload' : 'Re-acclimation';
+      const effort = deload ? '3-4' : '2-3';
+      const tw = numericWeight(ex.targetWeight);
+      const lw = +getLastWeight(ex.name) || 0;
+      let w = tw;
+      if (deload && lw > 0) {
+        if (/gravitron|assisted pull/i.test(ex.name)) w = Math.max(tw || 0, lw + 10);
+        else if (!tw || lw <= tw) w = Math.max(0, roundW(lw * 0.9, ex.name));
+      }
+      if (w > 0) {
+        const unit = /gravitron|assisted pull/i.test(ex.name) ? ' lb assist' : ' lb';
+        return { kind: 'hold', text: label + ': ' + w + unit + ', stop at ' + effort + ' RIR', weight: w, why: deload ? 'Block 4 deload: fewer sets and lighter loads' : 'Block 4 Week 1: conservative return after sailing' };
+      }
+      return { kind: 'hold', text: label + ': easy controlled reps, stop at ' + effort + ' RIR', why: deload ? 'Block 4 deload: fewer sets and lighter loads' : 'Block 4 Week 1: conservative return after sailing' };
+    }
+  } catch (e) {}
+  return _b4ProgHint.apply(this, arguments);
+};
+
 wgBoot();
 </script>
 </body>
