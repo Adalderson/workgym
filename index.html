@@ -499,7 +499,7 @@
   <div id="checkinBox"></div>
 </div>
 
-<footer>Gym or Home • Form cues included • Definition cut • State persists • v6.0.0 (audio cues • set carryover • W/P set tags • PR &amp; stall flags • plate calc • weekly muscle volume • Bands &amp; Bodyweight label • red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • github sync • one profile per phone • check-ins • deloads • PRs • review)</footer>
+<footer>Gym or Home • Form cues included • Definition cut • State persists • v6.0.1 (matched supersets • audio cues • set carryover • W/P set tags • PR &amp; stall flags • plate calc • weekly muscle volume • Bands &amp; Bodyweight label • red supersets • coach notes • 5-week blocks • supersets • weekly readiness check • louder rest alert • 30 min session • diary food sync • single-DB log • github sync • one profile per phone • check-ins • deloads • PRs • review)</footer>
 
 <script>
 // ======================= v5: one profile per phone =======================
@@ -511,7 +511,7 @@
 const WG5 = { REG: 'wg5Profiles', DEVICE: 'wg5Device', MIG: 'wg5Migrated', PREFIX: 'wg5:' };
 // v5.1: plan requests (and any workout logs) go to the PRIVATE data repo; the app itself stays on the public workgym Pages site.
 const WG_REPO = 'Adalderson/workgym-data', WG_ASSIGNEE = 'Adalderson', WG_SITE = 'https://adalderson.github.io/workgym/';
-const WG_VERSION = 'v6.0.0';
+const WG_VERSION = 'v6.0.1';
 const LEGACY_KEYS = ['workGymHistory', 'workGymMode', 'workGymPlan', 'workGymState', 'workGymBodyweight', 'workGymLastBackup', 'workGymNutrition', 'workGymSettings'];
 const INTAKE_KEY = 'workGymIntake';
 const REQ_NOTE = 'Plan requests are checked daily at 8 PM Eastern (ET), and usually picked up right away.';
@@ -2131,7 +2131,7 @@ function selectDay(key) {
     day.exercises.map((ex,i) => `
       <div class="ex-card" data-index="${i}">
         <div class="ex-name">${esc(ex.name)}</div>
-        <div class="ex-meta">${esc(ex.sets)}×${esc(ex.reps)} • Rest ${esc(ex.rest)}s</div>
+        <div class="ex-meta" data-set-preview>${esc(ex.sets)}×${esc(ex.reps)} • Rest ${esc(ex.rest)}s</div>
         ${goalText(ex) ? `<div class="goal-line">${esc(goalText(ex))}</div>` : ''}
         ${ex.note ? `<div class="note-line">${esc(ex.note)}</div>` : ''}
         ${listHintHtml(ex)}
@@ -2144,6 +2144,7 @@ function selectDay(key) {
   });
   $('startWorkout').onclick = () => openReadiness();
   bindDayBanner(day);
+  renderDaySetPreview();
   list.classList.add('active');
   hideViewsExcept('exerciseList');
   clearState();
@@ -3469,8 +3470,60 @@ function applyAdj(ex, i) {
   if (sets === planSets && !a.deload && !a.light) return ex;
   return Object.assign({}, ex, { sets, planSets, adjDeload: !!a.deload, adjLight: !!a.light });
 }
+function matchedSupersetIndexes(i) {
+  const day = currentPlan && Array.isArray(currentPlan.days) ? getCurrentDay() : null;
+  if (!day || !Array.isArray(day.exercises)) return [];
+  const ex = day.exercises[i];
+  const tag = ex && ex.superset;
+  if (tag === undefined || tag === null || tag === '' || tag === false) return [];
+  const a = sessionAdj || {};
+  const kept = a.short && Array.isArray(a.keep) && a.keep.length ? a.keep : null;
+  const g = [];
+  day.exercises.forEach((e, k) => {
+    if (e && e.superset === tag && (!kept || kept.indexOf(k) >= 0)) g.push(k);
+  });
+  return g.length > 1 ? g : [];
+}
+// Match supersets only after every individual adjustment, including the late-installed short-session cap.
+function adjustedExercise(base, i, getBase) {
+  const out = applyAdj(base, i);
+  if (!out) return out;
+  const g = matchedSupersetIndexes(i);
+  if (!g.length) return out;
+  const own = +out.sets || 1;
+  let max = own;
+  g.forEach(k => {
+    if (k === +i) return;
+    const b = getBase(k);
+    const a = b ? applyAdj(b, k) : null;
+    if (a) max = Math.max(max, +a.sets || 1);
+  });
+  if (max <= own) return out;
+  return Object.assign({}, out, { sets: max, planSets: out.planSets || +base.sets || 1, supersetMatched: true });
+}
+function previewExercise(i, day) {
+  day = day || getCurrentDay();
+  if (!day) return null;
+  const saved = sessionAdj;
+  try {
+    // Same adjustments startExercise uses for a normal workout; do not consume pending check-ins.
+    const pending = Object.assign({}, pendingAdj || {});
+    delete pending.short; delete pending.keep; delete pending.shortSets; delete pending.trimmedFrom;
+    sessionAdj = Object.assign(autoAdj(), pending);
+    return adjustedExercise(day.exercises[i], i, k => day.exercises[k]);
+  } finally {
+    sessionAdj = saved;
+  }
+}
 function addSetToday() {
   sessionAdj.extra = sessionAdj.extra || {};
+  const group = matchedSupersetIndexes(currentExIndex);
+  if (group.length) {
+    // Add one round to the whole superset, even if this exercise was already raised to match its partner.
+    group.forEach(k => { sessionAdj.extra[k] = (sessionAdj.extra[k] || 0) + 1; });
+    updateWorkoutUI(); saveState(); toast('Added a set for today');
+    return;
+  }
   sessionAdj.extra[currentExIndex] = (sessionAdj.extra[currentExIndex] || 0) + 1;
   updateWorkoutUI(); saveState(); toast('Added a set for today');
 }
@@ -3482,11 +3535,37 @@ function v4SessionFields() {
   if (sessionAdj.checkin) o.appliedCheckin = sessionAdj.checkin;
   return o;
 }
-function renderV4Workout(ex) {
+function adjustmentNotes(ex) {
   const notes = [];
   if (ex.adjDeload) notes.push(`Deload: ${ex.sets} of ${ex.planSets} sets, ~10% lighter`);
   else if (ex.adjLight) notes.push(`Light day: ${ex.sets} of ${ex.planSets} sets, no weight jumps`);
-  else if (ex.planSets && ex.sets !== ex.planSets) notes.push(`${ex.sets} sets today (plan ${ex.planSets})`);
+  if (ex.planSets && +ex.sets !== +ex.planSets && ((!ex.adjDeload && !ex.adjLight) || ex.supersetMatched)) notes.push(`${ex.sets} sets today (plan ${ex.planSets})`);
+  return notes;
+}
+function renderDaySetPreview() {
+  const day = currentPlan && Array.isArray(currentPlan.days) && currentDayKey ? getCurrentDay() : null;
+  if (!day) return;
+  document.querySelectorAll('#exerciseList .ex-card[data-index]').forEach(card => {
+    const i = +card.dataset.index, raw = day.exercises[i];
+    const meta = card.querySelector('[data-set-preview]');
+    if (!raw || !meta) return;
+    const ex = previewExercise(i, day);
+    const changed = +ex.sets !== +raw.sets;
+    meta.textContent = `${changed ? ex.sets : raw.sets}×${raw.reps} • Rest ${raw.rest}s`;
+    let note = card.querySelector('.preview-adj-note');
+    const notes = adjustmentNotes(ex);
+    if (notes.length) {
+      if (!note) {
+        note = document.createElement('div');
+        note.className = 'adj-note preview-adj-note';
+        meta.after(note);
+      }
+      note.textContent = notes.join(' • ');
+    } else if (note) note.remove();
+  });
+}
+function renderV4Workout(ex) {
+  const notes = adjustmentNotes(ex);
   $('adjNote').textContent = notes.join(' • ');
   $('adjNote').style.display = notes.length ? '' : 'none';
   renderRir();
@@ -3669,7 +3748,7 @@ function bindDayBanner(day) {
     const sug = checkinSuggestionsForDay(day), map = {};
     Object.keys(sug).forEach(k => { if (sug[k].delta) map[k] = sug[k].delta; });
     pendingAdj = Object.assign({}, pendingAdj || {}, { checkin: map });
-    b.textContent = 'Applied ✓'; toast('Check-in sets will be applied when you start');
+    b.textContent = 'Applied ✓'; renderDaySetPreview(); toast('Check-in sets applied to today');
   };
 }
 
@@ -4216,7 +4295,7 @@ function restoreNutrition(data) {
   if (data && data.settings && typeof data.settings === 'object' && !PLS.getItem(SETTINGS_KEY)) PLS.setItem(SETTINGS_KEY, JSON.stringify(data.settings));
   return added;
 }
-function exAt(i) { return applyAdj(exAtBase(i), i); }
+function exAt(i) { return adjustedExercise(exAtBase(i), i, exAtBase); }
 
 // ======================= v4.2: Send to Coach =======================
 // Additive only. Does not change storage keys, backup format, or exercise names.
@@ -5216,6 +5295,23 @@ showProgress = function (sel) {
   if (closeBtn) closeBtn.insertAdjacentHTML('beforebegin', weeklyMuscleVolumeHtml());
 };
 
+// ======================= v6.0.1: matched superset sets and adjustments shown from the start =======================
+const _v601UpdateWorkoutUI = updateWorkoutUI;
+updateWorkoutUI = function () {
+  const r = _v601UpdateWorkoutUI.apply(this, arguments);
+  const day = currentPlan && getCurrentDay();
+  const ex = day ? exAt(currentExIndex) : null;
+  if (ex) { renderSetTagBadge(); renderV4Workout(ex); }
+  return r;
+};
+const _v601RenderDeloadBanner = renderDeloadBanner;
+renderDeloadBanner = function () {
+  const r = _v601RenderDeloadBanner.apply(this, arguments);
+  try {
+    if ($('exerciseList').classList.contains('active') && !inWorkoutNow()) renderDaySetPreview();
+  } catch (e) {}
+  return r;
+};
 // Block 4 only: honor conservative re-acclimation and lighter deload targets.
 function isBlock4Plan() {
   return !!(currentPlan && currentPlan.block && currentPlan.block.start === '2027-02-18' && /^5-Week Block 4\b/.test(currentPlan.name || ''));

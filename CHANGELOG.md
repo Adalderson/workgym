@@ -1,5 +1,9 @@
 # Work Gym changelog
 
+## v6.0.1 (2026-12-29)
+- **Matched superset sets:** After check-in, light-day, deload, short-session and extra-set adjustments, every exercise in a superset gets the highest set count in that group. Works for current and future plans without changing plan JSON.
+- **Adjusted sets visible immediately:** The day preview shows today's adjusted sets, updating as soon as a check-in is applied, and each exercise shows its adjusted count and note from Set 1.
+
 ## v6.0.0 (2026-12-27)
 - **Carry-over last set reps & weight:** Set 1 prefills from the last logged session's working set; Set N+1 carries over the exact weight and reps just completed on Set N instead of resetting to the minimum target.
 - **Toggleable in-ear audio cues:** Compact speaker toggle in the header (off by default, persisted in localStorage) using Web Speech API + subtle Web Audio chime — 15-second end-of-rest callout with exercise/weight/reps, immediate superset handoff callout ("Switch to …"), and concise 1-line exercise start form/tempo cue.
